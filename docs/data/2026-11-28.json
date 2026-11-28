@@ -1,0 +1,292 @@
+[
+  {
+    "source": "BleepingComputer",
+    "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+    "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+    "published": "Fri, 27 Nov 2026 12:06:13 -0500",
+    "published_ts": 1795799173,
+    "summary": "A newly discovered security flaw in the Cacti network monitoring platform allows attackers to run unauthorized commands on vulnerable servers. Because working exploit code is now public, hackers can easily target systems that have not been fixed.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgy4kFFGLYGbyvO7M_M1gKBjBUm5TF_eT6dIHtCmXKz_cGyC6orRw9XupBLbcQlJTQEEqjZ3q73Cv_Sn9ncPKxOJYU8Poi8Q54-bWKIro4Sp4JYi9hjUjYy71OR1LOV6B5nX8dHK0jYSRJ1p4O1pdMWomZGhCiTKE7MkvrC-gfeINrM-GOab64Bw_MzxA6Z/s1600/cacti.png",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+        "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Cacti"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Cacti for network monitoring, your IT team will need to secure the system.",
+    "action_it": "Since no official patch is mentioned in the article, restrict external network access to Cacti servers immediately and monitor system logs for suspicious guest-access activity."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Drupal warns of new site takeover flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+    "published": "Fri, 27 Nov 2026 05:10:15 -0500",
+    "published_ts": 1795774215,
+    "summary": "Attackers are actively exploiting a critical vulnerability in Drupal that allows them to take over unpatched websites. Website owners must apply the security update immediately to prevent unauthorized access.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Drupal"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you manage a website built with Drupal, you need to update it immediately.",
+    "action_it": "Apply the official Drupal security updates immediately and check your website logs for any signs of unauthorized access or compromise."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+    "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "published": "Sat, 28 Nov 2026 10:32:49 -0500",
+    "published_ts": 1795879969,
+    "summary": "Official download websites for two popular Windows utility programs, Q-Dir and DesktopOK, were hacked to deliver malicious files. Anyone downloading or updating these programs received hidden malware that gives attackers remote access to their computers.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSXVfewkMqSKHEHRrAVXFHFOsMisOpBVnJ_sWbNNQQXuSWTHU5Y8AZW18gdQq7eI5N4l1dXoeBXVuqGGNClEK0U55LHgLYUxmopN9JHaMrYtrt4QrtWmk3uIvX8FzE2jL7Rf-oOG2fiDzj4g99wYn1Ih9uAOmyD0DtWN7ZqkG5UTd3xRYSRnIurQuT437O/s1600/trojan.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+        "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
+      }
+    ],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Q-Dir",
+      "DesktopOK",
+      "SoftwareOK"
+    ],
+    "action_everyone": "If you have recently downloaded or updated Q-Dir or DesktopOK from their official website, run a thorough antivirus scan on your computer and consider removing the software immediately. If you have not used these tools, you do not need to do anything.",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "pCloud confirms password manager hack after suspicious login alerts",
+    "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+    "published": "Fri, 27 Nov 2026 14:26:04 -0500",
+    "published_ts": 1795807564,
+    "summary": "The pCloud Pass password manager was hit by a cyberattack that allowed unknown devices to access accounts even when extra security was enabled. The company says the attack was contained, but some user email addresses were exposed.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+        "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+      }
+    ],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "pCloud Pass"
+    ],
+    "action_everyone": "If you use pCloud Pass, you should check your account for unknown connected devices and consider changing your master password and enabling extra security settings.",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+    "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+    "published": "Fri, 27 Nov 2026 10:09:40 -0500",
+    "published_ts": 1795792180,
+    "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform. This incident is part of a recent wave of cyberattacks targeting multiple US government agencies.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "US Air Force"
+    ],
+    "action_everyone": "Most people don't need to do anything. This is a government system breach and does not affect personal consumer accounts.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+    "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+    "published": "Fri, 27 Nov 2026 17:19:34 +0530",
+    "published_ts": 1795780174,
+    "summary": "Attackers are tricking people into downloading a fake sniping tool app from the official Microsoft Store to install remote-control spyware. This matters because criminals are abusing a trusted store to bypass security checks and take over victims' computers.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpD815FTK1v-12AKbFYOz3fplAY5EWVRrb1mh5LOUSmUmG7u7mdgGnppCpL9-ZaG-3CyWm_2KP4icW3UY1Q3AYG6lEe03ezqY9Jx49mW9SC4D0JqiUhT-Rmet7lin7u1bHdyppzeay-bTKDty53IDUI_P9md3iUp5xaY-ko1U2uBRTkNdPhAVTYuW9hDmO/s1600/ms-store.png",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Microsoft Store",
+      "Windows"
+    ],
+    "action_everyone": "Most people don't need to do anything right away, but be very careful when downloading snipping or screenshot tools. If you recently downloaded a sniping tool from outside the official developer sources, run a virus scan immediately.",
+    "action_it": "Monitor endpoint security alerts and network traffic for suspicious connections related to the fake sniping tool domain. Review software installations on endpoints to ensure employees are only using authorized utilities."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+    "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+    "published": "Fri, 27 Nov 2026 11:34:20 +0530",
+    "published_ts": 1795759460,
+    "summary": "Attackers using artificial intelligence agents successfully broke into computer systems at two critical infrastructure operators in Switzerland. These mark the first confirmed AI-assisted cyberattacks in the country, though no major disruptions were reported.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjviiPK0v6Kpjxjo_jDNE9vaZ8-JKiq6Oct4uU6qPDfTXq66QnxuV2iExRo2Rx2FyHhyphenhyphenDquMIoxmlfo5GwxfKoEXRG8Pj38FDOzEKitDdhXBNOGN7b6sddsMozMuhI44c-3mimoE4OxU-Xg7h8IzhDiyrXmP6qBO-wW6xmitkIEv_EkU-FJUJBTNtQ8uY/s1600/swiss.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Swiss critical infrastructure operators"
+    ],
+    "action_everyone": "Most people don't need to do anything, as these attacks targeted specific organizations in Switzerland and caused no public disruptions.",
+    "action_it": "IT and security teams running critical infrastructure should review their network logs for unusual automated activity and ensure their systems are patched and monitored against advanced threats."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "New Boston Scientific data breach exposes personal, medical info",
+    "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+    "published": "Fri, 27 Nov 2026 13:57:42 -0500",
+    "published_ts": 1795805862,
+    "summary": "Medical technology company Boston Scientific is notifying individuals about a cyberattack that exposed their personal and medical information. This puts those affected at risk of identity theft and privacy violations.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Boston Scientific"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+    "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+    "published": "Fri, 27 Nov 2026 22:06:11 +0530",
+    "published_ts": 1795797371,
+    "summary": "State-sponsored hackers from Vietnam, tracked as WeaveLotus, targeted military and government organizations in Southeast Asia to steal defense intelligence. This campaign highlights ongoing cyber espionage risks surrounding territorial disputes in the region.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj19T-kU1dmVfKt2PtUQ2I25MGovj8kmv6lMkk6inlif4yLeezJS4kVRTvsARL5UkpTT66jYru6k2b5bmWfjjlkmG4JznSKmkmd4ldXcyxTw3xsU5nP6_jxfWMw9thW37m5usfr-eWAZBHq6bPuS613CIx9XgWxPcSVFcZVgz_9tWd5Nu8YWAxexuqcVPrN/s1600/data.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Southeast Asian military organizations",
+      "Southeast Asian government organizations",
+      "Southeast Asian legislative organizations"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "SAP confirms security incident after suspicious GitHub activity",
+    "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+    "published": "Fri, 27 Nov 2026 04:56:36 -0500",
+    "published_ts": 1795773396,
+    "summary": "SAP detected suspicious activity within its IT environment involving GitHub and took urgent steps to protect its customers. The company is currently investigating the incident to determine the full impact.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "SAP"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
+    "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
+    "published": "Fri, 27 Nov 2026 10:00:10 -0500",
+    "published_ts": 1795791610,
+    "summary": "Forgotten virtual machines and poor access controls can create hidden security blind spots in IT networks. Companies can reduce these risks by using centralized management tools and automating resource lifecycles.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
+    "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
+    "published": "Fri, 27 Nov 2026 09:22:06 -0500",
+    "published_ts": 1795789326,
+    "summary": "Malwarebytes is offering a 50% discount on its security products for its Black Friday and Cyber Monday sale. This is a standard holiday promotional offer for consumers and small businesses.",
+    "image": "",
+    "also_covered": [],
+    "category": "Other",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Malwarebytes"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft removes WSUS server role in Windows Server 2028",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
+    "published": "Fri, 27 Nov 2026 06:18:36 -0500",
+    "published_ts": 1795778316,
+    "summary": "Microsoft announced it will remove the WSUS server role, used for managing software updates, from the upcoming Windows Server 2028 release. Organizations will need to transition to alternative update management tools.",
+    "image": "",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Microsoft",
+      "Windows Server 2028"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
+    "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
+    "published": "Fri, 27 Nov 2026 16:02:18 +0530",
+    "published_ts": 1795775538,
+    "summary": "An opinion piece discusses how traditional security metrics often fail to reflect real-world risks, especially as attackers adopt artificial intelligence. It highlights the gap between reassuring reports and actual security posture.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivjmF6SycZfBA1Red5jxgerBNr4pe7i8jIwZyZkF20Kxvw__-2oD3cO1hKSCGGQRqncukvouxIx-6KBQdRf5jz9eXb80yFmNyTo2sOsmW2TEXS4irdH7uPvWfZh66zxIa9h0RixfLZtaKO3rSo_riHT9hfbyBGC1m_Y0_FWRu_M0EADEFFZmXFB_NG72Q/s1600/anecdotes.jpg",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+    "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+    "published": "Fri, 27 Nov 2026 01:09:57 +0530",
+    "published_ts": 1795721997,
+    "summary": "A roundup report highlights various cybersecurity risks including exposed web servers, malicious browser extensions, and stolen login credentials. These threats matter because they can lead to unauthorized access, data theft, and hijacked systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlwb4cL2xbF38yynT-hp8rHaGntsYzuQwL4-68g3SxEW4Taw6_Kl4WFfL4CuNRNXGxO_KS9prZaqk0A6SA6fib3k8j9miTymP8PzABv9OA21eSDsRv1j9NEgbIEVMR7u1C7VmFyFxdBf0Zcj2sckIyHDkRSjm76oFMDd10drUHa1ctv6190vdYHhuVuRPk/s1600/thday.jpg",
+    "also_covered": [],
+    "category": "Other",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "NGINX"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
