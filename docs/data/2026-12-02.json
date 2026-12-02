@@ -1,0 +1,288 @@
+[
+  {
+    "source": "BleepingComputer",
+    "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+    "published": "Tue, 01 Dec 2026 08:08:08 -0500",
+    "published_ts": 1796130488,
+    "summary": "U.S. cyber authorities ordered government agencies to quickly fix a critical security flaw in Rejetto HFS software that hackers are actively exploiting. This matters because active exploitation means cybercriminals are actively breaking into vulnerable systems right now.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Rejetto HFS"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your organization uses Rejetto HFS, your IT team needs to take action immediately.",
+    "action_it": "Apply the necessary patches for the Rejetto HFS flaw immediately as ordered by CISA."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+    "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+    "published": "Tue, 01 Dec 2026 16:59:05 -0500",
+    "published_ts": 1796162345,
+    "summary": "A security flaw in Docker Sandboxes could allow malicious updates to steal developers' AI and GitHub API keys. This matters because it defeats the tool's purpose of keeping sensitive keys isolated from third-party coding agents.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1600/docker-api.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+        "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Docker Sandboxes"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a developer using Docker Sandboxes with third-party AI agent kits, check for updates from Docker and be cautious about which agent kits you install.",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "UK probes suspected AI-powered cyberattack on pensions department",
+    "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+    "published": "Tue, 01 Dec 2026 14:59:41 -0500",
+    "published_ts": 1796155181,
+    "summary": "The UK's Department for Work and Pensions was hit by a suspected cyberattack likely using artificial intelligence. Authorities are investigating the breach to understand the impact on government data.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Department for Work and Pensions"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a UK citizen, keep an eye out for official guidance if any personal information is found to be compromised.",
+    "action_it": "Monitor network logs for unusual activity and review access controls while the investigation into the suspected AI-powered attack continues."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+    "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "published": "Tue, 01 Dec 2026 22:20:26 +0530",
+    "published_ts": 1796143826,
+    "summary": "WhatsApp is urging iPhone users to update their devices after discovering malware that infects older iOS versions simply by visiting a malicious website. This matters because the attack can compromise all apps on the phone, including WhatsApp.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6dE-AjuGs-UdwHKDhcCN7o_SgBGCEy9ikVpRu5SrzuOGUgL4nYFRrPjG4bk1UBufl9i-q5Kev7GQxxPncBGZQyrfFY9t3rHc0DiwZdOV9sayWT9H2GMJd3hAQKpBntSCCODa1BnC4atW8G50quVj7VYiI98iwyzDVrj2KP5xDzlQZO2Y83_Pw-ByypaTd/s1600/whatsapp-ios-exploit.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Apple iOS",
+      "WhatsApp"
+    ],
+    "action_everyone": "Update your iPhone to the latest version of iOS right away to protect your device from this malware. Go to Settings > General > Software Update to install the newest version.",
+    "action_it": "Ensure all organization-owned iOS devices are promptly updated to the latest available version of Apple iOS to prevent website-based malware infections."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+    "published": "Tue, 01 Dec 2026 22:01:45 +0530",
+    "published_ts": 1796142705,
+    "summary": "Google and Anthropic used artificial intelligence to discover an 18-year-old security flaw in computer boot code. The vulnerability could allow an attacker on the same network to take control of a computer before its operating system starts.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayhBPUoGoNXbnUtL3rWKAyN3DzPoNzA3cPWdGNJjmUsvq5i6il1wlM93UM3NxcsKav5XwRx3ci1nPHRonAs8dN2q05dgclyd9TCL_DHrEmdEeAkPZiMmuI2JdpcH7DOhHwXkwe97yIHmeB0U7Q4Df7QZEiBpEEVDSYkU9if6N2GaTNabSXWLr3bLsMl8/s1600/uefi.png",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [
+      "CVE-2026-97631"
+    ],
+    "affected": [
+      "EDK II"
+    ],
+    "action_everyone": "Most people don't need to do anything right away. Watch for system updates from your computer manufacturer or IT department.",
+    "action_it": "Review disclosures regarding EDK II network-boot code and apply vendor patches or updates as they become available to address CVE-2026-97631."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+    "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+    "published": "Tue, 01 Dec 2026 18:06:27 +0530",
+    "published_ts": 1796128587,
+    "summary": "Hackers have uploaded thousands of fake game-cheat pages to GitHub and Hugging Face to trick users into downloading password-stealing malware. This campaign threatens anyone looking for gaming cheats by exposing their personal data and browser sessions to attackers.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "GitHub",
+      "Hugging Face"
+    ],
+    "action_everyone": "Most people don't need to do anything, as long as you avoid downloading unofficial game cheats from code-sharing or AI websites. If you have recently downloaded game cheats from GitHub or Hugging Face, run a full antivirus scan and change your important passwords immediately.",
+    "action_it": "Monitor developer platforms and internal networks for unauthorized software repositories or downloads related to game cheats. Educate employees and developers on the risks of downloading unverified content from public code and AI platforms."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+    "published": "Tue, 01 Dec 2026 15:35:25 -0500",
+    "published_ts": 1796157325,
+    "summary": "Fake two-factor authentication and AI apps containing hidden malicious code were found on the official Microsoft Store. This matters because attackers used trusted app store listings to trick users into downloading harmful software.",
+    "image": "",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Microsoft Store"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Canada says AI-driven attack breached its export permit system",
+    "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+    "published": "Tue, 01 Dec 2026 13:07:57 -0500",
+    "published_ts": 1796148477,
+    "summary": "Hackers used artificial intelligence tools to breach Canada's online system for military and strategic export permits. The system was taken offline and later restored after weeks of unauthorized activity.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+        "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+      }
+    ],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Global Affairs Canada",
+      "New Export Controls Online (NEXCOL)"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Japan's largest power company JERA hacked, operations unaffected",
+    "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+    "published": "Tue, 01 Dec 2026 09:18:36 -0500",
+    "published_ts": 1796134716,
+    "summary": "Attackers broke into the computer systems of Japan's largest power company, JERA, and stole data. Power operations were not affected.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "JERA"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+    "published": "Tue, 01 Dec 2026 12:50:15 -0500",
+    "published_ts": 1796147415,
+    "summary": "Anthropic faced criticism for how it shared cryptography research after rumors spread online that an AI model had broken a major encryption standard. The panic turned out to be based on speculation rather than a real security breakdown.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Anthropic"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+    "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+    "published": "Tue, 01 Dec 2026 11:10:33 -0500",
+    "published_ts": 1796141433,
+    "summary": "Google is introducing a privacy setting that lets users prevent their Search activity from training AI models without turning off Search history. This matters because it gives users more control over how their personal data is used by artificial intelligence.",
+    "image": "",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Google Search"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Why the Service Desk Must Rethink Identity Verification",
+    "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+    "published": "Tue, 01 Dec 2026 10:01:11 -0500",
+    "published_ts": 1796137271,
+    "summary": "Artificial intelligence voice cloning and deepfakes are making it easy for criminals to impersonate people over the phone. IT service desks must use stronger identity checks to prevent unauthorized account access.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "IT service desks"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+    "published": "Tue, 01 Dec 2026 06:56:28 -0500",
+    "published_ts": 1796126188,
+    "summary": "Microsoft is introducing new security checks for Entra ID to block automated fraud targeting phone-based verification. This update helps protect user accounts from being compromised by automated attacks.",
+    "image": "",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Microsoft",
+      "Entra ID"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+    "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+    "published": "Tue, 01 Dec 2026 17:03:30 +0530",
+    "published_ts": 1796124810,
+    "summary": "An article discusses strategies for managed security service providers to increase profits while keeping their security operations costs under control. It focuses on balancing detection standards and operational expenses.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxLKM9-RBAw7RYlUKnqoAlUaE02cVNjJabcPY42hCqjk52o4DPwc5mCqOgvyJUkFRCbU338fN0ZQBWxjI-gpALU2RhTsmcLzU2lsEA1ylkD-6chVr5glbX4tWzRq-uay6xPXNXv1_BTKxDQ7fHmOIBHFEWP75UW1AOKMyOeNGiGZ_My_U1D5zvfWSc4QU/s1600/anyrun-1.jpg",
+    "also_covered": [],
+    "category": "Other",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+    "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+    "published": "Tue, 01 Dec 2026 15:53:27 +0530",
+    "published_ts": 1796120607,
+    "summary": "An automated hacking tool driven by artificial intelligence, used by criminals to break into organizations, has a flaw that lets its targets turn the tables and hack it back. This discovery means that organizations targeted by this tool could potentially compromise the attacker's system during an attack.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN_urwdbxqV-1RhGhmVH7RVLv9pbm4Pi982H_tSh2Ed-D2dS5Rn5QwQ65IQeePnRbPFQk_BGnYx5owWA24X22dbhFta5gSnkaZhgkijBCwGazxhxXZMFc8LZeHI-LyGGYw89XKZyfnzZBsesVjhh9ZESlt_CWe_BdwrcE7VQZR2YLfIcxfYqDwLz1SAHQ/s1600/ARTEX.gif",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "ARTEX"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
