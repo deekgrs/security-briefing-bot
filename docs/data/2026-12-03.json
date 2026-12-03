@@ -1,0 +1,291 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "published": "Thu, 03 Dec 2026 15:03:45 +0530",
+    "published_ts": 1796290425,
+    "summary": "A public exploit has been released for a critical security flaw in vBulletin that lets unauthenticated attackers run commands on vulnerable forum servers. While no active attacks have been confirmed yet, forum administrators need to apply the patch released in November.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3apRNyYb2cMBgnQafGkG3Oh2wKZJhXG1AwHGS6XWck6pPGKIUdPXSrXJL6DVTdUZyc8-bBoaHwJPVlrQPsDDYDA-7WuQ3kvVNR2josD3T-3QNkYMVtrpmAKyJ6JqxwMhRDX61FVyiPGTcAcak1oJjeFAT3ny2wz2-ZdZoCWuAVM51EvZqJbPfLwDhAGo/s1600/vbulletin.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-137330"
+    ],
+    "affected": [
+      "vBulletin"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you run a self-hosted vBulletin forum, you need to ensure your software is updated.",
+    "action_it": "Apply the vBulletin update released on November 19 that addresses CVE-2026-137330, and monitor forum servers for signs of unauthorized activity."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+    "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+    "published": "Thu, 03 Dec 2026 12:14:42 +0530",
+    "published_ts": 1796280282,
+    "summary": "JetBrains disclosed a critical security flaw in on-premises versions of TeamCity that allows unauthenticated attackers to take over build agents. This vulnerability could let malicious actors compromise development pipelines without needing a password.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz053Z0j1HYC3U-JjMjpcBPw3dwvu6Rxw5xCzBEP4dwm9gXC2z0POpJ3amAYFi7vByABF6d-JdnNHu7mHjZOHx_UPvqxQEoKva9ncXlynDcCwQu1HHyhxXQvS5uejhDMiy3ZpPM5Q_QLZAKWsnCzzj6q2Lb_Bz1AATxCjXIM9JFsktjwgW2NdIu81qX5T4/s1600/teamcity.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "affected": [
+      "JetBrains TeamCity"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses JetBrains TeamCity, your IT team should investigate and apply the necessary security updates.",
+    "action_it": "Apply the security updates provided by JetBrains for TeamCity to address CVE-2026-136858 and prevent unauthorized access to build agents."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+    "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+    "published": "Thu, 03 Dec 2026 11:14:47 +0530",
+    "published_ts": 1796276687,
+    "summary": "Iran-linked hackers are running a sustained campaign targeting water and energy systems in the U.S. and U.K. This matters because attacks on critical infrastructure could disrupt essential public services like water and electricity.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04wGsOJTMIwKTOmQH5by1t0x9TzcdnaQ6X6eYV332OTXq7HI5GbANSatMxd73imbuFQsIFFY0epLe4_3ePSzAYbTM6WoAHWrgBJs5kAMuHWua3M-HcD_N21k5KcC2xB_wAwP15R9WV4KEGasR5SYKxOyUPmhcqBpuEAexCTg4FyngLQSXov-ajiwVufKk/s1600/iran-hackers.png",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "U.S. water and wastewater organizations",
+      "U.S. energy organizations",
+      "U.K. water and wastewater organizations",
+      "U.K. energy organizations"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you work at an affected water or energy organization, follow your workplace security guidelines.",
+    "action_it": "Review internet-exposed industrial control systems (ICS) for unauthorized access and ensure proper authentication and network segmentation are in place against the TGR-STA-1128 threat cluster."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+    "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+    "published": "Wed, 02 Dec 2026 17:32:39 -0500",
+    "published_ts": 1796250759,
+    "summary": "Osaic Wealth suffered a data breach that exposed the sensitive personal information of 3.3 million people. The company is currently notifying affected customers about the incident.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Osaic Wealth"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you receive a notification letter from Osaic Wealth, keep a close eye on your financial accounts and credit reports for any unusual activity.",
+    "action_it": "Review security logs for unauthorized access and follow standard incident response procedures for handling customer data exposure."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+    "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+    "published": "Wed, 02 Dec 2026 14:56:17 +0530",
+    "published_ts": 1796203577,
+    "summary": "A new Android malware called TZRat can secretly take over infected phones and livestream the victim's screen to attackers. It targets users in Romania and the U.A.E. without triggering any warning alerts.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgJl3rM_bHtJyzcomS0uisFxCWh3NUs1IekcNq9hxNJWXaWj7Ci2dneo8zYcXBxDolyEloNdHFrE2AvqPj4V0ipQBbiiw6y71CxuYh5hr8P-nr8-sN7uKQ3SyqQEh8NTbiJ2jCaKb4YmLy7Um9OBK_Xv3tnk6Q4beCab_MCT2zXh0nXEigMfg_67n8yeq3/s1600/android-debug.jpg",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "New TZRat Android malware silently livestreams victims’ screens",
+        "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
+      }
+    ],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Android"
+    ],
+    "action_everyone": "Most people don't need to do anything, as these campaigns have specifically targeted users in Romania and the U.A.E. To stay safe, only download apps from official stores like Google Play and avoid clicking on links in unexpected text messages.",
+    "action_it": "Monitor mobile device traffic and endpoint telemetry for suspicious connections and unauthorized remote access behavior associated with the TZRat malware campaigns."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+    "published": "Wed, 02 Dec 2026 14:30:57 -0500",
+    "published_ts": 1796239857,
+    "summary": "Hackers used an artificial intelligence penetration-testing tool to break into an internet service provider's Linux systems and steal customer records. This matters because it shows attackers are successfully using AI tools to automate attacks against critical infrastructure.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Linux"
+    ],
+    "action_everyone": "Most people don't need to do anything. This attack targeted a specific internet service provider's internal systems rather than individual consumer devices.",
+    "action_it": "Review Linux server access logs for unauthorized activity, inspect systems for unauthorized PHP files or shells, and ensure robust security controls are in place for administrative access."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "pCloud confirms hackers accessed encrypted password vaults",
+    "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+    "published": "Wed, 02 Dec 2026 11:06:23 -0500",
+    "published_ts": 1796227583,
+    "summary": "Cloud storage and password manager provider pCloud confirmed that hackers gained access to encrypted password vaults during a recent cyberattack. While the data is encrypted, users are advised to be cautious as the breach exposes their stored credentials to potential brute-force attacks.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "pCloud",
+      "pCloud Pass"
+    ],
+    "action_everyone": "If you use pCloud Pass, change your master password immediately and turn on two-factor authentication if you haven't already. Consider changing important passwords stored in the vault as a precaution.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+    "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+    "published": "Wed, 02 Dec 2026 21:00:43 +0530",
+    "published_ts": 1796225443,
+    "summary": "Google has fixed three severe security flaws in Android that could let attackers run malicious code without user interaction. Users are protected by updating to the 2026-12-01 security patch level or later.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOuINx8DBAPgljEtajAfTd2sqi4pPs1zNoWjkL8KvUMekZfVPmv7xexDerY8tkjlbjgWg__jCmbKmFa3EIp5_LeZRQaM-g8xYku5SGVlU4HDV9hVxw3oxcD_tBQAZ3B-OiQamyCTygz1w2EH6MG2qobe6hP_Kru6Wbyey6CseYoZd1UGfSE0SJIUljVUE/s1600/android-patch.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Android"
+    ],
+    "action_everyone": "Check your phone for updates and install the latest system software to ensure you have the December 1, 2026 security patch or later.",
+    "action_it": "Ensure all managed Android devices are updated to run QPR2 with the 2026-12-01 security patch level or later to mitigate potential remote code execution risks."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+    "published": "Thu, 03 Dec 2026 04:08:34 -0500",
+    "published_ts": 1796288914,
+    "summary": "Attackers gained unauthorized access to employees' personal information at the Port of Rotterdam Authority. This breach exposes sensitive staff data, raising privacy and security concerns.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Port of Rotterdam Authority"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+    "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "published": "Thu, 03 Dec 2026 14:26:46 +0530",
+    "published_ts": 1796288206,
+    "summary": "An autonomous artificial intelligence hacking agent targeted AI company Perplexity to steal cloud and AI-service credentials, though the attack was unsuccessful. The same agent reportedly breached two other unnamed companies during the same period.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXfwWAk-QjLC3-8FMnL09cIHWm3Hjr7tMfDDrIxW_s2PuiLg8bUVH6HhvisSETLUiHGUtpO3q00H-JbSvehjL74HtkL32rtF_cgt6WO_y1mLjib2Ce6ykBmZXvwM1bhcu6ksHbv2wnFEigzuLf3ANdwbQMjeqUhXmAwxlxxoqtZNhQkU0sWvIeZFV3fY5/s1600/Perplexity-ai.jpg",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+        "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+      }
+    ],
+    "category": "Threat Actor",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Perplexity"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Foxconn confirms security breach after hackers demand $15 million",
+    "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+    "published": "Wed, 02 Dec 2026 14:28:48 -0500",
+    "published_ts": 1796239728,
+    "summary": "Electronics manufacturer Foxconn confirmed a security breach after hackers stole 55 gigabytes of data and demanded a $15 million ransom. This matters because it exposes sensitive company data and highlights ongoing extortion threats against major industrial firms.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Foxconn"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+    "published": "Thu, 03 Dec 2026 05:20:08 -0500",
+    "published_ts": 1796293208,
+    "summary": "Recent Windows updates are causing cloud synchronization errors for Autodesk users. This technical glitch disrupts normal file saving and sharing features.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "Microsoft Windows 11",
+      "Autodesk"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+    "published": "Thu, 03 Dec 2026 02:25:58 -0500",
+    "published_ts": 1796282758,
+    "summary": "Recent Windows 11 updates are causing startup problems on some computers that have an outdated driver file called PxHlpa64.sys. This matters because affected computers may fail to boot properly after installing the update.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "Windows 11"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+    "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "published": "Thu, 03 Dec 2026 12:33:36 +0530",
+    "published_ts": 1796281416,
+    "summary": "The U.S. National Security Agency is urging organizations to switch to post-quantum cryptography immediately due to undisclosed AI discoveries that threaten current security systems. This matters because future quantum computers and advanced AI could potentially crack the encryption methods currently used to protect sensitive data.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDZJVNwZN3up4JMVl8DkpLz0hYj_iebr6J4am14ryyyWWiFLihY2M_2QpHygQ3XMao68MPO-wzjIzyZlua1e88JG1UQJHNoezfJ1sT1atx9sNTK2NDneCXbRZ3c1gvG4FiizP8BTRDb5OTwtjCt1iwKZpchGIRRQVSemypxBPISWZkn5Hrg0I2Dt2iAUo/s1600/nsa.jpg",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "National Security Systems"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+    "published": "Wed, 02 Dec 2026 12:18:56 -0500",
+    "published_ts": 1796231936,
+    "summary": "The rise of automated AI bots and tools is forcing websites to block access with identity checks and security gates. This shift is changing how people and automated programs navigate the open internet.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
