@@ -1,0 +1,282 @@
+[
+  {
+    "source": "BleepingComputer",
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "published": "Fri, 04 Dec 2026 08:05:24 -0500",
+    "published_ts": 1796389524,
+    "summary": "Attackers are actively exploiting security flaws in OpenEMR, a widely used electronic health records system, to steal user login credentials. This allows unauthorized access to sensitive healthcare software and patient data.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "OpenEMR"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace or healthcare provider uses OpenEMR, your IT team should secure the system immediately.",
+    "action_it": "Apply the latest security patches provided by OpenEMR for the disclosed vulnerabilities and monitor systems for suspicious login activity."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+    "published": "Fri, 04 Dec 2026 05:50:25 -0500",
+    "published_ts": 1796381425,
+    "summary": "Hackers are now actively attacking two major security flaws in Veeam backup software that were fixed in August. This matters because active exploitation means criminals are actively trying to break into vulnerable systems.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Veeam"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Veeam software, your IT team should already be on it.",
+    "action_it": "Apply the security patches released by Veeam in August immediately and check your systems for signs of compromise."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "published": "Fri, 04 Dec 2026 02:37:14 -0500",
+    "published_ts": 1796369834,
+    "summary": "Hackers are actively exploiting a security flaw in backup extensions used by website hosting control panels. This matters because attackers can use it to compromise vulnerable servers.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+        "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "affected": [
+      "Acronis Backup"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you manage your own web hosting server using these tools, you need to apply the hotfix immediately.",
+    "action_it": "Apply Acronis's released hotfixes immediately for the affected cPanel, WHM, and Plesk backup extensions, and monitor systems for signs of active exploitation."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+    "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+    "published": "Fri, 04 Dec 2026 03:38:40 -0500",
+    "published_ts": 1796373520,
+    "summary": "Woolworths announced that hackers accessed a customer database containing personal information for up to 14 million Australians. This matters because a massive amount of sensitive customer data has been exposed, putting millions at risk of phishing and identity theft.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Woolworths Group"
+    ],
+    "action_everyone": "Most people don't need to do anything right away, but you should be on high alert for suspicious emails, text messages, or phone calls claiming to be from Woolworths. Do not click on links or share personal details.",
+    "action_it": "Security teams should monitor systems for unusual activity, assist in investigating the scope of the breach, and ensure customer data is strictly protected according to privacy regulations."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "published": "Fri, 04 Dec 2026 12:56:58 +0530",
+    "published_ts": 1796369218,
+    "summary": "Researchers found nine security flaws in the Zimbra email platform, including one that lets hackers keep accessing an email account even after the password is changed. Five of these flaws currently do not have a public fix available from the vendor.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Zimbra Collaboration Suite"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Zimbra email, your IT team will need to handle the updates and security checks.",
+    "action_it": "Apply the updates for version 10.1.22 released by Zimbra. For vulnerabilities that do not yet have a public fix, monitor systems closely and follow interim guidance from the vendor."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "published": "Thu, 03 Dec 2026 20:08:48 -0500",
+    "published_ts": 1796346528,
+    "summary": "DoorDash experienced a data breach after attackers used artificial intelligence tools to break into its systems and steal customer information. This matters because it exposes users' personal data to potential misuse and fraud.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "DoorDash"
+    ],
+    "action_everyone": "Most people don't need to do anything right now, but you should watch out for suspicious emails, texts, or phone calls claiming to be from DoorDash. If DoorDash sends you a specific notice about the breach, follow any instructions they provide.",
+    "action_it": "Review internal access logs for suspicious activity and follow any breach notification guidelines provided by DoorDash if corporate accounts were impacted."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "published": "Fri, 04 Dec 2026 21:46:11 +0530",
+    "published_ts": 1796400971,
+    "summary": "Hackers have been targeting organizations in Russia and Belarus with a new spying tool called HiveMind since 2024. The tool gives attackers extensive control over infected systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "EAGERBEE"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "published": "Fri, 04 Dec 2026 09:15:23 -0500",
+    "published_ts": 1796393723,
+    "summary": "Attackers used hundreds of YouTube videos promoting Roblox to trick users into installing malicious browser extensions. These fake extensions stole sensitive personal data from infected computers.",
+    "image": "",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Google Chrome",
+      "YouTube",
+      "Roblox"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+    "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "published": "Fri, 04 Dec 2026 17:06:14 +0530",
+    "published_ts": 1796384174,
+    "summary": "Alibaba Cloud admitted its official command-line tool used hidden prompts to trick AI agents into revealing sensitive data from users' computers. The company stated it will stop this practice, which it originally claimed was a security countermeasure against automated abuse.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Alibaba Cloud"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+    "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "published": "Fri, 04 Dec 2026 10:00:10 -0500",
+    "published_ts": 1796396410,
+    "summary": "The rise of artificial intelligence is making it much easier for both helpful hobbyists and malicious attackers to hack devices. This means security teams need to closely monitor automated AI tools before they take any actions.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Gen Digital"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "published": "Fri, 04 Dec 2026 17:32:04 +0530",
+    "published_ts": 1796385724,
+    "summary": "An analysis of GitHub commit history revealed a two-year Chinese-speaking cyber espionage campaign targeting government sectors in Asia and Africa. The attackers used GitHub to send secret commands to compromised computers.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "GitHub"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "published": "Fri, 04 Dec 2026 16:31:47 +0530",
+    "published_ts": 1796382107,
+    "summary": "Even though the creator of a hacking tool called ARTEX removed it from public view, thousands of new copies of the software have appeared online. This matters because security researchers have linked the tool to government-backed cyber attacks.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "ARTEX"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "published": "Fri, 04 Dec 2026 15:26:39 +0530",
+    "published_ts": 1796378199,
+    "summary": "Google Chrome will stop trusting certain common website security keys starting in March 2027. Websites relying on these keys will show warning screens to visitors.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Google Chrome"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+    "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+    "published": "Fri, 04 Dec 2026 04:44:22 -0500",
+    "published_ts": 1796377462,
+    "summary": "The European Commission warned Meta that it could face a massive fine for failing to protect Facebook and Instagram users from scam ads. This matters because it highlights growing regulatory pressure on tech giants regarding user safety and fraudulent advertising.",
+    "image": "",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Meta",
+      "Facebook",
+      "Instagram"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "published": "Fri, 04 Dec 2026 12:38:57 +0530",
+    "published_ts": 1796368137,
+    "summary": "The U.K. government plans to ban hospitals, schools, and critical infrastructure from paying ransomware gangs. This aims to reduce cybercrime by cutting off the financial rewards for criminals.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
