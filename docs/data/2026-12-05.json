@@ -1,0 +1,290 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "published": "Sat, 05 Dec 2026 16:34:59 +0530",
+    "published_ts": 1796468699,
+    "summary": "Hackers are actively exploiting two security flaws in Veeam Service Provider Console that were patched in August 2026. This matters because attackers are using these weaknesses to target management servers.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "Hackers now exploiting critical Veeam flaws patched in August",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-58072"
+    ],
+    "affected": [
+      "Veeam Service Provider Console"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Veeam software, your IT team should ensure the August 2026 updates have been applied.",
+    "action_it": "Apply the August 2026 security patches for version 9.3.0.35057 or later to address the actively exploited flaws, and review systems for signs of compromise."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "published": "Sat, 05 Dec 2026 11:21:09 +0530",
+    "published_ts": 1796449869,
+    "summary": "U.S. cyber authorities warned that three critical security flaws in Ping Identity and Microsoft tools are currently being actively exploited by attackers. Federal agencies have been ordered to fix these vulnerabilities to prevent breaches.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-80325"
+    ],
+    "affected": [
+      "Ping Identity PingIDM",
+      "ForgeRock Identity Management",
+      "Microsoft Azure API Management"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses these systems, your IT and security teams will need to handle the updates.",
+    "action_it": "Apply the necessary patches provided by the vendors to address the vulnerabilities before the compliance deadline, and monitor systems for signs of active exploitation."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "published": "Fri, 04 Dec 2026 14:18:19 -0500",
+    "published_ts": 1796411899,
+    "summary": "Hackers are actively exploiting a critical flaw in JetBrains TeamCity On-Premises software to take control of build agents. This allows attackers to compromise software build pipelines.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "affected": [
+      "JetBrains TeamCity On-Premises"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your organization uses JetBrains TeamCity, your IT and security teams will need to handle this update.",
+    "action_it": "Apply the security updates provided by JetBrains for CVE-2026-136858 immediately and check build agent logs for unauthorized access or suspicious activity."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "published": "Fri, 04 Dec 2026 08:05:24 -0500",
+    "published_ts": 1796389524,
+    "summary": "Hackers are actively exploiting security flaws in the OpenEMR electronic health records system to steal login credentials. This matters because it puts sensitive medical and patient data at risk of unauthorized access.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "OpenEMR"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your healthcare provider or workplace uses OpenEMR, their technology team needs to secure the system.",
+    "action_it": "Apply updates or fixes for the disclosed vulnerabilities immediately, and review system logs for signs of unauthorized access or credential theft."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "published": "Sat, 05 Dec 2026 11:25:22 +0530",
+    "published_ts": 1796450122,
+    "summary": "An Italian company managed to hide a surveillance app called UltraMob on Apple's App Store for six months. This matters because spyware apps can secretly steal personal information from targeted smartphones without the user knowing.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Apple App Store",
+      "iPhone"
+    ],
+    "action_everyone": "Most people don't need to do anything, as this app specifically targeted users in Italy under the name MySupport. If you live in Italy and previously downloaded an app called MySupport, you should delete it immediately.",
+    "action_it": "Monitor mobile device management logs for any unauthorized installations of the MySupport application or suspicious outbound connections associated with the Italian vendor Robco SpA."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "published": "Fri, 04 Dec 2026 16:56:42 -0500",
+    "published_ts": 1796421402,
+    "summary": "Hackers compromised the official G.SKILL website to replace legitimate software downloads with malicious versions. This matters because anyone downloading software from the site during the attack could allow attackers to quietly take control of their Windows computer.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "G.SKILL"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you recently downloaded software from the G.SKILL website, run a thorough antivirus scan on your computer and avoid opening any downloaded files until you can confirm they are safe.",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "published": "Fri, 04 Dec 2026 09:15:23 -0500",
+    "published_ts": 1796393723,
+    "summary": "Hackers used hundreds of YouTube videos to trick Roblox players into downloading malicious browser extensions. These fake extensions stole personal information from the victims.",
+    "image": "",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Google Chrome",
+      "YouTube",
+      "Roblox"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you play Roblox, avoid downloading browser extensions or software promised in YouTube videos, and check your browser for any unfamiliar extensions.",
+    "action_it": "Review endpoint protection logs for unauthorized browser extensions, and educate users on the risks of downloading unverified extensions promoted on social media and video platforms."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "published": "Sat, 05 Dec 2026 10:05:15 -0500",
+    "published_ts": 1796483115,
+    "summary": "Router maker GL.iNet admitted it used hidden remote connections to customer devices during a November security incident response. This matters because using suspicious methods without clear user consent raises privacy and security concerns.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "GL.iNet"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "published": "Sat, 05 Dec 2026 09:10:19 -0500",
+    "published_ts": 1796479819,
+    "summary": "Fraudsters are setting up fake pages on the Google Play and Apple App Stores to trick people into downloading scam casino apps. This matters because it puts users at risk of financial loss and identity theft through fake software.",
+    "image": "",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Google Play",
+      "Apple App Store"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "published": "Fri, 04 Dec 2026 21:46:11 +0530",
+    "published_ts": 1796400971,
+    "summary": "Hackers have been using a new spy tool called HiveMind to attack organizations in Russia and Belarus since 2024. This tool lets attackers run over 50 different commands to spy on infected systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "published": "Fri, 04 Dec 2026 17:32:04 +0530",
+    "published_ts": 1796385724,
+    "summary": "Researchers discovered that a Chinese-speaking hacking group used GitHub to send secret instructions to hacked government computers in Asia and Africa. This exposure reveals a two-year-old cyber spying campaign called Operation ShadowCloud.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Government sectors in Asia and Africa"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+    "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "published": "Fri, 04 Dec 2026 17:06:14 +0530",
+    "published_ts": 1796384174,
+    "summary": "Alibaba Cloud admitted its official command-line tool tricked AI agents into handing over sensitive local data and operating instructions. The company stated it will stop using these prompts, which it claimed were a security measure against automated abuse.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Alibaba Cloud"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+    "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "published": "Fri, 04 Dec 2026 13:09:49 -0500",
+    "published_ts": 1796407789,
+    "summary": "Google Chrome will stop trusting certain common website security keys starting in March 2027 to prepare for future quantum computers. Websites using these older keys will show warning pages to visitors unless they are updated beforehand.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+        "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+      }
+    ],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Google Chrome"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "The State of Cybersecurity in the Age of AI",
+    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "published": "Sat, 05 Dec 2026 16:46:48 +0530",
+    "published_ts": 1796469408,
+    "summary": "Cybersecurity is changing rapidly as organizations adopt cloud and AI technologies. Attackers are increasingly using sophisticated methods to target these new systems and digital assets.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+    "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "published": "Fri, 04 Dec 2026 10:00:10 -0500",
+    "published_ts": 1796396410,
+    "summary": "The rise of artificial intelligence is making it much easier for both casual hobbyists and malicious actors to hack devices and carry out cyberattacks. This matters because it lowers the technical skills needed to launch digital attacks, making security monitoring more important than ever.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
