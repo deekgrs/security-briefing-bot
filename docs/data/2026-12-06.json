@@ -1,0 +1,292 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "published": "Sat, 05 Dec 2026 16:34:59 +0530",
+    "published_ts": 1796468699,
+    "summary": "Hackers are actively exploiting two security flaws in Veeam Service Provider Console software. Organizations using this software need to ensure the latest patches are applied to prevent system compromise.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-58072"
+    ],
+    "affected": [
+      "Veeam Service Provider Console"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Veeam software, your IT team should ensure the system is updated.",
+    "action_it": "Apply the updates provided by Veeam for version 9.3.0.35057 or later to address the actively exploited vulnerabilities."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "published": "Sat, 05 Dec 2026 11:21:09 +0530",
+    "published_ts": 1796449869,
+    "summary": "U.S. cyber authorities have added three actively exploited security flaws in Ping Identity PingIDM and Microsoft Azure API Management to their catalog of dangerous vulnerabilities. Federal agencies must apply the necessary updates by December 2026.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-80325"
+    ],
+    "affected": [
+      "Ping Identity",
+      "PingIDM",
+      "ForgeRock Identity Management",
+      "Microsoft",
+      "Azure API Management"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses these identity or cloud management systems, your IT team should handle the updates.",
+    "action_it": "Apply the available patches provided by the vendors for the affected PingIDM and Azure API Management systems to protect against active exploitation."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "published": "Fri, 04 Dec 2026 14:18:19 -0500",
+    "published_ts": 1796411899,
+    "summary": "Hackers are actively exploiting a critical flaw in JetBrains TeamCity On-Premises to take control of build servers. This allows attackers to compromise software development pipelines.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "affected": [
+      "JetBrains TeamCity On-Premises"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your organization uses JetBrains TeamCity, your IT department must handle this security issue.",
+    "action_it": "Apply the available security updates from JetBrains for CVE-2026-136858 immediately and review build agent logs for any unauthorized activity."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Monash IVF data breach exposes fertility, patient data",
+    "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "published": "Sun, 06 Dec 2026 10:13:25 -0500",
+    "published_ts": 1796570005,
+    "summary": "Hackers broke into the computer network of the Australian healthcare company Monash IVF and stole patient health and fertility records. This matters because it exposes sensitive, private medical data to unauthorized people.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Monash IVF Group"
+    ],
+    "action_everyone": "Most people don't need to do anything, as this affected an Australian healthcare company. If you are a patient of Monash IVF, keep an eye out for official communications from the company and watch out for phishing scams using your personal details.",
+    "action_it": "Review network and system logs for unauthorized access, isolate any affected systems, and follow standard incident response procedures for healthcare data breaches."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "published": "Sat, 05 Dec 2026 15:33:30 -0500",
+    "published_ts": 1796502810,
+    "summary": "Analytics platform Mixpanel suffered a security breach after attackers exploited a flaw in a third-party software vendor to access its systems. This matters because customer data may have been exposed through the hacked vendor software.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Mixpanel"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your organization uses Mixpanel, your IT or security team should review the incident details and follow any guidance provided by Mixpanel.",
+    "action_it": "Review Mixpanel account access, monitor for suspicious activity related to third-party integrations, and await further guidance or indicators of compromise from Mixpanel."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "published": "Sat, 05 Dec 2026 10:05:15 -0500",
+    "published_ts": 1796483115,
+    "summary": "Router maker GL.iNet admitted it used hidden connections to access customer devices during a security incident response. This matters because accessing customer devices without permission raises serious privacy and security concerns.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "GL.iNet"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you use a GL.iNet router, check for any official security updates from the manufacturer.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "published": "Sat, 05 Dec 2026 11:25:22 +0530",
+    "published_ts": 1796450122,
+    "summary": "An Italian company sneaked a spyware app called UltraMob onto Apple's App Store, where it remained undetected for six months targeting iPhone users in Italy. This matters because it shows how malicious surveillance software can bypass Apple's security reviews to spy on users.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Apple App Store",
+      "iPhone"
+    ],
+    "action_everyone": "Most people don't need to do anything, as this app specifically targeted users in Italy under the name MySupport. If you live in Italy and previously downloaded an app called MySupport, you should delete it immediately.",
+    "action_it": "Review device management policies and monitor for unauthorized applications or suspicious surveillance tools, particularly if managing devices for users in the affected region."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "published": "Fri, 04 Dec 2026 16:56:42 -0500",
+    "published_ts": 1796421402,
+    "summary": "The official website of computer accessory maker G.SKILL was hacked to replace software downloads with malicious versions. This matters because anyone downloading software from the site during this time could have installed a hidden backdoor allowing unauthorized access to their Windows computer.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "G.SKILL"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you recently downloaded software from the G.SKILL website, do not run it, and run a full security scan on your computer.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "published": "Fri, 04 Dec 2026 21:46:11 +0530",
+    "published_ts": 1796400971,
+    "summary": "Hackers are using a newly discovered espionage tool called HiveMind to target organizations in Russia and Belarus. This malicious software allows attackers to run over 50 different commands to spy on infected systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "published": "Sat, 05 Dec 2026 09:10:19 -0500",
+    "published_ts": 1796479819,
+    "summary": "Fraudsters are using fake app store pages to trick people into downloading gambling scams. This matters because it steals money and personal information from unsuspecting users.",
+    "image": "",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "Google Play",
+      "App Store"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "FBI urges automated defenses against AI-powered cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "published": "Sun, 06 Dec 2026 12:23:14 -0500",
+    "published_ts": 1796577794,
+    "summary": "The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government and critical infrastructure. Defenders are urged to use automated tools to keep up with the speed of these attacks.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+        "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+      }
+    ],
+    "category": "Threat Actor",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "published": "Sat, 05 Dec 2026 14:29:11 -0500",
+    "published_ts": 1796498951,
+    "summary": "AI researchers at Anthropic and OpenAI discovered fundamental mathematical weaknesses in the cryptography that secures the internet. While these flaws have always existed, the discovery prompted a U.S. government warning.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+        "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+      }
+    ],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+    "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "published": "Fri, 04 Dec 2026 13:09:49 -0500",
+    "published_ts": 1796407789,
+    "summary": "Google Chrome will stop trusting certain common website security keys starting in March 2027 to prepare for future quantum computers. Websites using these older keys will show a warning page to visitors.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+        "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+      }
+    ],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Google Chrome"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "The State of Cybersecurity in the Age of AI",
+    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "published": "Sat, 05 Dec 2026 16:46:48 +0530",
+    "published_ts": 1796469408,
+    "summary": "An industry report discusses how artificial intelligence and cloud computing are changing the cybersecurity landscape. It highlights that attackers are using more sophisticated methods while organizations try to adapt.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+    "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "published": "Fri, 04 Dec 2026 10:00:10 -0500",
+    "published_ts": 1796396410,
+    "summary": "The rise of artificial intelligence is making it much easier for both hobbyists and attackers to modify devices and launch cyberattacks. This matters because it removes technical barriers, allowing inexperienced people to carry out sophisticated hacks.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
