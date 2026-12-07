@@ -1,0 +1,296 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "published": "Mon, 07 Dec 2026 18:26:26 +0530",
+    "published_ts": 1796648186,
+    "summary": "TeamViewer released updates to fix a maximum-severity security flaw that could let hackers run unauthorized code remotely. Users and organizations need to update their software immediately to stay safe.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "TeamViewer urges customers to patch max severity RCE chain",
+        "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-125690"
+    ],
+    "affected": [
+      "TeamViewer"
+    ],
+    "action_everyone": "If you use TeamViewer on your computer, check for updates right away through the app or download the latest version from their official website to protect your device.",
+    "action_it": "Apply TeamViewer's security updates across all supported platforms immediately to patch the critical vulnerability chain."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+    "published": "Mon, 07 Dec 2026 04:34:17 -0500",
+    "published_ts": 1796636057,
+    "summary": "Hackers are actively exploiting a security flaw in Microsoft Azure's API management system to steal sensitive login credentials. Government agencies have been ordered to fix the issue immediately.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-139934"
+    ],
+    "affected": [
+      "Microsoft",
+      "Azure"
+    ],
+    "action_everyone": "Most people don't need to do anything. This flaw affects cloud technology used by organizations and developers rather than personal home devices.",
+    "action_it": "IT and security teams should follow CISA directives to mitigate the Azure API Management flaw and check for any signs that API credentials have been compromised."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "published": "Mon, 07 Dec 2026 03:30:41 -0500",
+    "published_ts": 1796632241,
+    "summary": "Hackers are actively exploiting a critical vulnerability in Microsoft Exchange Server webmail. This flaw allows malicious code to run when a user opens a specially crafted email, though no official software patch is currently available.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+        "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "affected": [
+      "Microsoft Exchange Server",
+      "Outlook Web Access"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Microsoft Exchange Server for its email, your IT team should already be on it.",
+    "action_it": "Apply the mitigations shared by Microsoft immediately, as no software patch is currently available for CVE-2026-145693."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+    "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+    "published": "Mon, 07 Dec 2026 11:12:14 +0530",
+    "published_ts": 1796622134,
+    "summary": "Apache warned of a critical security flaw in its Submarine machine learning platform that lets attackers bypass access rules. No software update is planned to fix the issue.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-129817"
+    ],
+    "affected": [
+      "Apache Submarine"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Apache Submarine, your IT team should be aware that no official patch is coming.",
+    "action_it": "Review your Apache Submarine deployment and restrict access to the affected APIs, as the vendor has no plans to release a patch."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "published": "Mon, 07 Dec 2026 13:25:28 -0500",
+    "published_ts": 1796667928,
+    "summary": "Hackers broke into two automated accounts belonging to HashiCorp to steal sensitive keys used to publish software. This matters because the stolen keys could allow attackers to distribute fake or malicious updates to widely used tools like Terraform.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "HashiCorp",
+      "Vault",
+      "Terraform"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace or development team uses HashiCorp tools, your IT team should monitor for official security updates and advisories.",
+    "action_it": "Revoke compromised credentials immediately, audit GitHub repository workflows for unauthorized changes, and investigate access logs for signs of suspicious activity across affected repositories."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "published": "Mon, 07 Dec 2026 23:20:04 +0530",
+    "published_ts": 1796665804,
+    "summary": "An unknown hacker used an artificial intelligence assistant to break into three organizations' servers. They stole about 9,000 multi-factor authentication secrets, which are the security codes used to verify users' identities.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Apereo CAS"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your organization uses Apereo CAS, your IT team will need to handle the security response.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "published": "Mon, 07 Dec 2026 21:42:42 +0530",
+    "published_ts": 1796659962,
+    "summary": "This week's security news covers various digital threats, including a zero-day vulnerability in Microsoft Exchange, iPhone exploit kits, and malicious software tools. These incidents show how attackers can compromise systems even when users follow safe online practices.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Microsoft Exchange",
+      "iPhone"
+    ],
+    "action_everyone": "Most people don't need to do anything right now. If you use Microsoft Exchange or an iPhone, keep an eye out for official updates from Microsoft and Apple and install them as soon as they become available.",
+    "action_it": "Review security alerts regarding the mentioned Microsoft Exchange zero-day and iPhone exploit kits. Apply vendor patches and security updates as soon as they are released, and monitor network logs for unusual activity."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "NRG Energy discloses data breach exposing customer information",
+    "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+    "published": "Mon, 07 Dec 2026 06:18:27 -0500",
+    "published_ts": 1796642307,
+    "summary": "Fortune 500 company NRG Energy suffered a data breach where attackers stole customer personal information. This matters because exposed personal data can be used by criminals to target customers with scams or identity theft.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "NRG Energy"
+    ],
+    "action_everyone": "Most people don't need to do anything, unless you are a customer of NRG Energy. If you are a customer, watch out for suspicious emails or phone calls asking for your personal details.",
+    "action_it": "Review security logs for unauthorized access and monitor systems for further indicators of compromise following the disclosure."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "LG Energy Solution cyberattack disrupts global production",
+    "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+    "published": "Mon, 07 Dec 2026 15:30:40 -0500",
+    "published_ts": 1796675440,
+    "summary": "LG Energy Solution shut down its global factories after detecting a cyberattack over the weekend. The incident has disrupted the company's battery production worldwide.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "LG Energy Solution"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+    "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+    "published": "Mon, 07 Dec 2026 10:00:10 -0500",
+    "published_ts": 1796655610,
+    "summary": "Cybercriminals are using the anticipated launch of the video game GTA VI to trick people into downloading malicious software that steals personal and work information. This matters because compromised gaming computers can act as an open door for attackers to access corporate networks and data.",
+    "image": "",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "GTA VI"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "DoorDash hack allegedly exposed 274 million email addresses",
+    "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "published": "Mon, 07 Dec 2026 09:51:42 -0500",
+    "published_ts": 1796655102,
+    "summary": "Hackers allegedly obtained and leaked 274 million email addresses from a recent DoorDash security breach. This matters because exposed email addresses can be used by scammers to target people with phishing attacks and spam.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "DoorDash"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "published": "Mon, 07 Dec 2026 13:58:10 +0530",
+    "published_ts": 1796632090,
+    "summary": "A hacker group named Patchwork is running cyber spying campaigns against government and telecom organizations in Pakistan, China, and Sri Lanka. They are using malicious software called BADNEWS to infiltrate these targets.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1600/badnews.png",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Government entities in Pakistan, China, and Sri Lanka",
+      "Telecommunications organizations in Pakistan, China, and Sri"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+    "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "published": "Sun, 06 Dec 2026 16:27:55 -0500",
+    "published_ts": 1796592475,
+    "summary": "An open-source trap designed to catch hackers exploits a security flaw in the ARTEX AI framework to turn the tables and compromise the attacker's environment. This highlights a growing trend of defensive tools actively striking back against malicious systems.",
+    "image": "",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "ARTEX AI"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "published": "Mon, 07 Dec 2026 19:14:30 +0530",
+    "published_ts": 1796651070,
+    "summary": "Attackers are using artificial intelligence to alter their tactics and bypass basic security alarms. Organizations need better security tools that connect related suspicious activities instead of looking at them one by one.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+    "published": "Mon, 07 Dec 2026 17:09:40 +0530",
+    "published_ts": 1796643580,
+    "summary": "Poland's Prime Minister stated that the creator of the Pegasus spyware had full access to private data collected from spying on political opponents. This reveals that sensitive information gathered through government surveillance was shared with a private foreign company.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCIbQrnxPMbVpUCRJtTx5XC1DQX3pbfh22jXqOiLVomD-1nvl6fwVjv_pxjnHzR635ZDS0LxFa947XyvW67cce8MelPRdpzOAqYYuP23VGgCM6pATplgD0s815FDZoUFEGjbaGHxDkZ_I5_kS-P6BYpohyBhFgyOYdOXDX4dkKGFb2fsx0pKEgYj_6w0jj/s1600/nso-group.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "NSO Group"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
