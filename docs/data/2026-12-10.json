@@ -1,0 +1,307 @@
+[
+  {
+    "source": "BleepingComputer",
+    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+    "published": "Thu, 10 Dec 2026 17:37:40 -0500",
+    "published_ts": 1796942260,
+    "summary": "Hackers are actively attacking a security flaw in Palo Alto Networks PAN-OS firewall software. This vulnerability could disrupt firewall operations and requires immediate attention.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+        "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-0342"
+    ],
+    "affected": [
+      "Palo Alto Networks",
+      "PAN-OS"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Palo Alto Networks equipment, your IT team should already be on it.",
+    "action_it": "Apply the security updates provided by Palo Alto Networks for PAN-OS to address the vulnerability, and check your systems for signs of compromise."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+    "published": "Thu, 10 Dec 2026 15:18:19 -0500",
+    "published_ts": 1796933899,
+    "summary": "Microsoft has released an emergency security update for a critical vulnerability in its web server software that is actively being exploited by attackers. The flaw allows malicious actors to compromise systems running affected ASP.NET and IIS setups.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFml9jAowMO56nuqSTdxo67vLoHOAAYZmBVhRRe-6pFk0NCBxe3Sz-dyYvzGrcTAyaggINoGOvQi-LcyfYgVqm9_IDWrVghiQCB_-icN6Y51a2beYl4t-sjqdDvvf5X3-fNcXhDj6RnvINg9GB0UPfwwiKgAesJsU6M51sbWtT-k-HyEa0ypglSJogQmM/s1600/asp.net.png",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+        "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "affected": [
+      "Microsoft",
+      "ASP.NET",
+      "Internet Information Services (IIS)"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you manage web servers or your workplace uses Microsoft IIS, your IT team needs to apply the emergency update immediately.",
+    "action_it": "Apply Microsoft's emergency security updates for CVE-2026-142748 immediately and review web server logs for signs of compromise."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "published": "Fri, 11 Dec 2026 00:14:25 +0530",
+    "published_ts": 1796928265,
+    "summary": "Hackers are actively exploiting a critical security flaw in Fortinet FortiManager and FortiAnalyzer that lets attackers run harmful code without logging in. This vulnerability poses an immediate danger to organizations using these network management tools.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "affected": [
+      "Fortinet FortiManager",
+      "FortiAnalyzer"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Fortinet products, your IT and security team should handle this.",
+    "action_it": "Review Fortinet's advisory immediately to apply available patches or mitigation steps for CVE-2026-147577, and monitor systems for signs of unauthorized access."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "published": "Thu, 10 Dec 2026 18:15:51 -0500",
+    "published_ts": 1796944551,
+    "summary": "An unsecured server used by ransomware attackers exposed a list of 238 compromised corporate security gateways across 27 countries. This matters because the hackers used these hacked entry points to steal login details and break into corporate computer networks.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Fortinet",
+      "FortiGate"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses FortiGate equipment, your IT and security teams will need to investigate and secure your systems.",
+    "action_it": "Review FortiGate firewalls for unauthorized access, check device logs for signs of compromise, and ensure all credentials and administrative access controls are thoroughly audited."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+    "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+    "published": "Thu, 10 Dec 2026 16:38:10 -0500",
+    "published_ts": 1796938690,
+    "summary": "A new malicious software called TurnTag was used to attack U.S. water utilities by altering settings on industrial controllers. This matters because it shows attackers are actively targeting critical water infrastructure.",
+    "image": "",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Rockwell Automation CompactLogix",
+      "ControlLogix"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace operates water utility or industrial control systems, your IT and security teams should review the incident details and ensure proper monitoring is in place.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+    "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+    "published": "Thu, 10 Dec 2026 23:13:18 +0530",
+    "published_ts": 1796924598,
+    "summary": "Security researchers found unpatched flaws in a popular Python tool called orjson that could let attackers run malicious code. There is currently no fixed version available to download.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "orjson"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a developer or your workplace uses the orjson Python library, be aware that these flaws are currently unpatched.",
+    "action_it": "Avoid using orjson to process untrusted or attacker-influenced data until a patch is released, and monitor the library for official updates."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+    "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+    "published": "Thu, 10 Dec 2026 21:53:21 +0530",
+    "published_ts": 1796919801,
+    "summary": "Two newly discovered security flaws in the Linux kernel allow a standard user to gain complete administrative control over an unpatched machine. This matters because it gives attackers a direct path to take over affected systems if they already have low-level access.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWVvLpsfydgORklRIRCpnn7a-kpcia3-9Gj4gYqiQMeBAfnQLwiweNjPWG7-4KQJIH1AUbbhzeG80umPBHb05hZUgO7c5wjDadlc1SL2zLbP5Ul0jaSuPn25dvzd0i_aWosv-Z2nUT5e2xALVY4gyRab_kPTl9xtDja57yWQOULtjJtDEAot6yf3jW61A/s1600/linux-tcp-flaws.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Linux kernel"
+    ],
+    "action_everyone": "Most people don't need to do anything, as these bugs affect Linux server and computer systems rather than everyday consumer devices. If you manage your own Linux system, watch for updates from your operating system provider.",
+    "action_it": "Apply the latest security updates for the Linux kernel as soon as they are made available by your distribution vendor."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Nestlé confirms cyberattack impacting customer, partner data",
+    "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+    "published": "Thu, 10 Dec 2026 09:04:41 -0500",
+    "published_ts": 1796911481,
+    "summary": "Nestlé confirmed a cyberattack that allowed unauthorized people to access information belonging to its employees, customers, and business partners. This matters because sensitive personal and business data has been exposed.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Nestlé"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a Nestlé customer, employee, or partner, watch out for suspicious emails or messages asking for your personal information.",
+    "action_it": "Review access logs for unauthorized activity and secure any compromised accounts or systems associated with the incident."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+    "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+    "published": "Thu, 10 Dec 2026 16:15:54 +0530",
+    "published_ts": 1796899554,
+    "summary": "Hackers are using fake security checks to trick cryptocurrency users into running malicious commands on their computers. This allows attackers to install harmful software and abuse a legitimate AI coding tool for attacks.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhko0z3lSrYJ4YOdLxJpTCcgvHnXGUVshQnkJXRa9xKe9dRG3ZhmCMaoLCuYEL1Xz3iM3VI5uLR30GmgO8ZQ_GR173PdlV9aBlkHtWOZnkQurFAwMvyXbZp2sBEz-Ze_HHqHGvhwd-nWTunvMa-jHDdwt7mKLG2y1STGoYCdXTjtRe70d45FlYHZPd1gVEE/s1600/opencode.png",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "OpenCode",
+      "Windows"
+    ],
+    "action_everyone": "Be extremely cautious if a website asks you to copy and paste code or commands to prove you are human. Most people do not need to do anything special right now, but never paste commands into your Windows Run dialog box from an untrusted website.",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+    "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+    "published": "Thu, 10 Dec 2026 14:39:59 -0500",
+    "published_ts": 1796931599,
+    "summary": "The FBI revealed that a September cyberattack by the ShinyHunters extortion gang exposed the personal information of at least 100,000 people. The total number of affected individuals is expected to grow as the investigation continues.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "FBI"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+    "published": "Thu, 10 Dec 2026 23:37:02 +0530",
+    "published_ts": 1796926022,
+    "summary": "A weekly security roundup highlights various digital threats including a zero-click remote code execution flaw in NVIDIA software, a returning Linux backdoor, and an antivirus-killing driver. These incidents demonstrate how routine software and tools can sometimes be manipulated by malicious actors.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGp3SpAEXgsgdjjfUaHLxKLfh2vE0Irquv4WGJ_xoBFoAVPryLJ9ZFZMxX0hptHkzN0SV8FW2KXPQ8EKLBooa7aGvee1yUX9e8o-j0JO58mmM445ibfuO9_cix2vmret4wF18mWFjvCUrzJ67qj2Z1aTXzhhn6pdipmyqJqkC0ofCeWLrjLtPfQO80xvnY/s1600/tday-dec.png",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "NVIDIA",
+      "Linux"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+    "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+    "published": "Thu, 10 Dec 2026 07:15:11 -0500",
+    "published_ts": 1796904911,
+    "summary": "ChatGPT and Codex web services experienced widespread outages affecting conversations and features. OpenAI has confirmed the issues and is rolling out a fix.",
+    "image": "",
+    "also_covered": [],
+    "category": "Other",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex Web"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft fixes printing issues triggered by security updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+    "published": "Thu, 10 Dec 2026 05:52:26 -0500",
+    "published_ts": 1796899946,
+    "summary": "Microsoft released a fix for a problem that stopped printing from working properly after installing November 2026 security updates. This matters because it disrupted document printing for Windows users until the fix was applied.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "Microsoft Windows"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+    "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+    "published": "Thu, 10 Dec 2026 12:28:06 -0500",
+    "published_ts": 1796923686,
+    "summary": "Wazuh published guidance on how security teams can proactively hunt for advanced cyber threats that bypass standard automated security tools. It helps organizations uncover hidden compromises involving cloud credentials, Linux systems, and Windows persistence.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Wazuh",
+      "AWS",
+      "Linux",
+      "Windows"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+    "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+    "published": "Thu, 10 Dec 2026 16:49:29 +0530",
+    "published_ts": 1796901569,
+    "summary": "A recent security analysis found that 84% of cyberattacks use normal administrative tools already installed on computers, making them hard to spot. This matters because it is difficult for security teams to tell the difference between normal work activity and malicious hacking.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBEHOZVVRowm3KL29EyL4s-jmWUdig5nBgaXhxA9pyGTvrSMfXntIirVVPGXc4zY510rxObz1I9Cl7FlzwLm2FZ99zxlxlYW1adfG7wRABzJ4fYJAxlrCNqfDHqlDpeOBpYEetPUqPYJfjfcd70BmP1AFoWY5Zi_P6jokT8T0JNYXowJlXyxWN5FFx4JI/s1600/powershell-bit.jpg",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
