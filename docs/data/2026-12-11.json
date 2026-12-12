@@ -1,0 +1,300 @@
+[
+  {
+    "source": "BleepingComputer",
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "published": "Fri, 11 Dec 2026 12:48:35 -0500",
+    "published_ts": 1797011315,
+    "summary": "Severe, unpatched security flaws have been discovered in a popular Python library called orjson, which could let attackers run malicious code or access sensitive data. There are no official patches available yet to fix these issues.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "orjson"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a developer using this Python library in your projects, be aware that no fix is currently available.",
+    "action_it": "IT and development teams using the orjson library should monitor the project for official patches and consider restricting its use or implementing compensating controls until a fix is released."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "published": "Fri, 11 Dec 2026 22:11:37 +0530",
+    "published_ts": 1797007297,
+    "summary": "Hackers are actively exploiting a critical security flaw in Vite to install malicious software on compromised computers. This matters because it allows attackers to take control of systems using this popular development tool.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "affected": [
+      "Vite"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a software developer using Vite, check with your team or check for the latest security updates from Vite.",
+    "action_it": "Apply the latest security updates for Vite to address CVE-2026-140097 and monitor development servers for signs of unauthorized access or shellcode execution."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "published": "Fri, 11 Dec 2026 04:34:17 -0500",
+    "published_ts": 1796981657,
+    "summary": "F5 Networks warned customers that security flaws in its BIG-IP APM and AI security tools are being actively exploited by attackers. Immediate patching is required to prevent unauthorized access.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "F5 Networks",
+      "BIG-IP APM",
+      "AI Guardrails",
+      "AI Red Team"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses F5 products, your IT team should already be on it.",
+    "action_it": "Apply F5's patches immediately for the vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team, and check system logs for signs of compromise."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+    "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "published": "Fri, 11 Dec 2026 12:36:30 +0530",
+    "published_ts": 1796972790,
+    "summary": "Citrix has released security updates to fix six critical security flaws in its NetScaler products. These flaws could allow attackers to take over systems or bypass security checks.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+        "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "NetScaler ADC",
+      "NetScaler Gateway",
+      "NetScaler Console",
+      "Citrix"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Citrix NetScaler products, your IT team should apply the latest updates.",
+    "action_it": "Apply Citrix's security updates immediately to address the six critical NetScaler flaws."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Czech government shuts down IT systems to contain cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+    "published": "Fri, 11 Dec 2026 13:20:25 -0500",
+    "published_ts": 1797013225,
+    "summary": "The Czech Ministry of the Interior shut down its computer systems to stop a major cyberattack. This emergency step helps prevent the attackers from stealing data or spreading further inside the network.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Ministry of the Interior in Czechia"
+    ],
+    "action_everyone": "Most people don't need to do anything. This incident affects a specific government agency overseas.",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "FL Studio tells users 'please update' to fix code execution flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+    "published": "Fri, 11 Dec 2026 12:30:58 -0500",
+    "published_ts": 1797010258,
+    "summary": "Makers of the FL Studio music software are urging users to install an important update to fix a security flaw. Opening a specially crafted project file could allow someone to run malicious code on your computer.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Image-Line",
+      "FL Studio",
+      "FruityLoops"
+    ],
+    "action_everyone": "If you use FL Studio or FruityLoops, you should check for software updates and install the latest version immediately. Do not open project files sent to you by people you do not trust.",
+    "action_it": "Ensure all installations of FL Studio are updated to the latest patched version to protect against malicious project files."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "published": "Fri, 11 Dec 2026 19:07:18 +0530",
+    "published_ts": 1796996238,
+    "summary": "Hackers are actively probing servers for a newly patched Windows vulnerability called IIS2Bleed. If exploited, attackers could use this flaw to steal sensitive data from computer memory.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0Cj8SE-sjfhYYrAFk7M_C2UdvXFNRAUzcHcDTB0fSjUdUiMFQqTO0Itz1ZniRESQV2xq50m-dBawmTR263eNmLyNO6XNL7nsRsofYxBHLgrTXlSMNAjUdNNZ88VgM90J1WdtamWql9JcUA6N_O9QEH_bMDOyfDL6ctlAzsswWGr2jRs9gkkhF8X9OPsDs/s1600/iis2bleed-hack.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "affected": [
+      "Microsoft",
+      "Windows HTTP.sys driver"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Microsoft servers, your IT team should already be on it.",
+    "action_it": "Apply the official Microsoft patch for CVE-2026-145705 and monitor server logs for probing activity."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "published": "Fri, 11 Dec 2026 17:30:03 +0530",
+    "published_ts": 1796990403,
+    "summary": "Hackers accessed about 4,300 internal code repositories belonging to GitHub's enterprise customers during a security breach in May. GitHub has now finished its review and notified the affected organizations.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1600/github-breach.jpg",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+        "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+      }
+    ],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "GitHub"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses GitHub, your IT or security team will contact you if your data was affected.",
+    "action_it": "Review notifications from GitHub to see if your organization's data was exposed, and follow their guidance for affected accounts."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    "published": "Fri, 11 Dec 2026 15:16:48 -0500",
+    "published_ts": 1797020208,
+    "summary": "Irish airline Ryanair reported a data breach at its payment service provider, APEXX, which exposed the personal information of 500,000 passengers. This matters because leaked passenger data could be used by criminals for phishing scams or identity theft.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Ryanair",
+      "APEXX"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+    "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+    "published": "Fri, 11 Dec 2026 14:28:28 -0500",
+    "published_ts": 1797017308,
+    "summary": "A cloud service outage has left Logitech Harmony universal remote users unable to control their home theater equipment for days. This matters because it highlights how internet-dependent smart home devices can completely stop working when company servers go down.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "Logitech"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+    "published": "Fri, 11 Dec 2026 03:23:15 -0500",
+    "published_ts": 1796977395,
+    "summary": "Microsoft is working to fix a bug caused by the December security update that stops some users from logging in with Windows Hello. This matters because it locks affected people out of signing into their accounts normally.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "Microsoft",
+      "Windows",
+      "Windows Hello"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+    "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+    "published": "Fri, 11 Dec 2026 12:09:20 -0500",
+    "published_ts": 1797008960,
+    "summary": "Police have seized websites belonging to the Chaos ransomware gang and linked them to the BlackSuit group. This action follows ongoing international law enforcement efforts against cybercrime operations.",
+    "image": "",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Chaos ransomware",
+      "BlackSuit ransomware"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+    "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+    "published": "Fri, 11 Dec 2026 10:01:11 -0500",
+    "published_ts": 1797001271,
+    "summary": "Businesses often overlook mobile networks when securing their digital systems. Security experts recommend treating mobile connectivity as critical infrastructure to defend against threats at the telecom level.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "Krebs on Security",
+    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+    "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+    "published": "Fri, 11 Dec 2026 13:07:34 +0000",
+    "published_ts": 1796994454,
+    "summary": "A cryptocurrency exchange sanctioned by the U.K. for laundering money is rebranding as \"Enigmoss\" and adopting a botnet-like setup to quickly change its web addresses if authorities try to shut it down. This matters because it shows how illicit financial services continually evolve to evade law enforcement.",
+    "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/cryptomus-heleket-appeal.png",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Cryptomus",
+      "Enigmoss"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "published": "Fri, 11 Dec 2026 18:10:00 +0530",
+    "published_ts": 1796992800,
+    "summary": "An automated AI agent successfully bypassed pricing controls on a retail website by purchasing an item for one cent. This matters because it highlights how automated testing can uncover subtle flaws where websites blindly trust customer-supplied data.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgpo42tsZt0MMTFKzUF27Uy1hMHsEg2AcZO3FqiwnoOIrLsfiZp37W4eOOkCnZaru9ZHDAThfhIKUYEWrmXLffZUr6bTuzRDdAQp7clMElq65aYRcz3dz3pbvL-GnzPEZ2qrJKI-MQctbpYXRdgRmrQqQPBhd1v74mUu6iwScTm2AyEP8mmUayYStJHgo/s1600/pentera.jpg",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Pentera"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
