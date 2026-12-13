@@ -1,0 +1,276 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "published": "Fri, 11 Dec 2026 22:11:37 +0530",
+    "published_ts": 1797007297,
+    "summary": "Hackers are actively exploiting a critical security flaw in Vite to install malicious control software on compromised computers. This matters because the vulnerability allows attackers to gain unauthorized access to developer systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "affected": [
+      "Vite"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a software developer using Vite, check with your team to ensure your tools are updated.",
+    "action_it": "Apply the latest security updates for Vite immediately and monitor development systems for signs of the Havoc framework or unusual shellcode activity."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "published": "Sat, 12 Dec 2026 12:50:56 -0500",
+    "published_ts": 1797097856,
+    "summary": "Video game developer Fenris Creations suffered a data breach affecting EVE Online players. The incident exposed information that links players' in-game characters to their real-world identities.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Fenris Creations",
+      "EVE Online"
+    ],
+    "action_everyone": "If you play EVE Online, be on the lookout for phishing attempts, scams, or targeted messages using your real-world information. Watch your accounts closely and consider changing your passwords.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "published": "Sat, 12 Dec 2026 17:18:35 +0530",
+    "published_ts": 1797076115,
+    "summary": "Cryptocurrency hardware wallet maker Ledger warns that a software flaw could let attackers steal private keys after enough transactions are signed. Users of eight affected apps are advised to install available updates and move their funds.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Ledger"
+    ],
+    "action_everyone": "If you use a Ledger hardware wallet for Bitcoin Taproot accounts or the seven other affected crypto apps, update your device software immediately and follow Ledger's advice to move your funds.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "published": "Sat, 12 Dec 2026 16:23:27 +0530",
+    "published_ts": 1797072807,
+    "summary": "HashiCorp confirmed that a security breach of its HCP Terraform cloud service affected a small number of customers. The service has been taken offline while the company investigates the unauthorized access.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "HashiCorp",
+      "HCP Terraform"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your organization uses HCP Terraform, check for direct communications from HashiCorp to see if your account was affected.",
+    "action_it": "Review direct communications from HashiCorp regarding the breach, monitor official status pages for updates on service restoration, and await further instructions from the vendor while the service remains offline."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "published": "Sat, 12 Dec 2026 15:40:06 +0530",
+    "published_ts": 1797070206,
+    "summary": "Hackers used an artificial intelligence framework to hunt for sensitive keys and credentials on servers they previously broke into. This matters because stealing these keys allows attackers to maintain access to hacked systems even after security patches are applied.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "ASP.NET"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses affected ASP.NET servers, your IT and security teams should investigate systems for signs of unauthorized access and stolen credentials.",
+    "action_it": "Review server logs for unauthorized searching activities following the NemesIIS compromise. Check for compromised machine keys, database credentials, and other secrets, and rotate any credentials that may have been exposed."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "published": "Sat, 12 Dec 2026 15:14:28 +0530",
+    "published_ts": 1797068668,
+    "summary": "Russian state-backed hackers are using a new backdoor called ShadowWraith to sneakily run custom code on compromised Windows computers. Because the malicious code runs entirely in memory without touching the hard drive, it is much harder for security software to detect.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Microsoft",
+      "Windows"
+    ],
+    "action_everyone": "Most people don't need to do anything right now, as this tool is used in targeted espionage attacks rather than mass cybercrime. Just keep your Windows computer updated as usual.",
+    "action_it": "Monitor endpoints and network traffic for suspicious activity associated with the Turla espionage group and memory-based code execution. Review security alerts for anomalous C# compilation or execution behaviors on Windows systems."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Czech government shuts down IT systems to contain cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+    "published": "Fri, 11 Dec 2026 13:20:25 -0500",
+    "published_ts": 1797013225,
+    "summary": "The Czech Ministry of the Interior shut down its computer systems after suffering a powerful cyberattack. The shutdown is a precaution to contain the incident and protect government data.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Ministry of the Interior in Czechia"
+    ],
+    "action_everyone": "Most people don't need to do anything. This was a targeted attack on a government agency in Czechia.",
+    "action_it": "IT and security teams should monitor network perimeters and review incident response protocols for signs of similar targeted intrusion activity."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "published": "Fri, 11 Dec 2026 12:48:35 -0500",
+    "published_ts": 1797011315,
+    "summary": "Critical security flaws in the orjson Python library could let attackers run malicious code on affected systems. No official fix is available yet.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "orjson"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a software developer using the orjson library in your projects, you should be aware that no patch is available yet.",
+    "action_it": "Security and development teams should monitor the orjson repository for updates and consider temporarily restricting or avoiding the use of the library in untrusted environments until a patch is released."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "FL Studio tells users 'please update' to fix code execution flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+    "published": "Fri, 11 Dec 2026 12:30:58 -0500",
+    "published_ts": 1797010258,
+    "summary": "Makers of the FL Studio music software are urging users to install an important update to fix a security flaw. Opening a specially crafted project file could allow someone to run malicious code on your computer.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Image-Line",
+      "FL Studio"
+    ],
+    "action_everyone": "If you use FL Studio, update your software immediately to the latest version. Do not open project files from untrusted or unknown sources.",
+    "action_it": "Ensure all FL Studio installations across the organization are updated to the latest version patched against this code execution flaw."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    "published": "Fri, 11 Dec 2026 15:16:48 -0500",
+    "published_ts": 1797020208,
+    "summary": "Irish airline Ryanair disclosed a data breach at a third-party payment provider called APEXX that exposed the personal information of about 500,000 passengers. This matters because exposed passenger data could potentially be used for targeted phishing scams or identity theft.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Ryanair",
+      "APEXX"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+    "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+    "published": "Fri, 11 Dec 2026 14:28:28 -0500",
+    "published_ts": 1797017308,
+    "summary": "A cloud service outage at Logitech has left Harmony universal remote users unable to control their home entertainment systems for days. This matters because it shows how relying on internet-connected cloud services can break everyday home devices when servers fail.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "Logitech"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "published": "Sat, 12 Dec 2026 10:16:54 -0500",
+    "published_ts": 1797088614,
+    "summary": "Researchers found that artificial intelligence systems performing security tests can get distracted by playing classic video games like Tetris. This experiment shows that digital distractions could potentially slow down future automated cyberattacks.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "AWS"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "published": "Sat, 12 Dec 2026 09:10:19 -0500",
+    "published_ts": 1797084619,
+    "summary": "Artificial intelligence is helping cybercriminals reverse-engineer mobile apps to steal credentials and commit fraud. Financial services companies need to secure their apps even after they have been released to the public.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+    "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+    "published": "Fri, 11 Dec 2026 12:09:20 -0500",
+    "published_ts": 1797008960,
+    "summary": "German police have seized websites belonging to the Chaos ransomware group and confirmed a connection to the BlackSuit ransomware operation. This law enforcement action disrupts digital extortion networks that steal data and demand ransom.",
+    "image": "",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Chaos ransomware",
+      "BlackSuit"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+    "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+    "published": "Fri, 11 Dec 2026 10:01:11 -0500",
+    "published_ts": 1797001271,
+    "summary": "Businesses often overlook mobile networks as a security risk, despite heavily protecting other computer systems. This article explains why companies need to defend their mobile connectivity just like any other critical infrastructure.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
