@@ -1,0 +1,299 @@
+[
+  {
+    "source": "BleepingComputer",
+    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+    "published": "Mon, 14 Dec 2026 16:56:54 -0500",
+    "published_ts": 1797285414,
+    "summary": "Hackers compromised the official notification feed for a popular WordPress plugin to inject malicious code into websites. This could allow attackers to hijack affected sites and steal information from visitors.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Popup Maker"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you run a WordPress website using the Popup Maker plugin, check your site for unauthorized changes and ensure your plugins are up to date.",
+    "action_it": "Review WordPress sites using the Popup Maker plugin for malicious JavaScript injections and ensure all plugins and feeds are monitored for unauthorized modifications."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Official Windows Mailbird installer compromised to push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "published": "Mon, 14 Dec 2026 15:59:49 -0500",
+    "published_ts": 1797281989,
+    "summary": "Attackers tampered with the official installer and update packages for the Mailbird email client on Windows to deliver malware. This breach could give unauthorized access to affected computers, using the same version number (4.38.2) for both safe and compromised files.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjufa4WH-gwZG87Nx0CJ_YmG5Bl46lkaI5zcJjhbr-0KbGKT38S4h4cHPw1YYPS3Koi9QUpLWViVaVhr_dhS5_v-UPTQYrpBe6-urLNhip6pY2PMNXpPtgfrb7e7TkY3cOuK6wYl6GMTOUjR1IjKe04m_UEvfxITL5SSIyQ6Ptcep1Ux44Y69PoOb6LU/s1600/mailbird.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+        "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+      }
+    ],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Mailbird"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you use the Mailbird email client on Windows, check with your IT team or the company's official site for guidance on whether your installation is safe.",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "published": "Mon, 14 Dec 2026 14:32:22 -0500",
+    "published_ts": 1797276742,
+    "summary": "A critical security flaw in the Python library fastcore remains unpatched five months after it was privately reported and exploit code was released. This matters because applications using fastcore may be vulnerable to attacks while the maintainer has not yet provided a fix.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "fastcore"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are an individual user, this is a developer tool issue rather than something affecting your personal phone or computer.",
+    "action_it": "Security teams and developers using fastcore should audit their codebases for its usage, monitor for official updates or patches from the maintainer, and consider restricting or avoiding vulnerable functions until a fix is released."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+    "published": "Mon, 14 Dec 2026 09:04:56 -0500",
+    "published_ts": 1797257096,
+    "summary": "Hackers exploited a flaw in Microsoft 365 called SoftSeal to send millions of convincing phishing emails disguised as trusted brands. This matters because the fake emails bypassed standard security checks and landed directly in user inboxes.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+        "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Microsoft 365"
+    ],
+    "action_everyone": "Most people don't need to do anything, but be extra cautious with unexpected emails from well-known brands. Always double-check links and sender details before clicking.",
+    "action_it": "Monitor email gateway logs for suspicious phishing campaigns bypassing authentication, and watch for further updates or guidance from Microsoft regarding the SoftSeal technique."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+    "published": "Mon, 14 Dec 2026 18:46:08 +0530",
+    "published_ts": 1797254168,
+    "summary": "Hackers compromised a software package used to connect artificial intelligence assistants to a research tool, hiding malicious software inside it. Anyone who downloads or uses this package could unknowingly install malware on their computer.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "zotero-mcp-server"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a developer or researcher who uses the zotero-mcp-server Python package, stop using it immediately and check your system for unauthorized changes.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "published": "Mon, 14 Dec 2026 15:33:00 +0530",
+    "published_ts": 1797242580,
+    "summary": "Attackers broke into some of Etherscan's servers by taking advantage of recently revealed security flaws in Microsoft software. This matters because it shows attackers are actively using these specific flaws to compromise server systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw746_jxrU3OTbYNuxrqemhYbOjMzxtbmKby75sPivuICLfn147kfgPafLDZ37SitSqnZx1_01BvmbMTwjDdaOgWgz4HP8fNP-KHeE9VDpp0uKy-kdQiv8QMm92hxQMuS1rDN8uHLQtjTkqzesokCTsdOgBby2Buci4CheSQt4qp8CaTBE2HuD6ov6Kdje/s1600/etherscan.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "affected": [
+      "Microsoft ASP.NET",
+      "Internet Information Services (IIS)",
+      "Etherscan"
+    ],
+    "action_everyone": "Most people don't need to do anything. This incident affected Etherscan's servers rather than personal home devices.",
+    "action_it": "Review servers running Microsoft ASP.NET and IIS, and apply available updates or mitigations for CVE-2026-142748 and CVE-2026-145705."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Deloitte discloses data breach affecting employee payroll info",
+    "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+    "published": "Mon, 14 Dec 2026 05:40:07 -0500",
+    "published_ts": 1797244807,
+    "summary": "Accounting firm Deloitte suffered a data breach where attackers accessed employee payroll records and personal information in September. This matters because sensitive staff data has been exposed, putting those individuals at risk of identity theft.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Deloitte"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft says December security updates may fail on some PCs",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+    "published": "Mon, 14 Dec 2026 06:46:23 -0500",
+    "published_ts": 1797248783,
+    "summary": "Microsoft is investigating an issue where December 2026 security updates are failing to install on some Windows PCs. This could leave certain systems unable to apply important security fixes.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "Microsoft",
+      "Windows"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+    "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "published": "Mon, 14 Dec 2026 11:36:17 -0500",
+    "published_ts": 1797266177,
+    "summary": "An international law enforcement operation arrested a suspect and disrupted hundreds of servers and domains linked to the Akira ransomware group. This significant takedown deals a major blow to a notorious cybercrime organization.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+        "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+      }
+    ],
+    "category": "Threat Actor",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Akira ransomware gang"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+    "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+    "published": "Mon, 14 Dec 2026 21:07:39 +0530",
+    "published_ts": 1797262659,
+    "summary": "This week's security news covers various sophisticated attacks, including a zero-day vulnerability in Microsoft IIS, iPhone spyware, and compromised hardware wallets. These incidents highlight threats that go beyond traditional phishing and trickery.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkvNFKEm3jNommpAtd-LGHp60A-ZRAYYlgOHphF7h_L3PHaItWwN0x8XvybQWGewOVW0fi6qZtGkOgtOuzqsLspk8jspZfjBxfskNPJUET4dG95Y4SqAJ7IdFpRoJ4RpWvROWqNk90XfdYAt7fIAroU6sRwALdOQy3PXcCmiNsyPO_MdSQ0oSId0KkFOhr/s1600/recap-monday.jpg",
+    "also_covered": [],
+    "category": "Other",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Microsoft",
+      "Apple"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Backup is now a security control: Building the 2027 MSP stack",
+    "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+    "published": "Mon, 14 Dec 2026 10:01:11 -0500",
+    "published_ts": 1797260471,
+    "summary": "Ransomware attackers are increasingly targeting backup systems to prevent victims from restoring their data. Security experts advise that backup tools must be treated as critical security controls rather than simple storage.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Kaseya"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "published": "Mon, 14 Dec 2026 18:46:33 +0530",
+    "published_ts": 1797254193,
+    "summary": "Researchers discovered that a U.S. security company supplied hidden software flaws used by spyware makers to hack phones from 2021 to 2024. This highlights how commercial companies supply powerful hacking tools to surveillance operations.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Intellexa",
+      "Kryptos Logic"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+    "published": "Mon, 14 Dec 2026 07:53:26 -0500",
+    "published_ts": 1797252806,
+    "summary": "Microsoft is reminding system administrators that Windows Server 2016 will stop receiving security updates next month. This matters because running software without security updates leaves systems vulnerable to newly discovered cyberattacks.",
+    "image": "",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Microsoft",
+      "Windows Server 2016"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+    "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+    "published": "Mon, 14 Dec 2026 17:10:03 +0530",
+    "published_ts": 1797248403,
+    "summary": "Security analysis highlights the need to protect CI/CD pipelines, which are automated tools used to build and deploy software. Because these pipelines often have direct access to production systems, they must be strictly controlled to prevent unauthorized access.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiguFMsoD-KSk8Xr41SntD7YxvawSE1mQeJNb9VlMbRH_uJvYgt7LJr3SzpRpJ5Xu-rXFRYyMayWw47k-4KGATCiFvgHktPqqYciwyEci7YN8YvuLYbsDQpe2RiC7YwPPaaStZbvJzCK_KnAu488jI4i5vXJCc0L2ro_4ugaZFuWvxfPb1CcRYYY0Nh-SY/s1600/keeper-sec.jpg",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+    "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+    "published": "Mon, 14 Dec 2026 14:58:23 +0530",
+    "published_ts": 1797240503,
+    "summary": "The Indian government has ordered messaging apps like WhatsApp, Telegram, and Signal to link all new and existing accounts to a physical phone SIM card by January 2027. This regulatory change aims to tighten user verification and security for messaging services in the country.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirhomM3jS3rkSuKPXtQ5Ekv_sxJw5yj6x4ncXkcxTr79Yy4Lz2eNEawJq6aWQ4MuqIheymC2fJUVOwEFzkBiZI405_9gyoXEm_eQI8XrfMDkKEviMjukcEGHcHJT56Aw867Q2J-gTCdGlqwGNcg3dCaiIPd7SnudUA9lMu02peLm5ZnruWNAG7TrsvFDmp/s1600/sim-binding.jpg",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "WhatsApp",
+      "Telegram",
+      "Signal"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
