@@ -5,7 +5,7 @@
     "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
     "published": "Tue, 15 Dec 2026 03:55:30 -0500",
     "published_ts": 1797324930,
-    "summary": "Hackers are using self-spreading malware to automatically attack Microsoft web servers using a critical flaw called NemesIIS. Major cybersecurity company Trend Micro also disclosed a data breach resulting from these attacks.",
+    "summary": "Hackers are using automated malware to spread and attack vulnerable Microsoft web servers using the NemesIIS flaw. This has already led to a data breach at cybersecurity company Trend Micro.",
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOqN_QNpuJV7P9AQ-8X2mRVg0I6BYKE4PKRk8-MsE7F0Fi6Lu01hT3ivBRA5ZJpnn3q986l0qVLImEKAVLxFDVbnb3ym_soBo7tQwj5WkWGhN1kRZKBCVVYZYes1S1G0lVNxggsIqMzyWvS8u22B5zAzjBFI-uD-Kqr3V_GkF9S9svApE3mLA5Xg9gIsJZ/s1600/name.jpg",
     "also_covered": [
       {
@@ -19,7 +19,7 @@
         "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
       }
     ],
-    "category": "Malware",
+    "category": "Breach",
     "severity": "Critical",
     "cves": [
       "CVE-2026-142748"
@@ -29,8 +29,8 @@
       "ASP.NET",
       "Trend Micro"
     ],
-    "action_everyone": "Most people don't need to do anything. If your workplace uses Microsoft web servers affected by this issue, your IT team should already be applying the necessary security updates.",
-    "action_it": "Apply the available patches for CVE-2026-142748 immediately and check your server logs for signs of unauthorized access or compromise."
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Microsoft IIS or ASP.NET servers, your IT team should already be securing them.",
+    "action_it": "Apply the available patches for CVE-2026-142748 immediately and check server logs for signs of unauthorized access or compromise."
   },
   {
     "source": "The Hacker News",
@@ -38,7 +38,7 @@
     "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
     "published": "Tue, 15 Dec 2026 18:05:00 +0530",
     "published_ts": 1797338100,
-    "summary": "An automated attacker is actively exploiting a critical security flaw in Citrix NetScaler systems to steal configuration files. This matters because it allows unauthorized outsiders to bypass security controls and access sensitive network resources.",
+    "summary": "An automated attacker is actively exploiting a critical security flaw in Citrix NetScaler systems to steal configuration files in rapid attacks. This matters because it allows unauthorized people to break in and potentially compromise the entire network.",
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg",
     "also_covered": [],
     "category": "Vulnerability",
@@ -47,11 +47,11 @@
       "CVE-2026-141110"
     ],
     "affected": [
-      "Citrix NetScaler Service Virtual Machine",
-      "Citrix NetScaler SVM"
+      "Citrix NetScaler Service Virtual Machine (SVM)",
+      "Citrix NetScaler"
     ],
-    "action_everyone": "Most people do not need to do anything. If your workplace uses Citrix NetScaler, your IT department should apply the available security patch immediately.",
-    "action_it": "Apply the official patch provided by Citrix for CVE-2026-141110 as soon as possible, and review system logs for any signs of unauthorized access or stolen configurations."
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Citrix NetScaler, your IT team should already be working on the security update.",
+    "action_it": "Apply the available security patches for CVE-2026-141110 immediately and review system logs for any signs of unauthorized access or stolen configurations."
   },
   {
     "source": "Krebs on Security",
@@ -59,18 +59,18 @@
     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "published": "Wed, 16 Dec 2026 03:00:29 +0000",
     "published_ts": 1797390029,
-    "summary": "Easy-to-use artificial intelligence tools are helping cybercriminals quickly find and exploit known security weaknesses in corporate and government systems. This is causing a wave of data breaches and tech outages across the United States.",
+    "summary": "Easy-to-use artificial intelligence attack tools are helping cybercriminals quickly find and exploit existing security weaknesses in companies and government agencies. This is leading to a surge in data breaches and tech outages because organizations have left old security problems unfixed.",
     "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png",
     "also_covered": [],
     "category": "Threat Actor",
     "severity": "High",
     "cves": [],
     "affected": [
-      "Corporate organizations in America",
-      "U.S. government systems"
+      "Corporate America",
+      "U.S. government"
     ],
-    "action_everyone": "Most people don't need to do anything special right now. Organizations should make sure their standard security updates are up to date.",
-    "action_it": "Prioritize patching known vulnerabilities and cleaning up accumulated security weaknesses, as automated tools are being used to rapidly find and exploit them."
+    "action_everyone": "Most people don't need to do anything special right now, but you should ensure your personal accounts use strong, unique passwords and turn on multi-factor authentication where available.",
+    "action_it": "IT and security teams should prioritize finding and fixing existing security flaws and outdated software in their networks before automated AI tools can target them."
   },
   {
     "source": "BleepingComputer",
@@ -78,7 +78,7 @@
     "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
     "published": "Tue, 15 Dec 2026 15:53:52 -0500",
     "published_ts": 1797368032,
-    "summary": "Hackers broke into part of the Redsys payment gateway in Spain, exposing the payment card data of 500,000 people. This breach puts those affected at risk of fraudulent charges if their card details are used maliciously.",
+    "summary": "Hackers breached the e-commerce payment gateway of Spanish payment processor Redsys, exposing the data of 500,000 credit cards. This incident puts those affected at risk of financial fraud and unauthorized transactions.",
     "image": "",
     "also_covered": [],
     "category": "Breach",
@@ -87,8 +87,8 @@
     "affected": [
       "Redsys"
     ],
-    "action_everyone": "Most people don't need to do anything, but if you used an e-commerce site utilizing Redsys recently, keep a close eye on your bank statements for unfamiliar transactions and report any suspicious activity to your bank immediately.",
-    "action_it": "Review payment gateway integrations and monitor networks for unauthorized access associated with the Redsys breach. Follow guidance from Redsys and relevant payment authorities as more details emerge."
+    "action_everyone": "Most people don't need to do anything, but if you used your credit card for an online purchase through Redsys, you should monitor your bank statements closely for any unusual charges and report them to your bank immediately.",
+    "action_it": "Review payment gateway transaction logs for suspicious activity and follow guidance from Redsys regarding compromised payment cards."
   },
   {
     "source": "BleepingComputer",
@@ -96,7 +96,7 @@
     "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
     "published": "Tue, 15 Dec 2026 15:00:03 -0500",
     "published_ts": 1797364803,
-    "summary": "Attackers compromised the update system for DEUTZ SerDia engine diagnostic software to spread data-stealing malware to hundreds of organizations. This supply-chain attack puts sensitive company data at risk of theft.",
+    "summary": "Attackers compromised the update system for DEUTZ SerDia engine diagnostic software to spread malware that steals sensitive information. Hundreds of organizations were affected by this supply-chain attack.",
     "image": "",
     "also_covered": [],
     "category": "Malware",
@@ -106,8 +106,26 @@
       "DEUTZ",
       "SerDia"
     ],
-    "action_everyone": "Most people do not need to do anything. If your workplace uses DEUTZ SerDia software, your IT or security team should check systems for signs of unauthorized access.",
-    "action_it": ""
+    "action_everyone": "Most people do not need to do anything. If your workplace uses DEUTZ SerDia software, your IT or security team will need to handle the response.",
+    "action_it": "Review systems that received updates through the SerDia infrastructure for signs of information-stealing malware and isolate affected endpoints."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "published": "Tue, 15 Dec 2026 21:52:43 +0530",
+    "published_ts": 1797351763,
+    "summary": "Attackers tampered with a software project's build system to steal confidential production secrets and dump them into public logs. This matters because it exposes sensitive credentials that could allow unauthorized access to systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbHvEFIj2ZdbM1hjNCqqefREg3Gp6CbdobbbFPmFBq1ba3uS2wagC5DZGwgO5AdYJqX2T93A-O72mXr0tR8GlhJgbXcUjHUIFghio_2FNnWCyAFiaNQbWvb-Z9XNY0YaLEYv_ctGExQjncFvJ0sMOLQ6rq5hkFD13zHFxoZ3-n91FB98y35tpeaC3Asu8V/s1600/bex.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "bex-co/bex"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you use or contribute to this specific project, change any compromised credentials immediately.",
+    "action_it": "Review GitHub Actions build logs for the affected repository to check if production secrets were leaked, and rotate any exposed credentials immediately."
   },
   {
     "source": "BleepingComputer",
@@ -115,7 +133,7 @@
     "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
     "published": "Tue, 15 Dec 2026 11:18:25 -0500",
     "published_ts": 1797351505,
-    "summary": "A phishing tool called Hostile Harbor has automatically stolen over 2,800 Microsoft 365 accounts across 265 organizations. This matters because the tool can bypass security controls and set up permanent access to stolen accounts in mere seconds.",
+    "summary": "A new automated phishing tool called Hostile Harbor has hijacked over 2,800 Microsoft 365 accounts across hundreds of organizations. This matters because it rapidly steals accounts and sets up lasting access in mere seconds.",
     "image": "",
     "also_covered": [],
     "category": "Malware",
@@ -124,7 +142,7 @@
     "affected": [
       "Microsoft 365"
     ],
-    "action_everyone": "Most people don't need to do anything immediately, but you should remain vigilant against suspicious emails and unexpected login prompts. If your workplace uses Microsoft 365, your IT team will handle the defense against this type of attack.",
+    "action_everyone": "Most people don't need to do anything immediately, but you should remain vigilant against unexpected login prompts. If your workplace uses Microsoft 365, your IT team will handle security controls.",
     "action_it": ""
   },
   {
@@ -133,7 +151,7 @@
     "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
     "published": "Tue, 15 Dec 2026 06:14:19 -0500",
     "published_ts": 1797333259,
-    "summary": "Australian retail giant Woolworths suffered a $180 million sales loss after a cyberattack forced them to shut down their online shopping service. This highlights how cyberattacks can cause massive financial and operational damage to large businesses.",
+    "summary": "Australian retail giant Woolworths suffered a $180 million sales loss after a cyberattack forced them to shut down their online shopping service. This highlights how major digital disruptions can cause massive financial damage to large companies.",
     "image": "",
     "also_covered": [],
     "category": "Breach",
@@ -143,7 +161,7 @@
       "Woolworths"
     ],
     "action_everyone": "Most people don't need to do anything. If you are a Woolworths customer, keep an eye on your accounts for any unusual activity.",
-    "action_it": "Review system logs, isolate affected online shopping platforms, and coordinate with incident response teams to investigate the breach."
+    "action_it": ""
   },
   {
     "source": "BleepingComputer",
@@ -151,54 +169,17 @@
     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
     "published": "Tue, 15 Dec 2026 03:47:51 -0500",
     "published_ts": 1797324471,
-    "summary": "Microsoft is releasing emergency updates to fix Windows startup failures caused by recent December 2026 hotpatch updates. This matters because affected computers may fail to start properly until the issue is fixed.",
+    "summary": "Microsoft is releasing emergency updates to fix startup failures caused by recent December 2026 hotpatch updates. Fixing this is important so that affected computers can boot up properly.",
     "image": "",
     "also_covered": [],
     "category": "Vulnerability",
     "severity": "High",
     "cves": [],
     "affected": [
-      "Microsoft",
-      "Windows"
+      "Microsoft Windows"
     ],
-    "action_everyone": "Most people don't need to do anything unless your computer fails to start. If you experience startup issues, look for official guidance from Microsoft to apply the emergency hotpatch.",
-    "action_it": "Apply Microsoft's emergency hotpatch updates to address the Windows startup failures affecting devices with the specified December 2026 hotpatch updates installed."
-  },
-  {
-    "source": "The Hacker News",
-    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-    "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-    "published": "Tue, 15 Dec 2026 21:52:43 +0530",
-    "published_ts": 1797351763,
-    "summary": "Hackers attacked the \"bex-co/bex\" software project by hiding secret-stealing code in its build process. This matters because it exposed production secrets in public logs, potentially giving unauthorized people access to sensitive systems.",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbHvEFIj2ZdbM1hjNCqqefREg3Gp6CbdobbbFPmFBq1ba3uS2wagC5DZGwgO5AdYJqX2T93A-O72mXr0tR8GlhJgbXcUjHUIFghio_2FNnWCyAFiaNQbWvb-Z9XNY0YaLEYv_ctGExQjncFvJ0sMOLQ6rq5hkFD13zHFxoZ3-n91FB98y35tpeaC3Asu8V/s1600/bex.jpg",
-    "also_covered": [],
-    "category": "Breach",
-    "severity": "Medium",
-    "cves": [],
-    "affected": [
-      "bex-co/bex"
-    ],
-    "action_everyone": "",
-    "action_it": ""
-  },
-  {
-    "source": "BleepingComputer",
-    "title": "Cloud security: Credentials can be rotated, but trust can't",
-    "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-    "published": "Tue, 15 Dec 2026 10:01:11 -0500",
-    "published_ts": 1797346871,
-    "summary": "A security incident involving HCP Terraform highlights the risks when cloud environments blindly trust external systems to issue login credentials. Changing passwords or tokens after an event is not enough if the underlying trust relationship is compromised.",
-    "image": "",
-    "also_covered": [],
-    "category": "Breach",
-    "severity": "Medium",
-    "cves": [],
-    "affected": [
-      "HCP Terraform"
-    ],
-    "action_everyone": "",
-    "action_it": ""
+    "action_everyone": "Most people don't need to do anything unless your computer is failing to start up after recent updates. If your PC is affected, watch for Microsoft's official guidance and emergency updates.",
+    "action_it": "Apply Microsoft's emergency hotpatch updates to resolve startup failures on devices affected by the specified December 2026 hotpatch updates."
   },
   {
     "source": "The Hacker News",
@@ -206,7 +187,7 @@
     "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
     "published": "Tue, 15 Dec 2026 19:57:17 +0530",
     "published_ts": 1797344837,
-    "summary": "Apple's latest iOS 27.3 update accidentally brings back a bug that leaks users' real IP addresses while using iCloud Private Relay. This matters because the feature is designed to hide browsing locations and protect user privacy.",
+    "summary": "Apple's latest iOS update accidentally brings back a bug that leaks users' real IP addresses while using iCloud Private Relay. This matters because the feature is supposed to hide user locations and browsing activity from websites.",
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN4tkekO8jaS3jwHrsY-hNnexOc4ue0Ow8k5Na_smjVcf4yDMwdirS_EDFfX-MxwKIQDB_MmFWM7_dK-RuA4djeLOe7KWHkI2I-f8fDz70cLxwdPM0soO4t1f_RXJYdAJtzaifq186n9wJFlfGimey1BRttpNWlVAu1tcXRgzpG5Xmx8jAJdtMgaMMZiCT/s1600/apple-ips.jpg",
     "also_covered": [],
     "category": "Vulnerability",
@@ -221,30 +202,12 @@
     "action_it": ""
   },
   {
-    "source": "The Hacker News",
-    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-    "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-    "published": "Tue, 15 Dec 2026 21:40:25 +0530",
-    "published_ts": 1797351025,
-    "summary": "Researchers discovered a hidden pattern in digital signatures created by unidentified software that allowed them to recover hundreds of Bitcoin private keys. This mattered because those keys controlled over 100 Bitcoin, which could have been stolen if malicious actors found the flaw first.",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2twyvoA5J5un4Ux9nHdaa2Bgok-JKxSBV-X19OY1_6Z4rxQVCtUH_lJarI6_j2DOW4o89zORemDpGy_8eT93lVuZjSqWy8bLSJqeSJz-s3ikhgjWbMJMS7qbPj_jmTkWi3pjkA8EVakhpDjrUIy5DebSXm_c3zHtjOQOLDl7HLARwO7_IXfvwKCmNlI0/s1600/bitcoin-taproot.jpg",
-    "also_covered": [],
-    "category": "Research",
-    "severity": "Low",
-    "cves": [],
-    "affected": [
-      "Bitcoin Taproot"
-    ],
-    "action_everyone": "",
-    "action_it": ""
-  },
-  {
     "source": "BleepingComputer",
     "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
     "published": "Tue, 15 Dec 2026 04:54:27 -0500",
     "published_ts": 1797328467,
-    "summary": "Microsoft warns that computers lacking a specific security chip may suffer from performance issues and freezing after installing the November 2026 security updates. This matters because it could cause unexpected computer crashes or slowdowns for users with older hardware.",
+    "summary": "Microsoft warns that PCs without a specific security chip called TPM 2.0 might freeze or run slowly after installing upcoming updates in November 2026. This matters because it could cause computer crashes for users running older hardware.",
     "image": "",
     "also_covered": [],
     "category": "Vulnerability",
@@ -258,17 +221,54 @@
   },
   {
     "source": "The Hacker News",
+    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+    "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+    "published": "Tue, 15 Dec 2026 21:40:25 +0530",
+    "published_ts": 1797351025,
+    "summary": "Researchers discovered a hidden pattern in digital signatures created by unidentified software that allowed them to recover 678 Bitcoin private keys holding over 100 bitcoins. The researchers did not steal the funds and are keeping the details private to protect the owners.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2twyvoA5J5un4Ux9nHdaa2Bgok-JKxSBV-X19OY1_6Z4rxQVCtUH_lJarI6_j2DOW4o89zORemDpGy_8eT93lVuZjSqWy8bLSJqeSJz-s3ikhgjWbMJMS7qbPj_jmTkWi3pjkA8EVakhpDjrUIy5DebSXm_c3zHtjOQOLDl7HLARwO7_IXfvwKCmNlI0/s1600/bitcoin-taproot.jpg",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Bitcoin Taproot"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Cloud security: Credentials can be rotated, but trust can't",
+    "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "published": "Tue, 15 Dec 2026 10:01:11 -0500",
+    "published_ts": 1797346871,
+    "summary": "A security incident involving HCP Terraform shows the risks when cloud environments trust external automation platforms. Just changing security keys is not enough to fix the problem when trust relationships are compromised.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "HCP Terraform"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
     "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
     "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
     "published": "Tue, 15 Dec 2026 18:10:00 +0530",
     "published_ts": 1797338400,
-    "summary": "Phishing tools that target cloud accounts and software that downloads hidden malware became much more common in 2026. Security teams need to look beyond the initial alert to understand the full scope of any corporate network intrusion.",
+    "summary": "A threat report shows that phishing tools targeting specific services like corporate accounts, alongside malware delivery programs called loaders, dominated security detections in late 2026. This matters because security teams must look beyond initial alerts to see if attackers successfully gained account access or installed further malicious software.",
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1600/anyrun-cover.jpg",
     "also_covered": [],
     "category": "Research",
     "severity": "Info",
     "cves": [],
     "affected": [
+      "ANY.RUN",
       "EvilTokens",
       "Forg365"
     ],
@@ -281,7 +281,7 @@
     "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
     "published": "Tue, 15 Dec 2026 16:30:00 +0530",
     "published_ts": 1797332400,
-    "summary": "The rise of citizen developers and AI assistants has expanded the credential layer, increasing the risk of leaked keys. Catching exposed credentials early helps prevent costly security incidents.",
+    "summary": "The rise of AI assistants allows non-technical employees to build apps easily, which often leads to sensitive credentials being accidentally exposed in code or logs. Implementing proper guardrails prevents these risky credential leaks before they happen.",
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif",
     "also_covered": [],
     "category": "Research",
