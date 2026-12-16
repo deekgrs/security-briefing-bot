@@ -1,0 +1,294 @@
+[
+  {
+    "source": "BleepingComputer",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "published": "Wed, 16 Dec 2026 14:04:36 -0500",
+    "published_ts": 1797447876,
+    "summary": "Cisco warns that a maximum-severity security flaw in its firewall software is being actively exploited in attacks. This vulnerability could allow hackers to take complete control of affected network devices.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Cisco Secure Firewall ASA",
+      "Cisco Secure Firewall FTD"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Cisco firewalls, your IT team should handle the update.",
+    "action_it": "Apply the updates provided by Cisco for the firewall software as soon as possible, and check system logs for signs of compromise."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "published": "Wed, 16 Dec 2026 10:28:51 -0500",
+    "published_ts": 1797434931,
+    "summary": "Attackers are actively exploiting a critical security flaw in VMware vCenter Server and a flaw in ONLYOFFICE Workspace. This allows unauthorized users to gain access and run commands on affected systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_PpaL8ri1rTJcCPT-Hk2MCkiZI41bHlLtf4gerRf6g2cJ00lMKIfP9LSVZm3kPwfHcSo26NWls4TXYuSQ1miEzKZRvqtTLy5mJN-9d8d_5qCntoON9euv-gJXk5ylQ3ZDz725NDv434f0qKXgxAcRPh0W3Gb__7KCsE5eCAEYIcNzdlcDbdi6LBbsclWx/s1600/vmaware-onlyoffice.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+        "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-123903"
+    ],
+    "affected": [
+      "VMware vCenter Server",
+      "ONLYOFFICE Workspace"
+    ],
+    "action_everyone": "Most people do not need to do anything. If your workplace uses these products, your IT or security team should handle the necessary updates.",
+    "action_it": "Apply the vendor-provided patches for the critical vulnerabilities immediately and review system logs for signs of unauthorized access."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+    "published": "Wed, 16 Dec 2026 16:54:34 +0530",
+    "published_ts": 1797420274,
+    "summary": "GitLab updated its software to fix a critical security flaw in an image-processing library that could let attackers run malicious code. This affects GitLab Community and Enterprise Editions.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzeOmIGockMYA-ASHPzAp7CBaXuoNO6TAFkHaEL3s3mM99G-iSvdk_pcApOTpdmVo9177_kQRuXSGVJl6uIh9yG7Ni950KM9sMkVoOloxy0s-ECSx6F00baIi-GijQCt8Jrobl4i0OGb5nk4xdeUa1ZIkcwZFfbUgmPkPtrCcucN4ACpqXuwjAbmqDIh4E/s1600/gitlab-exiftool.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-151084"
+    ],
+    "affected": [
+      "GitLab Community Edition",
+      "GitLab Enterprise Edition",
+      "Image::ExifTool"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses GitLab, your IT team will need to apply the security update.",
+    "action_it": "Apply the security updates released by GitLab for Community Edition (CE) and Enterprise Edition (EE) to address CVE-2026-151084."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+    "published": "Wed, 16 Dec 2026 15:54:02 +0530",
+    "published_ts": 1797416642,
+    "summary": "Hackers are actively exploiting a maximum-severity security flaw in SAP NetWeaver software to target high-level accounts. This flaw allows unauthorized access because it lacks proper authentication checks.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "affected": [
+      "SAP NetWeaver AS ABAP",
+      "ABAP Platform"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses SAP software, your IT and security teams are responsible for applying the necessary updates.",
+    "action_it": "Apply the security patch released by SAP last month for CVE-2026-120017 to protect privileged accounts from active exploitation."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+    "published": "Wed, 16 Dec 2026 22:30:55 +0530",
+    "published_ts": 1797440455,
+    "summary": "Germany's cybersecurity agency is using a factory-installed backdoor on cheap Android tablets to send warning messages directly to infected devices. This unusual action helps alert owners of low-cost tablets that their devices are compromised right out of the box.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Android low-cost tablets"
+    ],
+    "action_everyone": "Most people don't need to do anything, as this mainly affects cheap, unbranded tablets coming straight from the factory with pre-installed malicious software. If you own a budget Android tablet that is showing a warning from the German security agency, you should stop using it immediately.",
+    "action_it": "Security teams should monitor networks for unauthorized traffic from budget Android devices and block any identified Keenadu backdoor communications. Organizations should enforce device management policies to prevent low-cost, unverified consumer hardware from connecting to corporate networks."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+    "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "published": "Wed, 16 Dec 2026 11:46:07 -0500",
+    "published_ts": 1797439567,
+    "summary": "An Iran-aligned group used a new wiper malware called RandReaper to destroy data on computers at an Israeli defense-linked company. The malware hides its destructive activity by pretending to be a normal Windows disk-checking tool.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+        "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+      }
+    ],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "Most people do not need to do anything. This attack was specifically targeted at a single company with ties to the defense industry.",
+    "action_it": "Security teams should monitor endpoints for unusual Rust-based binaries and suspicious modifications to UEFI firmware, while reviewing network logs for signs of targeted activity."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+    "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+    "published": "Wed, 16 Dec 2026 18:24:08 +0530",
+    "published_ts": 1797425648,
+    "summary": "An attacker hacked the GitHub accounts of two Redis engineers and pushed malicious code into nine repositories. The incident is concerning because the unauthorized workflows reached the area holding the digital key used to sign Linux software packages.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Redis"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you use Redis software at your workplace, your IT and security teams will handle checking for any impacts.",
+    "action_it": "Review GitHub account activity for the affected engineers, inspect the nine impacted code repositories for unauthorized workflows, and rotate any secrets or keys that may have been exposed."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+    "published": "Wed, 16 Dec 2026 22:26:17 +0530",
+    "published_ts": 1797440177,
+    "summary": "Hackers broke into the systems used to build the Julia programming language and stole secret passwords for Amazon Web Services and Python package hosting. The project maintainers have fixed the access issue and found no evidence that the software downloads were tampered with.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Julia programming language",
+      "AWS",
+      "PyPI"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+    "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+    "published": "Wed, 16 Dec 2026 20:46:11 +0530",
+    "published_ts": 1797434171,
+    "summary": "Security researchers discovered a new malicious program called Pendlock that only runs on computers pre-approved by the attacker to avoid detection. It has been used in cyberattacks against organizations in the U.K. and Italy.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Pendlock"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    "published": "Wed, 16 Dec 2026 04:34:00 -0500",
+    "published_ts": 1797413640,
+    "summary": "Allstate Corporation experienced service disruptions due to cyberattacks driven by artificial intelligence. This matters because it highlights how automated technology is being used by attackers to disrupt major financial and insurance services.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Allstate Corporation"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft fixes Windows Hello issues caused by December updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+    "published": "Wed, 16 Dec 2026 05:54:04 -0500",
+    "published_ts": 1797418444,
+    "summary": "Microsoft fixed a bug from the December 2026 security updates that caused problems with Windows Hello sign-in. Users who experienced trouble logging in with Windows Hello can now get things working normally again.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "Microsoft",
+      "Windows"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "published": "Wed, 16 Dec 2026 13:15:05 -0500",
+    "published_ts": 1797444905,
+    "summary": "Summary unavailable.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUlEmiInf514zv-mYPckv_rGCvE33quYX-VDRSeG1pUnTXU_HpQZONrj7gRYa72E7GZ2Wd3TbbdEJ_KjKe-oJExYwUgr2Q5Js75JTRYoqgX55SbG55Kw3IffS4JRFwLDagXTxL_Nlr-gmsm74xyc1mIWMbOQahINSEVXM9ORaCGNX-gxSKYfttjoNp7I/s1600/oracle24shell.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+        "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+      }
+    ],
+    "category": "Other",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+    "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "published": "Wed, 16 Dec 2026 10:00:10 -0500",
+    "published_ts": 1797433210,
+    "summary": "Security teams face growing pressure to quickly identify their actual exposure as the list of actively exploited software flaws expands. Experts recommend using tools that monitor software as it runs to help prioritize which problems to fix first.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+    "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+    "published": "Wed, 16 Dec 2026 08:01:09 -0500",
+    "published_ts": 1797426069,
+    "summary": "Nord Security and BleepingComputer are hosting a live webinar to discuss how browser-based attacks bypass traditional security tools. It aims to help organizations better protect user sessions and credentials.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Rebuild the planet",
+    "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+    "published": "Wed, 16 Dec 2026 17:16:04 +0530",
+    "published_ts": 1797421564,
+    "summary": "A researcher notes that AI systems are discovering security flaws faster than they can be reported. This highlights the growing role of automation in finding software vulnerabilities.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQR7I2o2E1FIcR4RO8tnXM4H4DaileZUTMK-d7vzV1XNj1BMddHv2oTSd2IPMTI8KIffU_8_DQH0p0Lv84cGgW3NyeZy2qNf2fWBepWgMPAvX5bQZYLKBbsQKjJG8KqHC_bLdLxSWI5zlJo-eA44MI_e9JLpxoB6snWfOoZve6NKDHV2ZCjA4Bs1KnNo/s1600/planet.jpg",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
