@@ -1,0 +1,278 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+    "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "published": "Thu, 17 Dec 2026 20:25:00 +0530",
+    "published_ts": 1797519300,
+    "summary": "The PHP development team patched 15 security flaws, including five critical vulnerabilities. Two of the critical bugs have existed in PHP's Apache module for over two decades and could allow attackers to crash servers or run unauthorized commands.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5l_5Vv8qF9riO02vLglsnjEcHOhW3FFZIWlcN7lgRQ24eVzK1cZtc7EnBed3rAU0YXZp3zHkhvU-yI2oqUXjvd78fueLkiq1eHPx7VjKVDeh8DpJb1tkhE7w0swnxfPFYfgKj5QTG8Q899xZiPd7l3jja5T5D-sHLx4jfQ6avq0VXIMFk-FIAxVNJQGGx/s1600/php-rce.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+        "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "PHP"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace runs websites or applications built on PHP, your IT team will need to update the system.",
+    "action_it": "Apply the latest security updates provided by PHP across all supported versions to address the 15 patched vulnerabilities."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "published": "Thu, 17 Dec 2026 09:27:54 -0500",
+    "published_ts": 1797517674,
+    "summary": "Hackers are actively attacking a maximum-severity security flaw in SAP NetWeaver software. This flaw allows attackers to bypass security checks and pretend to be other users.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "SAP NetWeaver"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses SAP systems, your IT team should already be handling this.",
+    "action_it": "Apply the necessary security updates provided by the vendor to address the NetWeaver vulnerability and check system logs for suspicious authentication activity."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "published": "Thu, 17 Dec 2026 06:19:46 -0500",
+    "published_ts": 1797506386,
+    "summary": "Attackers are actively exploiting a security flaw in Windows that was recently patched by Microsoft. This vulnerability allows malicious actors to target the core part of the operating system that handles web traffic.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Microsoft Windows",
+      "Windows HTTP.sys"
+    ],
+    "action_everyone": "Most people don't need to do anything if your computer automatically installs updates. To be safe, check that your Windows system is fully updated through your computer settings.",
+    "action_it": "Apply the recent security patches provided by Microsoft for the Windows HTTP.sys kernel driver immediately, and monitor system logs for signs of exploitation."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "published": "Thu, 17 Dec 2026 14:06:28 +0530",
+    "published_ts": 1797496588,
+    "summary": "Hackers are actively exploiting a critical security flaw in Barracuda Email Security Gateway devices to gain full control and delete activity logs. This matters because it allows attackers to compromise corporate email filters and hide their tracks.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Barracuda Email Security Gateway"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Barracuda email security products, your IT team should apply the available patch.",
+    "action_it": "Apply Barracuda's patch immediately and investigate affected appliances for signs of unauthorized root access and missing log entries."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "published": "Thu, 17 Dec 2026 10:01:11 -0500",
+    "published_ts": 1797519671,
+    "summary": "Attackers are now using compromised web servers to deploy ransomware instead of just spying on systems. This highlights the danger of putting hacked servers back online without properly cleaning them first.",
+    "image": "",
+    "also_covered": [],
+    "category": "Other",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "IIS servers"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace manages web servers, your IT team should already be investigating these risks.",
+    "action_it": "Investigate potential compromises on IIS servers, verify that all security patches are applied, and limit the impact of any potential exploitation before returning servers to service."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+    "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+    "published": "Thu, 17 Dec 2026 05:00:00 -0500",
+    "published_ts": 1797501600,
+    "summary": "A new Android malware named GhostBroker uses over 100 exploits to take complete control of infected devices. It is spread through fake investment platforms to steal sensitive data and commit fraud.",
+    "image": "",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Android"
+    ],
+    "action_everyone": "Most people don't need to do anything if you only download apps from official stores like Google Play. Avoid installing apps from suspicious links, text messages, or fraudulent investment websites.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "published": "Thu, 17 Dec 2026 19:21:19 +0530",
+    "published_ts": 1797515479,
+    "summary": "Researchers discovered a past spyware attack that used a fake WeChat friend request to run malicious code on Android phones without the user clicking anything. Tencent already fixed these security flaws in October.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "WeChat",
+      "Android"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "published": "Thu, 17 Dec 2026 18:27:41 +0530",
+    "published_ts": 1797512261,
+    "summary": "Hackers are hiding payment-stealing code inside trusted content delivery networks to steal credit card details from online shopping websites. This matters because it allows attackers to bypass security defenses by using legitimate services to deliver malicious code.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "jsDelivr",
+      "Lowe's CDNs"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "published": "Thu, 17 Dec 2026 07:21:42 -0500",
+    "published_ts": 1797510102,
+    "summary": "Microsoft warns that a recent security update is failing for some users. In the worst cases, people might have to completely reinstall the Windows operating system to fix it.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Microsoft",
+      "Windows"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "published": "Thu, 17 Dec 2026 14:00:11 +0530",
+    "published_ts": 1797496211,
+    "summary": "A suspected cyber-espionage group named TA393 has been targeting government, energy, and investment organizations in the Gulf region with credential phishing. This matters because the attackers are trying to steal login information to access sensitive strategic sectors.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "published": "Thu, 17 Dec 2026 20:19:19 +0530",
+    "published_ts": 1797518959,
+    "summary": "Researchers demonstrated a new attack method that tricks artificial intelligence (AI) agents at major companies into downloading malicious software packages. This matters because it shows attackers could potentially sneak harmful code into large organizations without needing human help or breaking into secure systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "published": "Thu, 17 Dec 2026 19:54:20 +0530",
+    "published_ts": 1797517460,
+    "summary": "An AI-generated method for cracking digital security used by cryptocurrencies and websites has been published. However, even the author admits it is not fast enough to actually break real security keys.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Bitcoin",
+      "Ethereum"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "TikTok fined $2 bilion in Europe over addictive design",
+    "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+    "published": "Thu, 17 Dec 2026 08:24:48 -0500",
+    "published_ts": 1797513888,
+    "summary": "TikTok has been fined nearly $2 billion by European regulators for using addictive design features that harm user well-being, violating the Digital Services Act. This is a record penalty highlighting strict enforcement of EU rules on major social media platforms.",
+    "image": "",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "TikTok"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "published": "Thu, 17 Dec 2026 18:10:00 +0530",
+    "published_ts": 1797511200,
+    "summary": "An expert predicts that artificial intelligence will dramatically speed up how attackers find and exploit software flaws by 2027. This trend highlights the growing importance of securing digital defenses against automated threats.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yFWn_yGRKP4YyixH1olBlo1EqYeZ8CyGuXOl2yrNJXnGPCMXqtgYxqiaWPQv2M4KHsu2tqe13RQrIJ2lll_P7sJ9kVp3zsGpkVVTPWGJjyY5v5BQRLnZ-3DAoZ6jeAwM_MOGVEe3OZ9db74H24dXrfZ4cg69vJH-ioS_Wtb5Jc9QKmtkb333Ou4irbsp/s1600/sans-predict.png",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+    "published": "Thu, 17 Dec 2026 17:00:39 +0530",
+    "published_ts": 1797507039,
+    "summary": "Google has agreed to pay a record $1 billion to settle FTC charges over child privacy violations related to its Gemini artificial intelligence features. The company will also allow parents and schools to use its search engine without the AI mode.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4K3d0jfDY4rGSmQA-33hXCVNXx_HbK3rmfDZO9Z8J_3SCwdfElDKorSdKCiaP3TF2vLxuxTVTqSrstYihxYhUD3LHnD-eyfzWphqopc6cOTTbqM2EjtI6GkH1Q-OskyNt4CpLAGNUurf0xR8-f3KOQFogLHnWpvV9qEniuDdqrm0b7KLAjr3XVjaMoC6g/s1600/google-gemini.jpg",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Google",
+      "Gemini"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
