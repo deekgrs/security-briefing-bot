@@ -1,0 +1,303 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "published": "Fri, 18 Dec 2026 17:32:23 +0530",
+    "published_ts": 1797595343,
+    "summary": "Critical security flaws in the LiteLLM proxy allow unauthorized users to take full control of the gateway and steal sensitive AI provider keys. This matters because attackers could compromise an organization's AI infrastructure and secret access keys.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "LiteLLM"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses LiteLLM, your IT team should already be on it.",
+    "action_it": "Review the five security advisories published by the LiteLLM project maintainers and apply the necessary patches or updates immediately to secure the proxy gateway."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "published": "Fri, 18 Dec 2026 06:24:48 -0500",
+    "published_ts": 1797593088,
+    "summary": "Attackers are exploiting a newly discovered security flaw in Barracuda Email Security Gateway appliances to run malicious commands. This allows unauthorized access and requires immediate patching by administrators.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Barracuda Networks",
+      "Barracuda Email Security Gateway",
+      "ESG"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Barracuda Email Security Gateway, your IT team should apply the security patches immediately.",
+    "action_it": "Apply the security patches released by Barracuda Networks to fix the vulnerability as soon as possible."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "published": "Fri, 18 Dec 2026 10:51:26 +0530",
+    "published_ts": 1797571286,
+    "summary": "SonicWall has patched a critical security flaw in its SMA 1000 Series devices that attackers are actively trying to exploit. This vulnerability allows unauthorized people to bypass login controls on the management system.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "affected": [
+      "SonicWall"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses SonicWall SMA 1000 Series devices, your IT team should already be on it.",
+    "action_it": "Apply SonicWall's security fixes immediately to address the critical authentication bypass vulnerability."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "published": "Fri, 18 Dec 2026 14:26:08 +0530",
+    "published_ts": 1797584168,
+    "summary": "U.S. cybersecurity authorities added three actively exploited security flaws to their catalog of dangerous vulnerabilities. These flaws affect software made by Ping Identity, Barracuda, and Drupal.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-133146"
+    ],
+    "affected": [
+      "Ping Identity PingAM",
+      "Barracuda Email Security Gateway",
+      "Drupal Core"
+    ],
+    "action_everyone": "Most people do not need to do anything. These products are generally used by organizations and businesses rather than individuals.",
+    "action_it": "Review the CISA Known Exploited Vulnerabilities catalog for these three newly added flaws affecting PingAM, Barracuda ESG, and Drupal Core, and apply the necessary security updates or mitigations immediately."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "published": "Fri, 18 Dec 2026 10:51:43 +0530",
+    "published_ts": 1797571303,
+    "summary": "ServiceNow has fixed a critical security flaw in its AI Platform that hackers have used to run unauthorized commands on vulnerable systems. Organizations using this platform must update their software immediately.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-138442"
+    ],
+    "affected": [
+      "ServiceNow"
+    ],
+    "action_everyone": "Most people do not need to do anything. If your organization uses the ServiceNow AI Platform, your IT department needs to apply the vendor updates right away.",
+    "action_it": "Apply the security updates provided by ServiceNow to fix CVE-2026-138442 and the other addressed flaws in the ServiceNow AI Platform."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "published": "Fri, 18 Dec 2026 10:48:19 +0530",
+    "published_ts": 1797571099,
+    "summary": "Broadcom released updates to fix 13 security flaws in various VMware products, including three critical vulnerabilities. These flaws could allow an attacker to escape virtual machines or run unauthorized code on host systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-149556"
+    ],
+    "affected": [
+      "VMware ESX",
+      "vCenter",
+      "Workstation",
+      "Fusion",
+      "Remote Console"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses these VMware products, your IT team should handle the updates.",
+    "action_it": "Apply Broadcom's security updates to address the 13 vulnerabilities across VMware ESX, vCenter, Workstation, Fusion, and Remote Console."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+    "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+    "published": "Fri, 18 Dec 2026 16:43:35 +0530",
+    "published_ts": 1797592415,
+    "summary": "The Apache Software Foundation released updates to fix 39 security flaws in its web traffic software. Two of the most serious flaws could allow attackers to bypass security rules or slip hidden requests past the system.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Apache Traffic Server"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Apache Traffic Server, your IT team will need to apply the update.",
+    "action_it": "Upgrade Apache Traffic Server to version 9.2.17 or 10.2.2 depending on your current deployment to address the 39 patched vulnerabilities."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "published": "Fri, 18 Dec 2026 05:20:40 -0500",
+    "published_ts": 1797589240,
+    "summary": "Attackers stole the payroll data of nearly 390,000 Deloitte employees during a cyberattack in September. This breach exposes sensitive personal and financial information of a large workforce.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Deloitte"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a current or former Deloitte employee whose payroll data may have been exposed, keep an eye out for official communications from the company and watch out for phishing attempts.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "published": "Fri, 18 Dec 2026 11:34:58 +0530",
+    "published_ts": 1797573898,
+    "summary": "Attackers tricked a 1Password developer using a fake job interview to infect their computer with malicious software, leading to a data theft. Customer account records were stolen, but encrypted passwords and master keys remained safe.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "1Password links November security breach to fake job interview",
+        "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+      }
+    ],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "1Password"
+    ],
+    "action_everyone": "Most people don't need to do anything, as your encrypted vaults and master keys were not accessed. However, it is always a good time to remain vigilant against phishing and suspicious messages.",
+    "action_it": "Review developer access controls, inspect logs for unauthorized code deployments originating from the incident, and ensure endpoint protection is active on all developer workstations."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "published": "Fri, 18 Dec 2026 11:30:54 +0530",
+    "published_ts": 1797573654,
+    "summary": "Hackers are exploiting two security flaws in a popular web hosting tool to gain unauthorized access to servers. This matters because attackers could use the flaws to take deeper control of vulnerable Linux hosting systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Acronis",
+      "cPanel",
+      "WHM"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you run your own website hosting server, contact your hosting provider or IT team to ensure your software is updated.",
+    "action_it": "Update the Acronis Backup plugin for cPanel & WHM to fixed build 1.9.3.1039 or later."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Redis suffers security breach exposing customer database backups",
+    "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "published": "Thu, 17 Dec 2026 14:24:00 -0500",
+    "published_ts": 1797535440,
+    "summary": "Redis suffered a security breach where attackers accessed its internal infrastructure and customer database backups. This matters because the compromised backups could potentially expose sensitive customer data.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Redis"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a Redis customer, watch for official communications from the company regarding whether your data was affected.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "published": "Fri, 18 Dec 2026 17:07:38 +0530",
+    "published_ts": 1797593858,
+    "summary": "Suspected Iranian hackers created fake websites mimicking news and policy organizations to trick people into downloading harmful software. This campaign targets experts and former officials to spy on them through hidden computer access points.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Atlantic Council (impersonated)",
+      "CBS News (impersonated)",
+      "macOS",
+      "Windows"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "published": "Thu, 17 Dec 2026 15:19:23 -0500",
+    "published_ts": 1797538763,
+    "summary": "Booking.com warned customers that a third-party identity verification provider suffered a data breach. This exposed sensitive personal information, including identity documents.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Booking.com"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+    "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "published": "Fri, 18 Dec 2026 10:00:10 -0500",
+    "published_ts": 1797606010,
+    "summary": "Artificial intelligence chatbots can accidentally leak sensitive company information or break rules, even when users have good intentions. Companies need to use automated safety testing and constant updates to keep these digital assistants secure.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "AI chatbots"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+    "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+    "published": "Fri, 18 Dec 2026 16:55:19 +0530",
+    "published_ts": 1797593119,
+    "summary": "Security teams routinely test traditional defenses like firewalls, but AI security controls are rarely tested against real-world attacks after deployment. This leaves organizations at risk because simply turning on AI guardrails does not guarantee they actually work.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
