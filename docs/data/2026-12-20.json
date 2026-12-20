@@ -1,0 +1,279 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "published": "Sat, 19 Dec 2026 12:53:54 +0530",
+    "published_ts": 1797665034,
+    "summary": "A researcher showed that a critical security flaw in the Linux computer operating system can be triggered over standard internet connections, not just specialized ones. A fix has been available since October.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Linux kernel"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you run a Linux server or use business services powered by Linux, your system administrators need to ensure the system updates are applied.",
+    "action_it": "Apply the Linux kernel patches that have been available since October."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "published": "Sat, 19 Dec 2026 12:19:06 +0530",
+    "published_ts": 1797662946,
+    "summary": "U.S. cyber officials warn that hackers are actively exploiting two security flaws in a popular backup tool for Linux hosting servers. This matters because attackers can use these weaknesses to break into vulnerable web-hosting systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Acronis Backup plugin for cPanel and WHM"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your website is hosted on a Linux server using this software, your hosting provider or IT team needs to secure it.",
+    "action_it": "Apply the latest security updates from Acronis for the cPanel and WHM backup plugin immediately, and monitor server logs for signs of unauthorized access."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "published": "Fri, 18 Dec 2026 23:14:35 +0530",
+    "published_ts": 1797615875,
+    "summary": "Hackers are actively exploiting eight security flaws in Mitel MiCollab and MiVoice communication products. This matters because attackers can potentially take control of vulnerable systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-146888"
+    ],
+    "affected": [
+      "Mitel MiCollab",
+      "Mitel MiVoice Business Solution Virtual Instance",
+      "MiVB SVI"
+    ],
+    "action_everyone": "Most people don't need to do anything. These are business communication tools managed by workplace technology teams.",
+    "action_it": "Apply Mitel's updated hardening script and review available patches or mitigations to protect affected MiCollab and MiVoice systems from ongoing exploitation."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "published": "Fri, 18 Dec 2026 17:32:23 +0530",
+    "published_ts": 1797595343,
+    "summary": "Security flaws in the LiteLLM proxy tool allow anyone with a valid key to take over the system and steal sensitive AI provider keys. This matters because it exposes a company's internal gateway and sensitive credentials to unauthorized users.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "LiteLLM"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses LiteLLM, your IT team should already be on it.",
+    "action_it": "Review the five security advisories published by the LiteLLM maintainers and apply the provided updates or patches immediately."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "published": "Sat, 19 Dec 2026 10:26:32 -0500",
+    "published_ts": 1797693992,
+    "summary": "Hackers are posting fake bug fixes on popular software project pages on GitHub, tricking developers into running a command that installs malware. This matters because it targets software developers to gain unauthorized access to their systems.",
+    "image": "",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "OpenAI Codex",
+      "Anthropic Claude Code"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a software developer, do not run command-line scripts or PowerShell commands suggested in GitHub bug reports by unfamiliar accounts.",
+    "action_it": "Review GitHub issues and pull requests for suspicious comments or suggested terminal/PowerShell commands. Warn development teams not to blindly copy and paste fix commands from untrusted contributors."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "published": "Sat, 19 Dec 2026 12:27:04 +0530",
+    "published_ts": 1797663424,
+    "summary": "Five fake Meta Muse apps found on Apple's App Store were able to hijack Facebook accounts even when two-factor authentication was turned on. This matters because it shows how malicious apps can bypass security protections to compromise user accounts.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Apple App Store",
+      "Facebook",
+      "Meta"
+    ],
+    "action_everyone": "Most people don't need to do anything, but you should avoid downloading unknown apps claiming to be Meta Muse. If you downloaded a suspicious app, change your Facebook password immediately.",
+    "action_it": "Monitor app stores for fraudulent applications impersonating corporate or brand tools, and ensure users are educated on verifying official publisher names before downloading software."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "published": "Fri, 18 Dec 2026 17:41:27 -0500",
+    "published_ts": 1797633687,
+    "summary": "Clinical laboratory giant Quest Diagnostics confirmed a data breach that exposed the personal and medical information of 2.45 million patients. This matters because sensitive health and personal data was stolen, putting those affected at risk of privacy violations and potential fraud.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Quest Diagnostics"
+    ],
+    "action_everyone": "If you are a Quest Diagnostics patient, keep a close eye on your medical bills, insurance statements, and credit reports for any unfamiliar activity. Watch out for phishing scams or phone calls asking for personal details, and check your email or mail for official notification letters from the company.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "published": "Fri, 18 Dec 2026 23:15:31 +0530",
+    "published_ts": 1797615931,
+    "summary": "Hackers are using fake website error messages to trick people into downloading a new malicious program called SUOMIRAT. This program gives attackers remote access to infected computers and can spread to other systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "WordPress"
+    ],
+    "action_everyone": "Most people don't need to do anything, but you should be very careful with unexpected pop-ups or error messages on websites that tell you to copy and paste text into your computer.",
+    "action_it": "Security teams should monitor endpoints for unauthorized Rust-based agents, malicious loader DLLs, and unusual lateral movement or worm-like activity originating from compromised endpoints."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "published": "Sat, 19 Dec 2026 10:17:34 -0500",
+    "published_ts": 1797693454,
+    "summary": "Gaming company Konami disclosed a data breach affecting up to 2.24 million accounts on its Konami Style online store. This matters because sensitive user information dating back to 2003 may have been exposed.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Konami"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "FreshBooks takes accounting platform offline after security threat",
+    "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "published": "Fri, 18 Dec 2026 16:11:31 -0500",
+    "published_ts": 1797628291,
+    "summary": "Cloud-based accounting platform FreshBooks took its systems offline following a security threat. The outage left customers unable to access their accounts for more than 24 hours.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "FreshBooks"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "published": "Fri, 18 Dec 2026 15:12:09 -0500",
+    "published_ts": 1797624729,
+    "summary": "Two major energy companies in Poland were hit by cyberattacks that disrupted their gas station sales and potentially exposed data. This incident highlights the ongoing risk of digital attacks on critical infrastructure.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Orlen",
+      "Tauron"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "published": "Fri, 18 Dec 2026 14:54:51 -0500",
+    "published_ts": 1797623691,
+    "summary": "A security flaw in the 1Password browser extension could allow any website to steal personal data when the vault is unlocked. Users should be aware that 1Password has already addressed and fixed this issue.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "1Password"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "published": "Fri, 18 Dec 2026 17:07:38 +0530",
+    "published_ts": 1797593858,
+    "summary": "Suspected Iranian hackers created fake news and think-tank websites to trick high-profile experts into downloading hidden malicious software. This matters because it threatens the privacy and security of prominent researchers and former government officials.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Atlantic Council (impersonated)",
+      "CBS News (impersonated)",
+      "macOS",
+      "Windows"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+    "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "published": "Fri, 18 Dec 2026 10:00:10 -0500",
+    "published_ts": 1797606010,
+    "summary": "Artificial intelligence chatbots can accidentally break company rules and leak private information, even when users have good intentions. Companies need automated security testing and ongoing guardrails to keep these chatbots safe.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+    "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+    "published": "Fri, 18 Dec 2026 16:55:19 +0530",
+    "published_ts": 1797593119,
+    "summary": "Security teams routinely test traditional defenses like firewalls, but rarely test their artificial intelligence security controls against real attacks. This matters because simply turning on AI guardrails without testing leaves systems vulnerable to clever attacks.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
