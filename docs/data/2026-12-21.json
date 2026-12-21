@@ -1,0 +1,281 @@
+[
+  {
+    "source": "BleepingComputer",
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "published": "Sun, 20 Dec 2026 22:53:54 -0500",
+    "published_ts": 1797825234,
+    "summary": "A critical security flaw in Keycloak, a tool used to manage logins, is being used in real-world attacks to take over user and administrator accounts without a password. This matters because attackers can bypass standard security checks and gain full control of affected systems.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Keycloak"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Keycloak, your IT department will need to handle this update.",
+    "action_it": "Apply the official security updates provided by Keycloak immediately to protect against account takeover attempts, and review system logs for suspicious activity."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "LastPass warns of new phishing attacks targeting master passwords",
+    "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "published": "Mon, 21 Dec 2026 11:01:21 -0500",
+    "published_ts": 1797868881,
+    "summary": "Scammers are sending fake security messages to trick LastPass users into giving up their master passwords and login codes. This matters because it could allow attackers to break into users' vaults and steal all their saved passwords.",
+    "image": "",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "LastPass"
+    ],
+    "action_everyone": "Most people don't need to do anything right now, but you should be very careful. Never type your LastPass master password or authentication codes into any website you reached by clicking a link in a text message or email.",
+    "action_it": "Warn employees and users about ongoing phishing campaigns impersonating security notifications. Remind staff never to enter credentials or multi-factor authentication codes via links received in messages."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "published": "Mon, 21 Dec 2026 17:59:54 +0530",
+    "published_ts": 1797856194,
+    "summary": "Thousands of fake add-ons for AI coding assistants have flooded the skills.sh directory to trick users into installing malicious software. This attack steals information from Windows computers by using fake download counts to push malicious items to the top of the rankings.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "skills.sh",
+      "Vercel",
+      "Windows"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you use AI coding assistants and download add-ons from skills.sh, avoid installing unverified or suspicious skills.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+    "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+    "published": "Mon, 21 Dec 2026 17:00:25 +0530",
+    "published_ts": 1797852625,
+    "summary": "Cybercriminals are using a fake investment website called AuroraEx to trick people into downloading dangerous software onto their phones. This software targets over 150 cryptocurrency wallet apps to steal digital money.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Android devices",
+      "iPhones",
+      "Crypto wallet apps"
+    ],
+    "action_everyone": "Do not download apps from online investment platforms or links sent by strangers. Most people just need to be careful not to use the AuroraEx platform or install unknown apps on their phones.",
+    "action_it": "Monitor mobile device management systems for unauthorized app installations, and warn users against downloading unverified investment apps or profiles from outside official app stores."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "published": "Mon, 21 Dec 2026 12:57:23 +0530",
+    "published_ts": 1797838043,
+    "summary": "The FBI warns that North Korean hackers are running a fake blockchain company to trick tech workers into downloading malicious software. The campaign aims to steal cryptocurrency and virtual assets from digital currency companies.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgqsEnUu4JBTOeYHV5xwUq3fJ8anAxhrYwWWJL3EpB3v_uCHLU8REnC6E1TX4kq3xMDdPGfpnl-n_CIIikjxvoc1L_L-aspJqmZBwZ1eUm61iY2SA98kgQsuj873VpZq9W7FN05oQFP1oJ1j2TVoYEn1eOaY66RLpg84dh4Ztz7on2HAK6dPOtXqW1udJA/s1600/northkorea-blockchain.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "TraderTraitor",
+      "Jade Sleet",
+      "Slow Pisces",
+      "UNC4899"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you work in blockchain or cryptocurrency development, be extremely cautious about unexpected job offers and hiring requests.",
+    "action_it": "Review development operations workflows and vet hiring processes to ensure employees are not downloading unauthorized software or interacting with suspicious entities."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "published": "Sat, 19 Dec 2026 10:26:32 -0500",
+    "published_ts": 1797693992,
+    "summary": "Hackers are posting fake bug fixes in GitHub issue comments for popular projects like OpenAI Codex and Anthropic Claude Code. Running these fake fixes causes a computer command to secretly install malicious software.",
+    "image": "",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "OpenAI Codex",
+      "Anthropic Claude Code"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a developer using GitHub, do not blindly copy and paste command-line fixes from issue comments or discussions.",
+    "action_it": "Review recent GitHub issue comments and interactions across your organization's repositories for suspicious troubleshooting instructions, and train developers to avoid running unverified commands from third-party comments."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "published": "Sat, 19 Dec 2026 10:17:34 -0500",
+    "published_ts": 1797693454,
+    "summary": "Gaming company Konami disclosed a data breach affecting up to 2.24 million accounts on its online store. This matters because sensitive user data dating back to 2003 may have been accessed by hackers.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Konami"
+    ],
+    "action_everyone": "Most people don't need to do anything right away, but if you have an account on Konami Style, it's a good idea to change your password, especially if you used the same password elsewhere.",
+    "action_it": "Review security logs for unauthorized access and monitor affected systems for signs of compromise."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Coinbase data breach exposes customer KYC verification information",
+    "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+    "published": "Mon, 21 Dec 2026 10:26:55 -0500",
+    "published_ts": 1797866815,
+    "summary": "Hackers stole customer identity verification data from Coinbase by attacking a third-party service provider called AU10TIX. This matters because exposed identification information can be used by criminals to commit identity theft or target individuals with sophisticated scams.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Coinbase",
+      "AU10TIX"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+    "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+    "published": "Mon, 21 Dec 2026 20:40:41 +0530",
+    "published_ts": 1797865841,
+    "summary": "A security roundup highlights various threats, including a 24-year-old database bug now being actively tested by attackers. It also mentions risks from job interviews, malicious software downloads, and zero-click attacks via friend requests.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Nestlé data breach exposed information of 1 million accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+    "published": "Mon, 21 Dec 2026 07:56:24 -0500",
+    "published_ts": 1797857784,
+    "summary": "Hackers broke into Nestlé systems and stole personal information and email addresses belonging to over one million accounts. This matters because your exposed data could be used by criminals to send you targeted phishing scams.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Nestlé"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+    "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "published": "Mon, 21 Dec 2026 17:51:36 +0530",
+    "published_ts": 1797855696,
+    "summary": "Attackers used unmerged code contributions to run malicious software inside automated build systems for several open-source projects, including Gemini CLI. This exposed a test API key for Gemini CLI in an encrypted file that was publicly downloadable.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Gemini CLI",
+      "Genesis",
+      "tRPC"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "European railway operator Eurostar discloses data breach",
+    "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "published": "Mon, 21 Dec 2026 06:38:02 -0500",
+    "published_ts": 1797853082,
+    "summary": "Eurostar announced that hackers stole customer information in a data breach. This matters because customer personal data was exposed, which could potentially be used for phishing or fraud.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Eurostar"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+    "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+    "published": "Mon, 21 Dec 2026 10:01:11 -0500",
+    "published_ts": 1797865271,
+    "summary": "Passwords stolen by malicious software can remain usable for months or years even after the infected computer is cleaned. This matters because old stolen login details continue to pose a lingering security threat to organizations.",
+    "image": "",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Specops Software"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Your Post-Quantum Migration Needs Five Deadlines",
+    "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+    "published": "Mon, 21 Dec 2026 17:00:00 +0530",
+    "published_ts": 1797852600,
+    "summary": "Experts and standard organizations are setting early deadlines for upgrading encryption to protect against future quantum computers. Anthropic recently published theoretical research on a quantum attack against encryption standards, though the standards remain secure for now.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Chrome",
+      "ML-KEM",
+      "ML-DSA"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "published": "Sun, 20 Dec 2026 10:26:44 -0500",
+    "published_ts": 1797780404,
+    "summary": "A hacker received a prison sentence for working with a Russian state-sponsored group to attack U.S. energy facilities. This case highlights ongoing legal consequences for state-backed cyberattacks against critical infrastructure.",
+    "image": "",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
