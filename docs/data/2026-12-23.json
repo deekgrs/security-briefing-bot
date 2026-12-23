@@ -1,0 +1,290 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+    "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "published": "Wed, 23 Dec 2026 21:13:25 +0530",
+    "published_ts": 1798040605,
+    "summary": "Grafana Labs fixed a critical security flaw in its dashboard software that could allow low-level users to run malicious code on servers. This matters because even people with restricted view-only access could potentially take control of the server running the software.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Grafana Labs",
+      "Grafana"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Grafana, your IT team should already be on it.",
+    "action_it": "Apply Grafana's patches immediately to address the critical SQL expressions flaw."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "published": "Wed, 23 Dec 2026 04:34:17 -0500",
+    "published_ts": 1798018457,
+    "summary": "ServiceNow warned customers about an actively exploited zero-day vulnerability in its AI Platform. This flaw allows attackers to compromise vulnerable systems, making immediate patching critical.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "ServiceNow"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses ServiceNow products, your IT team should already be handling the updates.",
+    "action_it": "Apply the patches provided by ServiceNow for the AI Platform vulnerability immediately and monitor systems for signs of compromise."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+    "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "published": "Wed, 23 Dec 2026 13:36:55 +0530",
+    "published_ts": 1798013215,
+    "summary": "Hackers who breached Ivanti's customer support system used stolen credentials to access Microsoft cloud environments and created hidden backdoor access. This means simply changing passwords is not enough to lock them out.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Ivanti",
+      "Microsoft"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Ivanti or Microsoft cloud services, your IT team should already be investigating these persistent backdoors.",
+    "action_it": "Audit Microsoft tenant environments for unauthorized application secrets or keys created during the breach window, and revoke any suspicious app registrations in addition to rotating compromised credentials."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "published": "Wed, 23 Dec 2026 20:59:06 +0530",
+    "published_ts": 1798039746,
+    "summary": "Attackers used an artificial intelligence tool to hack five gaming and software download websites and replace safe files with malicious software. This malware gives unauthorized intruders remote control over infected computers.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Vimm's Lair",
+      "MyRealGames",
+      "Ziperto"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you recently downloaded games or software from Vimm's Lair, MyRealGames, or Ziperto, run a full scan with your antivirus software to check for infections.",
+    "action_it": "Review systems for unauthorized remote access tools and investigate downloads originating from the compromised sites. Ensure any affected web servers are secured and checked for compromise."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "published": "Wed, 23 Dec 2026 10:00:10 -0500",
+    "published_ts": 1798038010,
+    "summary": "A security report warns that hackers are using artificial intelligence to attack network devices made by Fortinet, F5, Cisco, and Palo Alto Networks. This matters because it shows attackers are automating their methods to break into business networks faster.",
+    "image": "",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Fortinet",
+      "F5",
+      "Cisco",
+      "Palo Alto Networks"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses these network devices, your IT team should review the report and ensure their systems are up to date.",
+    "action_it": "Review the Eclypsium InfraTrust report and ensure network appliances from Fortinet, F5, Cisco, and Palo Alto Networks are updated and monitored for suspicious automated activity."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+    "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "published": "Wed, 23 Dec 2026 18:26:04 +0530",
+    "published_ts": 1798030564,
+    "summary": "A security flaw in three widely used DNS software tools allowed attackers to trick them into treating fake internet addresses as valid. This matters because it could let attackers misdirect internet traffic by lying about which website addresses exist.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "BIND",
+      "Knot Resolver",
+      "PowerDNS Recursor"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your organization manages its own internet directory services using these tools, your technical team needs to take action.",
+    "action_it": "Apply the software updates and patches provided by BIND, Knot Resolver, and PowerDNS to fix the validation flaw."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+    "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "published": "Wed, 23 Dec 2026 17:39:21 +0530",
+    "published_ts": 1798027761,
+    "summary": "Redis confirmed that credentials stolen in a recent security breach were used to gain unauthorized access to their systems. The company has restricted the unauthorized access, though attempts to use the stolen credentials are still ongoing.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+        "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+      }
+    ],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Redis"
+    ],
+    "action_everyone": "Most people do not need to do anything, as this affected Redis development systems rather than consumer accounts. If you use Redis services professionally, your IT team should monitor communications from the company for any further guidance.",
+    "action_it": "Review systems for unauthorized access, revoke any exposed credentials, and monitor logs for ongoing attempts to use stolen credentials."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "published": "Wed, 23 Dec 2026 17:11:17 +0530",
+    "published_ts": 1798026077,
+    "summary": "Hackers have compromised several international news websites to deliver malicious software called DarkSword and Coruna. This attack aims to steal sensitive data from visitors, including iPhone passwords, text messages, and cryptocurrency wallets.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Khaleej Times",
+      "Optimizely"
+    ],
+    "action_everyone": "Most people do not need to do anything immediately, but you should avoid visiting untrusted or compromised news sites and ensure your iPhone's operating system is fully up to date.",
+    "action_it": "Security teams should monitor web traffic and endpoint devices for signs of the DarkSword and Coruna exploit chains, and review supply-chain dependencies."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+    "published": "Tue, 22 Dec 2026 17:32:06 -0500",
+    "published_ts": 1797978726,
+    "summary": "Insurance giant Sompo Japan Insurance revealed that a cybersecurity incident may have exposed up to 27.6 million customer records. This is a massive data leak that could put millions of people at risk of identity theft and scams.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Sompo Japan Insurance"
+    ],
+    "action_everyone": "Most people don't need to do anything right now, as this involves a specific Japanese insurance company. If you are a customer of Sompo, watch out for suspicious emails or phone calls asking for your personal details.",
+    "action_it": "Security teams should monitor internal networks for unauthorized data access and review incident response plans for managing large-scale customer data exposures."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Game marketplace itch.io discloses data breach affecting early users",
+    "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+    "published": "Wed, 23 Dec 2026 08:54:39 -0500",
+    "published_ts": 1798034079,
+    "summary": "The indie game marketplace itch.io has revealed that hackers stole account information and website code from an older server. This matters because old user data, including login details, was compromised, which could put those early accounts at risk.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "itch.io"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+    "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "published": "Wed, 23 Dec 2026 17:46:48 +0530",
+    "published_ts": 1798028208,
+    "summary": "The Linux project published 548 security flaws in a single day, including a 14-year-old weakness that could let local users read sensitive system memory. A fix has already been included in the latest stable software updates.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Linux kernel"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Why Helpdesk Verification Has to Work Both Ways",
+    "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+    "published": "Wed, 23 Dec 2026 17:13:04 +0530",
+    "published_ts": 1798026184,
+    "summary": "Scammers are using fake IT support messages on chat apps to trick employees into giving them remote access to computers. This matters because it allows criminals to bypass security controls and take control of corporate systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilWZ4CEAbwqWIDP9-nDiH-Bf7uYMVEDbdOIpWHH1GfcC6VasTpMEPuhhynQDUnYhr143eBoAVOx1fLm1ihUieqkQn8uycULOcIyDWNIcTSubJmuF05iiDadtn-uK7Ys7-syOD-eNxMUqPEAx6d9iPK1skxl70X6Ly5cei09Af_Fh2wXWzJP-RZakpPZcs/s1600/spe.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Microsoft Teams",
+      "Microsoft Quick Assist"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Financial services giant Voya discloses data breach affecting advisors",
+    "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+    "published": "Wed, 23 Dec 2026 05:40:05 -0500",
+    "published_ts": 1798022405,
+    "summary": "Financial services giant Voya reported a data breach after attackers accessed online portals and stole personal information belonging to thousands of financial advisors. This incident matters because leaked financial advisor data can be used by criminals to launch targeted scams or identity theft.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Voya Financial"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+    "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+    "published": "Wed, 23 Dec 2026 03:30:49 -0500",
+    "published_ts": 1798014649,
+    "summary": "A man has pleaded guilty to laundering nearly $3 million that he stole during a massive $190 million cryptocurrency heist in 2022. This case shows how law enforcement is tracking down and prosecuting individuals involved in major digital currency thefts.",
+    "image": "",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Nomad Bridge"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+    "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "published": "Wed, 23 Dec 2026 13:51:46 +0530",
+    "published_ts": 1798014106,
+    "summary": "WhatsApp is rolling out a new security upgrade designed to protect private messages from future quantum computers. This ensures that encrypted chats recorded today cannot be decrypted years from now.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "WhatsApp",
+      "Meta"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
