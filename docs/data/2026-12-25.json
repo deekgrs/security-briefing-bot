@@ -1,0 +1,301 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "published": "Fri, 25 Dec 2026 11:16:28 +0530",
+    "published_ts": 1798177588,
+    "summary": "Security researchers discovered a hidden backdoor in a Linux scheduling tool called Anacron, which was shipped with popular operating systems like Ubuntu and Debian. This flaw could allow attackers with limited system access to gain full administrative control.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Debian",
+      "Ubuntu",
+      "Kali Linux",
+      "Anacron"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace or server uses Ubuntu or Debian, your IT or system administration team should handle the updates.",
+    "action_it": "Update the affected anacron packages (versions 2.3-46 through 2.3-53) to the latest secure version provided by your Linux distribution vendor immediately. Review system logs for any unauthorized access or unexpected payload execution."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "published": "Thu, 24 Dec 2026 08:02:50 -0500",
+    "published_ts": 1798117370,
+    "summary": "Hackers are using artificial intelligence to actively exploit unpatched security flaws in internet-facing PaperCut print management servers. This is dangerous because it allows attackers to break into these servers using complex, multi-step attacks without needing prior knowledge.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+        "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "PaperCut"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses PaperCut servers, your IT team will need to handle this.",
+    "action_it": "Isolate internet-facing PaperCut NG and MF servers immediately and apply any available updates or guidance from PaperCut while awaiting official patches."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "published": "Thu, 24 Dec 2026 04:49:51 -0500",
+    "published_ts": 1798105791,
+    "summary": "MongoDB warned of a critical security flaw in its Ops Manager software that could allow attackers to reset administrator passwords and take full control. This affects organizations using the software to manage their MongoDB databases.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "MongoDB",
+      "Ops Manager"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses MongoDB Ops Manager, your IT and security teams need to handle the update.",
+    "action_it": "Review MongoDB's security advisory and apply the recommended patches or updates for Ops Manager immediately to prevent unauthorized password resets."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "published": "Thu, 24 Dec 2026 14:54:16 +0530",
+    "published_ts": 1798104256,
+    "summary": "Attackers are actively exploiting three critical security flaws in Trellix HX appliances. These vulnerabilities could allow unauthorized attackers to gain access to protected information and execute commands.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-107101"
+    ],
+    "affected": [
+      "Trellix HX"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Trellix HX appliances, your IT team should investigate and apply necessary updates immediately.",
+    "action_it": "Review European cybersecurity agency warnings for Trellix HX appliances, check logs for signs of compromise, and apply available patches or vendor mitigations for the actively exploited flaws immediately."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "published": "Fri, 25 Dec 2026 12:23:34 +0530",
+    "published_ts": 1798181614,
+    "summary": "A security flaw in Apple's AirDrop allowed nearby attackers to trick iPhones into automatically opening PDF files without user permission. Apple has released an update to fix the issue.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [
+      "CVE-2026-114015"
+    ],
+    "affected": [
+      "Apple",
+      "iOS"
+    ],
+    "action_everyone": "Update your iPhone to iOS version 27.3.1 or newer to protect against this flaw. Go to Settings > General > Software Update to install it.",
+    "action_it": "Ensure all managed iPhones and iPads are promptly updated to iOS 27.3.1 to patch the AirDrop certificate vulnerability."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "published": "Fri, 25 Dec 2026 11:39:38 +0530",
+    "published_ts": 1798178978,
+    "summary": "An unauthorized party used a leaked Eclipse Adoptium security key to temporarily alter the download link for a popular Java development kit. This allowed malicious actors to sign a modified listing pointing users to an outside website for just over four minutes.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Eclipse Adoptium",
+      "Eclipse Temurin 17"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you downloaded Eclipse Temurin 17 Linux builds during this brief window, you should verify your software installation.",
+    "action_it": "Review systems that downloaded Eclipse Temurin 17 Linux builds during the incident window for potential tampering, and rotate the compromised CI and marketplace signing keys immediately."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "published": "Thu, 24 Dec 2026 15:35:45 -0500",
+    "published_ts": 1798144545,
+    "summary": "A healthcare provider in Singapore suffered a data breach affecting 1.1 million people. Officials believe attackers may have used artificial intelligence tools to carry out the incident.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "NHG Health"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a patient of NHG Health in Singapore, watch out for suspicious communications regarding your personal health information.",
+    "action_it": "Review access logs for unauthorized activity and monitor systems for potential data exfiltration. Follow guidance from Singaporean health authorities and incident response frameworks."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "published": "Thu, 24 Dec 2026 19:39:37 +0530",
+    "published_ts": 1798121377,
+    "summary": "Hackers have hidden credit card-stealing software on over 300 payment pages across eight countries, including tax and utility portals. This campaign targets people trying to pay bills or fines online, allowing attackers to steal their financial information.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "Most people don't need to do anything immediately, but you should check your bank and credit card statements regularly for unauthorized charges. If you recently paid a bill on a government, parking, or utility portal, monitor your accounts closely.",
+    "action_it": "Security teams should monitor web applications and payment portals for unauthorized script injections or unauthorized changes to checkout pages. Review web traffic and external script loads associated with customer-facing payment systems for signs of compromise."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "published": "Thu, 24 Dec 2026 09:00:43 -0500",
+    "published_ts": 1798120843,
+    "summary": "Hackers breached a third-party cloud service used by KFC Japan, exposing personal information of up to 17.45 million app users. This matters because the leaked data could be used by criminals to target customers with scams or identity theft.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "KFC Japan"
+    ],
+    "action_everyone": "Most people in other countries do not need to do anything, as this affected KFC Japan. If you used the KFC app in Japan, watch out for suspicious emails or messages asking for your personal details.",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "published": "Thu, 24 Dec 2026 05:50:25 -0500",
+    "published_ts": 1798109425,
+    "summary": "Microsoft has warned about an unpatched security flaw in the Windows file-sharing system that allows attackers to access and change files without logging in. Because there is no official fix yet, administrators need to apply Microsoft's temporary defense steps.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Microsoft",
+      "Windows"
+    ],
+    "action_everyone": "Most people don't need to do anything right now, as this primarily affects enterprise and network file systems. If you manage your own Windows network, follow Microsoft's guidance.",
+    "action_it": "Apply the mitigation steps shared by Microsoft to protect your SMB shares since an official patch is not yet available."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "published": "Fri, 25 Dec 2026 15:31:01 +0530",
+    "published_ts": 1798192861,
+    "summary": "A notorious North Korean hacking group is using a newly rewritten version of a malicious tool to target computers and steal passwords from web browsers. This matters because it shows how state-sponsored attackers continue to upgrade their tools to quietly spy on organizations and steal sensitive data.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Google Chrome",
+      "Microsoft Edge"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "published": "Fri, 25 Dec 2026 14:45:38 +0530",
+    "published_ts": 1798190138,
+    "summary": "A security researcher discovered three flaws in the wolfSSL software that allowed attackers to bypass client certificate authentication. The developer has already released patches to fix all three issues.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "wolfSSL"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+    "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "published": "Wed, 23 Dec 2026 15:56:29 -0500",
+    "published_ts": 1798059389,
+    "summary": "Watchmaker Casio revealed that a security breach at its outside service provider, Yotpo, exposed the personal data of 1.35 million customers. This matters because the compromised information could potentially be used by scammers for phishing or identity theft.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Casio",
+      "Yotpo"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "published": "Thu, 24 Dec 2026 19:36:20 +0530",
+    "published_ts": 1798121180,
+    "summary": "Several Australian government agencies are taking certain online services offline over the Christmas and New Year holidays as a precaution against hackers. This preventive step aims to reduce potential cyber threats while staffing levels are lower during the break.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "Australian agencies pause online services over holidays to thwart hackers",
+        "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+      }
+    ],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Australian federal agencies"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "published": "Thu, 24 Dec 2026 14:54:19 +0530",
+    "published_ts": 1798104259,
+    "summary": "Researchers discovered over 40 Hugging Face repositories being used to test attacks against artificial intelligence infrastructure. This matters because it highlights how threat actors are experimenting with ways to compromise AI systems using malicious files.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Hugging Face"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
