@@ -1,0 +1,277 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "published": "Fri, 25 Dec 2026 21:23:47 +0530",
+    "published_ts": 1798214027,
+    "summary": "Adminer fixed a critical security flaw that allowed unauthorized visitors to run malicious code on web servers through its login page. However, the official Docker image for the software still contains the vulnerable version.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Adminer"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace or website uses Adminer via Docker, your IT team needs to update the software immediately.",
+    "action_it": "Update Adminer to version 6.3.4 immediately. If you use the official Docker image, ensure you are not running the vulnerable version and apply the latest fix as soon as it is available."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "published": "Thu, 24 Dec 2026 08:02:50 -0500",
+    "published_ts": 1798117370,
+    "summary": "Hackers are using artificial intelligence to attack internet-facing PaperCut printing servers. This matters because it allows attackers to bypass security using newly discovered flaws before fixes are widely applied.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "PaperCut NG",
+      "PaperCut MF"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses PaperCut servers, your IT team should investigate and secure them immediately.",
+    "action_it": "Review internet-facing PaperCut NG and MF servers for signs of unauthorized access, and check vendor advisories for immediate mitigation and patching guidance."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "published": "Sat, 26 Dec 2026 14:17:44 +0530",
+    "published_ts": 1798274864,
+    "summary": "Italian payments company Nexi suffered a security breach that exposed payment card details and security codes from about 42,000 transactions. This matters because stolen card data can be used by unauthorized parties to make fraudulent purchases.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Nexi"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you use a Nexi payment card, check your bank statements for unusual charges and report any to your bank immediately.",
+    "action_it": "Review payment system logs for signs of unauthorized access, investigate the scope of the data exposure, and notify affected customers and relevant authorities as required."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "published": "Fri, 25 Dec 2026 10:21:32 -0500",
+    "published_ts": 1798212092,
+    "summary": "Google researchers found a year-old backdoor in software called Anacron for Linux systems like Debian and Ubuntu. This flaw could allow bad actors with limited access to gain total control over an affected computer.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Debian",
+      "Ubuntu",
+      "Kali Linux"
+    ],
+    "action_everyone": "Most people do not use these specific Linux versions on their personal computers. If you run a home Linux system, check for system software updates as recommended by your distribution.",
+    "action_it": "Review your Linux systems using Debian, Ubuntu, or Kali Linux, and apply the latest security updates for Anacron packages immediately."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "published": "Fri, 25 Dec 2026 12:23:34 +0530",
+    "published_ts": 1798181614,
+    "summary": "A security flaw in Apple's iPhones allowed nearby attackers to trick a phone into automatically opening a PDF file sent through AirDrop. Apple has released an update to fix the problem.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [
+      "CVE-2026-114015"
+    ],
+    "affected": [
+      "Apple",
+      "iOS"
+    ],
+    "action_everyone": "Update your iPhone to the latest software version (iOS 27.3.1 or newer) to protect your device. Go to Settings > General > Software Update to check for updates.",
+    "action_it": "Ensure all managed Apple devices in your organization are updated to iOS 27.3.1 or later to mitigate the certificate flaw."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "published": "Fri, 25 Dec 2026 11:39:38 +0530",
+    "published_ts": 1798178978,
+    "summary": "An attacker used a stolen cryptographic key to temporarily alter the download link for a widely used Java development kit. This could have tricked users into downloading modified software from an external website.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Eclipse Adoptium",
+      "Eclipse Temurin 17"
+    ],
+    "action_everyone": "Most people don't need to do anything since the altered link was only active for about four minutes. If you downloaded Eclipse Temurin 17 Linux builds around the time of the incident, you may want to verify the integrity of your files.",
+    "action_it": "Review continuous integration systems, revoke and rotate the compromised marketplace signing key immediately, and audit download logs around the time of the incident for unauthorized changes."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "published": "Thu, 24 Dec 2026 15:35:45 -0500",
+    "published_ts": 1798144545,
+    "summary": "Singapore's healthcare provider NHG Health suffered a data breach affecting 1.1 million people. The health minister noted that attackers may have used artificial intelligence tools in the attack.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "NHG Health"
+    ],
+    "action_everyone": "Most people do not need to take action regarding this specific incident, unless you are a patient of NHG Health in Singapore. If you are affected, monitor your personal accounts and medical information for any unusual activity.",
+    "action_it": "Review access logs for signs of unauthorized activity, secure patient databases, and monitor for potential data exfiltration attempts associated with the breach."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "published": "Thu, 24 Dec 2026 09:00:43 -0500",
+    "published_ts": 1798120843,
+    "summary": "KFC Japan revealed that hackers broke into a third-party cloud data service, exposing the personal information of up to 17.45 million app users. This matters because it puts millions of customers at higher risk of identity theft and phishing scams using their stolen details.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "KFC Japan"
+    ],
+    "action_everyone": "Most people in the US or other regions outside Japan do not need to take action. If you used the KFC app in Japan, watch out for suspicious emails or messages asking for your personal details.",
+    "action_it": "Review third-party cloud service integrations and ensure strict access controls and monitoring are in place for all external data analytics providers."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "published": "Fri, 25 Dec 2026 22:49:21 +0530",
+    "published_ts": 1798219161,
+    "summary": "Hackers exploited a software bug in Coinbase's deposit processing system to steal a small amount of corporate cryptocurrency. Coinbase says the bug has been fixed and no customer funds or internal systems were compromised.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Coinbase"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "published": "Fri, 25 Dec 2026 15:31:01 +0530",
+    "published_ts": 1798192861,
+    "summary": "A notorious North Korean hacking group is using a newly rewritten version of malicious software to target organizations in Japan. This tool allows attackers to steal saved passwords from popular web browsers like Chrome and Edge.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Google Chrome",
+      "Microsoft Edge"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "published": "Fri, 25 Dec 2026 14:45:38 +0530",
+    "published_ts": 1798190138,
+    "summary": "A security researcher discovered three flaws in wolfSSL that let attackers bypass client certificate authentication. The company has already released patches to fix all three issues.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "wolfSSL"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "published": "Fri, 25 Dec 2026 23:58:52 +0530",
+    "published_ts": 1798223332,
+    "summary": "An attacker used a university's network firewall in Indonesia to scan over 351,000 WordPress websites. This matters because hacked network equipment is often used to launch large-scale cyber attacks while hiding the attacker's true location.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "OPNsense",
+      "WordPress"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "published": "Sat, 26 Dec 2026 09:31:40 -0500",
+    "published_ts": 1798295500,
+    "summary": "Kali Linux has released version 2026.4, featuring five new hacking tools and the GNOME 51 desktop environment. This update provides security professionals and enthusiasts with fresh utilities for their security testing work.",
+    "image": "",
+    "also_covered": [],
+    "category": "Other",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Kali Linux"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "published": "Sat, 26 Dec 2026 12:16:11 +0530",
+    "published_ts": 1798267571,
+    "summary": "Summary unavailable.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png",
+    "also_covered": [],
+    "category": "Other",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "published": "Sat, 26 Dec 2026 03:40:54 +0530",
+    "published_ts": 1798236654,
+    "summary": "An international police operation identified thousands of suspects and seized $142 million in assets related to cyber financial crimes. This highlights global law enforcement efforts to crack down on online financial scams like phishing and romance fraud.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
