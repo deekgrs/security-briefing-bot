@@ -1,0 +1,288 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "published": "Mon, 28 Dec 2026 21:39:24 +0530",
+    "published_ts": 1798474164,
+    "summary": "Attackers snuck malicious versions of the AdalFlow Python library onto PyPI to steal sensitive API and cloud keys. This matters because the stolen credentials could allow hackers to access private cloud systems and AI accounts.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "AdalFlow"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a developer using the AdalFlow library, check your projects immediately for versions 1.1.5 through 1.1.13.",
+    "action_it": "Identify and remove any systems using AdalFlow versions 1.1.5 to 1.1.13 immediately. Rotate any AI API keys, cloud credentials, and SSH keys that may have been exposed on affected machines."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "published": "Mon, 28 Dec 2026 11:16:55 +0530",
+    "published_ts": 1798436815,
+    "summary": "A critical security flaw in the Cacti network monitoring tool allows unauthorized attackers to create administrator accounts, but only on specific web server setups. Versions 1.2.0 through 1.2.31 are affected.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Cacti"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Cacti, your IT team will need to handle this update.",
+    "action_it": "Apply the latest security updates provided by Cacti on their GitHub page, and ensure your web server configuration correctly checks that requested files exist before passing them to PHP-FPM."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "published": "Mon, 28 Dec 2026 09:46:20 +0530",
+    "published_ts": 1798431380,
+    "summary": "A critical security flaw in Apache ActiveMQ Classic allows unauthorized attackers to run malicious code on servers that have a specific feature enabled. Fixed versions are now available from Apache.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Apache ActiveMQ",
+      "Apache ActiveMQ Classic",
+      "Apache Airflow"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Apache ActiveMQ, your IT team should update the software.",
+    "action_it": "Upgrade Apache ActiveMQ to version 5.19.13 or 6.4.1 to address the vulnerability, and ensure WebSocket connectors are secured if not required."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "published": "Mon, 28 Dec 2026 09:19:24 +0530",
+    "published_ts": 1798429764,
+    "summary": "Halo has taken its entire hosted management platform offline after researchers published a working attack method that lets hackers run code without logging in. This is a critical risk because the software is used by IT teams and service providers to manage support and client operations.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Halo",
+      "HaloPSA"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses HaloPSA, your IT team or service provider will need to handle the outage and any updates from Halo.",
+    "action_it": "Contact Halo for guidance, follow their instructions regarding the offline platform, and check systems for signs of unauthorized access while waiting for official patches or updates."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "published": "Mon, 28 Dec 2026 21:57:40 +0530",
+    "published_ts": 1798475260,
+    "summary": "An unknown attacker targeted artificial intelligence infrastructure to steal credentials and compromise cloud accounts. The attacker successfully stole a LiteLLM master key and created a virtual key with a one-million-dollar budget.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "LiteLLM"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses LiteLLM or similar AI tools, your IT team should check system access and logs.",
+    "action_it": "Review access logs for unauthorized activity between October 10 and 16, 2026, and check for rogue virtual keys or compromised master keys in LiteLLM and cloud accounts."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "published": "Mon, 28 Dec 2026 21:34:50 +0530",
+    "published_ts": 1798473890,
+    "summary": "Attackers hid a large malicious file inside the logo of an npm software package to install a remote access trojan on Windows computers. This campaign allowed attackers to quietly sneak malware onto systems using split parts across multiple packages.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC95KY9wI6LrWqfzAPLD3F5NRr5a7u2vLJEAkKc6Dv8oFwypHHzSHjNgSXZ7R8tUY-HkQL-pRk5pyNlKBdGPfOZdSRUlAxQUP115Ppe_zAWclyhZuvsTUGtELkL3loW2WzDoFn60ZZgNS-laNDtBNI81iWmdLp03e6oHS8mKSco3TuGmm_eBoVYboun7Pl/s1600/npm-svg.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "npm"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you are a software developer using the npm registry, ensure you only download trusted packages.",
+    "action_it": "Review your software development pipelines and dependency trees for the removed malicious packages identified in the SafeDep advisory, and monitor endpoints for unauthorized remote access tools."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "published": "Mon, 28 Dec 2026 08:34:29 +0530",
+    "published_ts": 1798427069,
+    "summary": "A security flaw in the Vim text editor allows attackers to run malicious commands when a user opens a specially crafted text file. Even strict security settings cannot stop this from happening.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [
+      "CVE-2026-160591"
+    ],
+    "affected": [
+      "Vim"
+    ],
+    "action_everyone": "If you use Vim on your personal computer, update the software to version 9.2.1608 or later. Be cautious about opening text files from untrusted sources.",
+    "action_it": "Apply Patch 9.2.1608 to vulnerable Vim installations immediately to address CVE-2026-160591."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+    "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "published": "Mon, 28 Dec 2026 22:30:39 +0530",
+    "published_ts": 1798477239,
+    "summary": "This news recap highlights recent security incidents, including an iPhone zero-day attack, a W3C data breach, and a Coinbase hack. These events show how attackers can sneak into systems through everyday developer and website tools.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1600/c-recap.png",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Apple",
+      "Coinbase",
+      "W3C"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "published": "Mon, 28 Dec 2026 10:45:22 -0500",
+    "published_ts": 1798472722,
+    "summary": "Mistral AI notified customers of a security breach after attackers accessed temporary cloud workspaces called Vibe sandboxes in November. The incident may have exposed customer source code and uploaded files, prompting the company to advise users to change their credentials.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      }
+    ],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Mistral AI"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Academic publishing giant Springer Nature hit by cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "published": "Mon, 28 Dec 2026 07:23:41 -0500",
+    "published_ts": 1798460621,
+    "summary": "Academic publisher Springer Nature suffered a cyberattack on Christmas Eve and took some systems offline to investigate. This disruption may affect access to their digital platforms and services.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Springer Nature"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "published": "Sun, 27 Dec 2026 11:40:59 -0500",
+    "published_ts": 1798389659,
+    "summary": "Vodafone confirmed a data breach exposing personal information and banking details of fewer than 25,000 UK customers. This matters because the exposed information could be used for identity theft or targeted financial scams.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Vodafone"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Anthropic removes Claude app system scanner after privacy backlash",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "published": "Mon, 28 Dec 2026 10:23:54 -0500",
+    "published_ts": 1798471434,
+    "summary": "Anthropic removed a data-collection feature from its Claude desktop app after privacy researchers raised concerns. The tool was gathering details about user devices without clear consent.",
+    "image": "",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "Anthropic",
+      "Claude Desktop"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+    "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+    "published": "Mon, 28 Dec 2026 21:17:05 +0530",
+    "published_ts": 1798472825,
+    "summary": "Google has updated its rules to ban the use of its Gemini artificial intelligence models for cracking encryption. This follows similar security steps taken by AI companies Anthropic and OpenAI.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Google",
+      "Gemini"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft to disable Exchange Online basic auth by default in January",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "published": "Mon, 28 Dec 2026 09:39:18 -0500",
+    "published_ts": 1798468758,
+    "summary": "Microsoft announced it will turn off basic authentication for Exchange Online by default starting in January 2027. This change forces users to adopt more secure login methods, reducing the risk of unauthorized account access.",
+    "image": "",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Microsoft",
+      "Exchange Online"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft Teams now lets admins block custom file extensions",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "published": "Mon, 28 Dec 2026 08:28:56 -0500",
+    "published_ts": 1798464536,
+    "summary": "Microsoft Teams now allows system administrators to block specific file extensions to protect their organizations from security threats. This gives companies better control over the types of files users can share and open.",
+    "image": "",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Microsoft Teams"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
