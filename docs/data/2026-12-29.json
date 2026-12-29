@@ -1,0 +1,296 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "published": "Tue, 29 Dec 2026 18:01:15 +0530",
+    "published_ts": 1798547475,
+    "summary": "Livewire has released a patch for a critical security flaw that could allow unauthenticated attackers to run unauthorized code on affected servers. This is a severe vulnerability because it could let hackers take control of the server running the web application.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s1600/php-code.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "Livewire",
+      "Laravel"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Livewire, your web development or IT team needs to update the framework.",
+    "action_it": "Apply the official patches released by Livewire for the flaw tracked under GHSA-cj62-77f8-5j8p immediately."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "published": "Tue, 29 Dec 2026 04:16:32 -0500",
+    "published_ts": 1798535792,
+    "summary": "U.S. authorities confirmed that a security flaw in SonicWall devices is now being actively exploited by attackers. Federal agencies have been ordered to secure their systems immediately.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjafgdqS3kdSM0LAuH29oY9hTpRX0JepDZHH612pRoqTiFCl5-MJvv7Z3LdiWEJj1AfjhLzplpfTc2cp45X8Afh3QRYH_8531vRKMZJnICr7ZRSbah-MQUMlMZksWVQQ7pDvyt0JTKpqnxk30YnKiaDHrk8QtjfD3bwag0oLppLcpchRvqOSFYzcDNAe1ZP/s1600/SONICWALL-cve.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+        "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "SonicWall"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses SonicWall devices, your IT team should already be applying the necessary security updates.",
+    "action_it": "Apply the available security patches for the SonicWall authentication bypass flaw immediately to protect your systems against active attacks."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "published": "Tue, 29 Dec 2026 13:20:25 +0530",
+    "published_ts": 1798530625,
+    "summary": "Hackers are actively exploiting a maximum-severity security flaw in ByteDance UI-TARS. The vulnerability allows attackers to run unauthorized commands on the server.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "affected": [
+      "ByteDance UI-TARS"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your organization uses ByteDance UI-TARS, your IT team should investigate immediately.",
+    "action_it": "Review systems using ByteDance UI-TARS and check logs for signs of compromise, as an official patch is currently unavailable."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "published": "Tue, 29 Dec 2026 09:48:04 +0530",
+    "published_ts": 1798517884,
+    "summary": "Hackers are actively exploiting a critical security flaw in self-hosted HaloPSA servers after exploit instructions were made public. Halo has patched its cloud-hosted servers, but customers running their own servers need to take action.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "HaloPSA"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses a self-hosted HaloPSA server, your IT team needs to secure it immediately.",
+    "action_it": "Apply the available security updates from Halo immediately. If you cannot patch right away, take the self-hosted server offline until the fix is applied."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "published": "Tue, 29 Dec 2026 18:16:39 +0530",
+    "published_ts": 1798548399,
+    "summary": "A security flaw in the Linux kernel allows public internet traffic to reach certain services, like SSH, that should be blocked by a server's firewall. This matters because it could let attackers access private or restricted parts of a network.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [
+      "CVE-2026-157642"
+    ],
+    "affected": [
+      "Linux kernel"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you manage a server using Linux, your technical team should review the advisory.",
+    "action_it": "Apply the necessary updates or patches for the Linux kernel once they are available from your vendor, and monitor network traffic for unexpected access to blocked services."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "published": "Tue, 29 Dec 2026 03:14:58 -0500",
+    "published_ts": 1798532098,
+    "summary": "Hackers broke into a Citrix cloud service on Christmas Eve and stole sensitive customer data and credentials. All customers using the service are urged to rotate their credentials immediately to secure their accounts.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+        "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+      }
+    ],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Citrix"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Citrix Endpoint Management, your IT team should already be handling the security updates and credential changes.",
+    "action_it": "Rotate every credential configured through the Citrix Endpoint Management service immediately, even if your organization has not been directly contacted by Citrix."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "published": "Tue, 29 Dec 2026 09:37:44 +0530",
+    "published_ts": 1798517264,
+    "summary": "Lantern, a nonprofit virtual private network (VPN), suffered a security breach that exposed the digital key used to sign its Android application. Although no malicious updates have been spotted, apps downloaded directly from their site still use this compromised key.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Lantern"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you downloaded the Lantern app directly from their website for Android, keep an eye out for future official updates once the developers fix this issue.",
+    "action_it": "Developers and security teams must immediately revoke the compromised signing key, generate a new secure signing key, and update all direct download channels (such as APK distribution) to prevent the use of the exposed signature."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "published": "Tue, 29 Dec 2026 09:06:54 +0530",
+    "published_ts": 1798515414,
+    "summary": "PaperCut released urgent updates for its print management software after attackers chained together multiple security flaws to run malicious code on servers. The company is aware of a small number of targeted attacks.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "PaperCut NG",
+      "PaperCut MF"
+    ],
+    "action_everyone": "Most people do not need to do anything. If your workplace uses PaperCut print management software, your IT team should already be working on the updates.",
+    "action_it": "Apply PaperCut's security updates to versions 26.0.8 or 25.0.15 immediately to address the vulnerabilities."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Wyoming declares state of emergency after flood of cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "published": "Tue, 29 Dec 2026 11:32:43 -0500",
+    "published_ts": 1798561963,
+    "summary": "Wyoming declared a state of emergency after a series of cyberattacks hit state government systems. The move helps free up extra resources and funding to secure their digital networks.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "State of Wyoming government systems"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "published": "Tue, 29 Dec 2026 10:00:16 -0500",
+    "published_ts": 1798556416,
+    "summary": "Hackers breached a Google cloud testing environment and stole source code for two Gemini artificial intelligence models. The incident highlights the growing risk of theft targeting advanced AI technology.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Google"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Red Hat takes Ansible Galaxy offline following security breach",
+    "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "published": "Tue, 29 Dec 2026 07:28:42 -0500",
+    "published_ts": 1798547322,
+    "summary": "Red Hat has temporarily shut down its Ansible Galaxy community platform to investigate a security breach. This platform is used by developers to share automation code.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Red Hat",
+      "Ansible Galaxy"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Microsoft Defender fails to block malicious sites on iPhones",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "published": "Tue, 29 Dec 2026 05:56:50 -0500",
+    "published_ts": 1798541810,
+    "summary": "Microsoft Defender fails to block malicious websites on iPhones running a recent update. Users remain exposed to dangerous links that corporate security teams intended to block.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Microsoft Defender",
+      "iPhone",
+      "iOS"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Hidden Claude Code data collector used on less than 10% of users",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "published": "Tue, 29 Dec 2026 09:43:10 -0500",
+    "published_ts": 1798555390,
+    "summary": "Anthropic removed a data-collecting tool from its Claude Desktop app that tracked user devices. The company is deleting all the information it gathered during the test.",
+    "image": "",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Anthropic",
+      "Claude Desktop"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "A Defensive Framework to Mitigate Agentic Attacks",
+    "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+    "published": "Tue, 29 Dec 2026 17:45:11 +0530",
+    "published_ts": 1798546511,
+    "summary": "Security researchers have published a defensive framework to help organizations protect against 'agentic attacks,' where automated AI software handles hacking attempts continuously. This matters because attackers are increasingly using automated systems to find and exploit weaknesses without human intervention.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9mvw6WcdzeNbYb_77FodHlv_ZEZy9fmHjhb2dYkaQQll49EZ-JAUO55BgRl3_q331NaVKzBE8UCxUAWshvXVzQNz_2z0CFHo92-QjW8OojwC3SD6UvVWZLm2fjztN6i5GdZTTbDqMj9FTlvNxvMeI1H3V14Q-u5quNmIRsM4U6pB1cGvd6ExVjE8qGEs/s1600/ctm360.jpg",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "published": "Tue, 29 Dec 2026 08:48:00 +0530",
+    "published_ts": 1798514280,
+    "summary": "Attackers are now using artificial intelligence to autonomously run entire hacking campaigns without human help. This shift leaves defenders struggling because human security teams are slower than fully automated attacks.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
