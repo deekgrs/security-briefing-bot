@@ -1,0 +1,300 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "published": "Wed, 30 Dec 2026 20:48:58 +0530",
+    "published_ts": 1798643938,
+    "summary": "Hackers actively targeted thousands of Citrix gateway servers using a security flaw to quickly steal active user sessions on Christmas Eve. This matters because it allowed attackers to bypass login screens and potentially access internal networks without permission.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-19490"
+    ],
+    "affected": [
+      "Citrix NetScaler"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Citrix NetScaler, your IT team should already be on it.",
+    "action_it": "Apply the vendor's patch for CVE-2026-19490 immediately and review server logs for signs of unauthorized access."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "published": "Wed, 30 Dec 2026 20:37:26 +0530",
+    "published_ts": 1798643246,
+    "summary": "UniFi has released security updates to fix 10 security flaws in UniFi OS, including a critical authentication bypass vulnerability. An attacker could exploit these flaws to expose sensitive information and gain unauthorized access.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-162355"
+    ],
+    "affected": [
+      "UniFi OS",
+      "Ubiquiti"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace or home uses a UniFi router, gateway, or firewall, your IT team or administrator should update the system.",
+    "action_it": "Apply the latest security updates released by UniFi to address the 10 vulnerabilities in UniFi OS, specifically including CVE-2026-162355."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "published": "Wed, 30 Dec 2026 10:48:45 +0530",
+    "published_ts": 1798607925,
+    "summary": "U.S. cybersecurity authorities added four actively exploited software flaws to their catalog of known vulnerabilities. This matters because attackers are currently using these weaknesses in real-world attacks.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2020-15175"
+    ],
+    "affected": [
+      "Teclib GLPI",
+      "pluginsGLPI",
+      "CAREL boss supervisors",
+      "Nu.Validator"
+    ],
+    "action_everyone": "Most people don't need to do anything, as these products are typically managed by organizational IT teams.",
+    "action_it": "Review the CISA Known Exploited Vulnerabilities catalog for the newly added flaws (including CVE-2020-15175) and apply the necessary patches or mitigations to the affected systems immediately."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "published": "Tue, 29 Dec 2026 15:36:45 -0500",
+    "published_ts": 1798576605,
+    "summary": "PaperCut has released emergency updates to fix seven security flaws in its print management software. Some of these flaws are currently being actively exploited in attacks against servers connected to the internet.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [],
+    "affected": [
+      "PaperCut NG",
+      "PaperCut MF"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses PaperCut print management software, your IT team should apply the emergency updates immediately.",
+    "action_it": "Apply PaperCut's emergency security updates for the NG and MF print management software immediately, especially for internet-exposed servers."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "published": "Tue, 29 Dec 2026 14:17:32 -0500",
+    "published_ts": 1798571852,
+    "summary": "Hackers are actively exploiting a critical security flaw in ByteDance's UI-TARS AI agent project. This flaw allows attackers to run unauthorized commands on vulnerable systems without needing a password.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "affected": [
+      "ByteDance UI-TARS"
+    ],
+    "action_everyone": "Most people do not need to do anything, as this software is primarily used by developers and organizations. If your workplace uses ByteDance UI-TARS, your IT team should take immediate action.",
+    "action_it": "Apply the latest security updates or patches provided by ByteDance for CVE-2026-81735 immediately, and check your system logs for any signs of unauthorized command execution."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "published": "Wed, 30 Dec 2026 10:26:18 -0500",
+    "published_ts": 1798644378,
+    "summary": "Attackers posing as IT support used malicious software to steal 44 gigabytes of data from a company in just over an hour. This incident highlights how scammers can rapidly harvest sensitive information by tricking employees.",
+    "image": "",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "Most people don't need to do anything, but you should always verify the identity of anyone claiming to be IT support before giving them access to your computer.",
+    "action_it": "Monitor network logs for unusual data transfers to cloud services and train employees to spot fake IT support social engineering tactics."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "published": "Wed, 30 Dec 2026 07:51:52 -0500",
+    "published_ts": 1798635112,
+    "summary": "A 26-year-old security flaw in a core Linux component allows local users to gain full administrative control over default installations of major Linux distributions. This matters because it affects a wide range of systems, though an attacker must already have some level of access to the machine to exploit it.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "GNU C Library",
+      "glibc",
+      "Linux distributions"
+    ],
+    "action_everyone": "Most home users do not need to do anything immediately unless they share their Linux computer with untrusted users. If your workplace uses Linux systems, your IT team should monitor for security updates.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "published": "Tue, 29 Dec 2026 18:16:39 +0530",
+    "published_ts": 1798548399,
+    "summary": "A 12-year-old security flaw in the Linux kernel allows attackers on the internet to bypass firewall rules and access restricted services like SSH. This matters because it exposes internal server networks that administrators thought were safely blocked.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+        "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+      }
+    ],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [
+      "CVE-2026-157642"
+    ],
+    "affected": [
+      "Linux kernel"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your job involves managing servers or IT systems, make sure your team is aware of this flaw.",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "published": "Wed, 30 Dec 2026 13:27:59 +0530",
+    "published_ts": 1798617479,
+    "summary": "Thousands of iPhones worldwide have been infected with a data-stealing malware called P7 that hides its control servers inside stolen brand logos. The malware steals sensitive information like passwords, cryptocurrency wallets, and messaging data.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Apple iPhone"
+    ],
+    "action_everyone": "Most people don't need to take action yet, but you should remain cautious about what apps and links you open on your phone. Keep your iPhone updated to the latest software version.",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Princess Cruises phishing emails use real customer booking data",
+    "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "published": "Wed, 30 Dec 2026 11:31:42 -0500",
+    "published_ts": 1798648302,
+    "summary": "Princess Cruises customers are receiving convincing phishing emails that use real booking details to steal credit card information. This matters because the attackers' use of legitimate reservation data makes the scams extremely difficult to spot.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Princess Cruises"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "published": "Wed, 30 Dec 2026 08:58:29 -0500",
+    "published_ts": 1798639109,
+    "summary": "Attackers broke into internal systems and backups at the Apache Software Foundation through a vulnerable public demo. The incident exposed stored passwords and system credentials, forcing the foundation to reset them.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+        "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+      }
+    ],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Apache Software Foundation",
+      "Apache Syncope"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "published": "Wed, 30 Dec 2026 17:12:48 +0530",
+    "published_ts": 1798630968,
+    "summary": "A new piece of malware for Mac computers disguises itself as a Google Chrome update to steal passwords and cryptocurrency. It matters because it targets personal data and login credentials for popular AI coding tools.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "macOS",
+      "Google Chrome"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+    "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "published": "Wed, 30 Dec 2026 04:16:32 -0500",
+    "published_ts": 1798622192,
+    "summary": "Cryptocurrency exchange Coinbase experienced a hack on Christmas Day. The company confirmed that no customer money was stolen.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "Coinbase"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Webinar: Why protecting passwords is no longer enough",
+    "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "published": "Wed, 30 Dec 2026 08:10:18 -0500",
+    "published_ts": 1798636218,
+    "summary": "BleepingComputer and Nord Security are hosting a live webinar about browser-based attacks against corporate accounts. The session will cover security blind spots where attackers bypass traditional password theft.",
+    "image": "",
+    "also_covered": [],
+    "category": "Other",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "BleepingComputer",
+      "Nord Security"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "Krebs on Security",
+    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+    "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "published": "Tue, 29 Dec 2026 23:17:21 +0000",
+    "published_ts": 1798586241,
+    "summary": "The security news site KrebsOnSecurity is celebrating its 17th anniversary. It achieved a record number of readers in 2026 despite publishing fewer stories.",
+    "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-17.png",
+    "also_covered": [],
+    "category": "Other",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
