@@ -1,0 +1,305 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "published": "Thu, 31 Dec 2026 14:18:35 +0530",
+    "published_ts": 1798706915,
+    "summary": "U.S. cyber authorities added eight actively exploited security flaws in Trellix, VMware, and PaperCut products to their catalog of known vulnerabilities. This matters because hackers are currently using these weaknesses in real-world attacks.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTq-onfBza4MAOVAg05MLtcZU5PkIxwRYlaIul8_TW487RJ5UqR_8aj8bQKoJ-qKRAtMYtcxJBEohflLpI9a3UcUcFZDxbNms5H-a-oalcsQzxZWEm30SRhlDS7h3VND1Lp7EjmxY1WPWmanbwkMc9nHOgPNuEmHByFfewqjx6tBEXD-f5pd85IpHgq7e4/s1600/vm-tre-paper.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-107101"
+    ],
+    "affected": [
+      "Trellix",
+      "Broadcom",
+      "VMware",
+      "PaperCut"
+    ],
+    "action_everyone": "Most people don't need to do anything. These products are generally used by businesses and organizations, so your IT team should handle the updates.",
+    "action_it": "Review the CISA Known Exploited Vulnerabilities catalog for the newly added flaws affecting Trellix HX Console, VMware vCenter, and PaperCut NG/MF, and apply the necessary patches or mitigations immediately."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "published": "Wed, 30 Dec 2026 20:48:58 +0530",
+    "published_ts": 1798643938,
+    "summary": "Hackers actively targeted thousands of Citrix NetScaler servers using a security flaw to quickly steal active user sessions. This allowed attackers to bypass login screens and gain unauthorized access.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-19490"
+    ],
+    "affected": [
+      "Citrix NetScaler"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses Citrix NetScaler, your IT team should handle the necessary updates.",
+    "action_it": "Apply the available security patches for CVE-2026-19490 immediately and review system logs for signs of unauthorized access."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "published": "Wed, 30 Dec 2026 20:37:26 +0530",
+    "published_ts": 1798643246,
+    "summary": "UniFi has released security updates to fix several security flaws in its routers, gateways, and firewalls, including critical bugs that could let attackers bypass security checks. This matters because these flaws could allow unauthorized access to sensitive information or systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-162355"
+    ],
+    "affected": [
+      "Ubiquiti",
+      "UniFi"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace or home uses UniFi networking equipment, your IT team or administrator should update the software.",
+    "action_it": "Apply the latest security updates provided by UniFi for UniFi OS to address the critical authentication bypass and file path vulnerabilities."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "published": "Thu, 31 Dec 2026 20:47:26 +0530",
+    "published_ts": 1798730246,
+    "summary": "Virtual networking provider ZeroTier suffered a security breach after attackers targeted a suspected zero-day flaw in its legacy platform. The incident compromised internal networks, databases, billing data, and potentially code repositories.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "ZeroTier"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you use ZeroTier, follow their guidance on whether you need to recreate your virtual networks.",
+    "action_it": "Review ZeroTier's official advisory regarding the breach of their Legacy Central platform and follow their instructions to secure and recreate affected networks."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "published": "Thu, 31 Dec 2026 17:24:01 +0530",
+    "published_ts": 1798718041,
+    "summary": "GitHub quickly fixed a security flaw that could have allowed attackers to compromise automated software development workflows. The emergency response caused temporary disruptions to GitHub Actions services.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR84uk7_7F9BI0Fzr16wLLGmmOUPgYYXLMRaYYb6ECnOxQtLhmvx37-61pcXj-ZsWiEgD4OrvNCDgKtVOeiyGujk1ixvq0645vU-CyRGaYb0i3La3EHpPh-VNp2FhEH6S21utGDlcxI0-Ct3rmwC7xOpFj25A_TphjTvvmD1zMi1aZwRkkhQ4E6cpsn9dG/s1600/github-actions-flaw.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "GitHub",
+      "GitHub Actions"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace or development team uses GitHub Actions, your technical team should review the situation, but GitHub has already applied the fix.",
+    "action_it": "Review GitHub Actions workflow logs for any unauthorized changes or suspicious activity during the time of the disruption. No further patching is required as GitHub addressed the issue on their end."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "published": "Thu, 31 Dec 2026 03:15:23 -0500",
+    "published_ts": 1798704923,
+    "summary": "A newly discovered security flaw in the Vim text editor allows attackers to run malicious commands on Linux and macOS computers simply by opening a crafted file. This matters because it gives attackers a way to take control of a victim's system through a commonly used tool.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Vim"
+    ],
+    "action_everyone": "Most people do not need to do anything unless they regularly use the Vim text editor on Linux or macOS. If you use Vim, avoid opening untrusted or unknown text files until the issue is officially resolved.",
+    "action_it": "Monitor vendor advisories and software repositories for official patches or security updates for the Vim text editor. In the meantime, advise users to exercise caution when opening untrusted text files with Vim."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "published": "Thu, 31 Dec 2026 11:14:11 -0500",
+    "published_ts": 1798733651,
+    "summary": "Artificial intelligence company Anthropic blocked cyberattacks that happened around the same time hackers stole code from Google's Gemini models. There is no evidence of stolen data or system damage at Anthropic.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+        "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+      }
+    ],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Anthropic",
+      "Google",
+      "Gemini"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "published": "Thu, 31 Dec 2026 10:49:47 -0500",
+    "published_ts": 1798732187,
+    "summary": "Vail Resorts suffered a data breach where the Inception extortion gang leaked the personal email addresses of nearly 9 million guests. This puts the affected individuals at a higher risk of targeted phishing attacks and spam.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Vail Resorts"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "published": "Thu, 31 Dec 2026 09:45:30 -0500",
+    "published_ts": 1798728330,
+    "summary": "Hackers tricked two Zoho employees into giving up access to their work accounts using social engineering tactics. The attackers then stole customer records, though sensitive data like passwords and financial details were not accessed.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1600/zoho-breach.png",
+    "also_covered": [
+      {
+        "source": "The Hacker News",
+        "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+        "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+      }
+    ],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Zoho"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "published": "Thu, 31 Dec 2026 06:44:13 +0530",
+    "published_ts": 1798679653,
+    "summary": "An AI-assisted hacker used an automated tool to break into websites via HaloPSA ticket software weeks before public disclosure. This matters because attackers are using artificial intelligence to speed up the exploitation of newly discovered security flaws.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuD3MVJO-cMq-uV8_djw_oiQ4tDCUYyXvPVYKi4ovuF9o2pd9rEcrk3qE8bhkb3qOoHKo1YUQTlkZ4MvlXenyMecfi2H-gJopGk6kX489lYLy3AhXKjHRi0J0HT2rNk3fQEPV2aM-zpAC2y356VeKaRjciFBtqastqs6qpe-XZ6QydO2sHfu7vxwVxxXGu/s1600/halo-tickets.jpg",
+    "also_covered": [],
+    "category": "Threat Actor",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "HaloPSA"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Princess Cruises phishing emails use real customer booking data",
+    "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "published": "Wed, 30 Dec 2026 11:31:42 -0500",
+    "published_ts": 1798648302,
+    "summary": "Scammers are sending fake emails to Princess Cruises customers using real booking details to trick them into giving up their credit card numbers. This matters because the stolen information can lead to financial theft and fraud.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Princess Cruises"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "published": "Wed, 30 Dec 2026 10:26:18 -0500",
+    "published_ts": 1798644378,
+    "summary": "Hackers posing as tech support used malicious software to steal a massive amount of data from a single organization in just over an hour. This shows how quickly attackers can extract sensitive information once they gain access.",
+    "image": "",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "published": "Wed, 30 Dec 2026 08:58:29 -0500",
+    "published_ts": 1798639109,
+    "summary": "The Apache Software Foundation suffered a security breach in early December where attackers accessed internal systems and backups. The organization responded by resetting credentials and investigating the incident.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Apache Software Foundation"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "published": "Thu, 31 Dec 2026 14:04:19 +0530",
+    "published_ts": 1798706059,
+    "summary": "Google is updating Android 12 and newer devices to use quantum-resistant security for internet traffic. This change protects sensitive data against potential future attacks from powerful quantum computers.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Android"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "published": "Thu, 31 Dec 2026 07:47:50 +0530",
+    "published_ts": 1798683470,
+    "summary": "U.S. agencies are warning that recent AI discoveries put certain widely used encryption algorithms at risk. As a result, authorities are urging a faster transition away from these cryptographic systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1600/nsa-2.jpg",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+        "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+      }
+    ],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "P-256",
+      "Ed25519",
+      "ECC",
+      "DSA",
+      "Diffie-Hellman"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
