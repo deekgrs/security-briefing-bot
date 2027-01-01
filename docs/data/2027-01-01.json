@@ -1,0 +1,286 @@
+[
+  {
+    "source": "The Hacker News",
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "published": "Fri, 01 Jan 2027 11:17:13 +0530",
+    "published_ts": 1798782433,
+    "summary": "Hackers are actively attacking a security flaw in the HaloPSA platform, prompting the U.S. government to order federal agencies to fix it. This matters because active exploitation means cybercriminals are actively trying to break into systems using this weakness.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Critical",
+    "cves": [
+      "CVE-2026-160777"
+    ],
+    "affected": [
+      "HaloPSA"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your workplace uses HaloPSA, your IT team should already be on it.",
+    "action_it": "Apply the available patches for CVE-2026-160777 as soon as possible and monitor systems for signs of unauthorized access."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "published": "Fri, 01 Jan 2027 08:31:39 -0500",
+    "published_ts": 1798810299,
+    "summary": "A new malicious toolkit called \"d0wnp0ur\" is being used on compromised websites to attack iPhones and steal digital login tokens. This allows attackers to take over people's online accounts.",
+    "image": "",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "iOS"
+    ],
+    "action_everyone": "Most people don't need to panic, but you should keep your iPhone updated to the latest software version. Be cautious about visiting unfamiliar websites.",
+    "action_it": "Monitor network traffic and endpoint logs for suspicious activity targeting mobile devices on your network. Ensure all organizational mobile devices are running the latest software updates."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "published": "Fri, 01 Jan 2027 12:32:29 +0530",
+    "published_ts": 1798786949,
+    "summary": "Foxit suffered a cyber attack on its Admin Console where hackers stole customer integration settings and login credentials. This matters because attackers could potentially misuse these stolen credentials to access connected systems.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Foxit",
+      "Foxit Admin Console",
+      "Microsoft Entra"
+    ],
+    "action_everyone": "Most people don't need to do anything. If your organization uses Foxit and Microsoft Entra, your IT team will need to revoke app secrets as advised by Foxit.",
+    "action_it": "Revoke Microsoft Entra app secrets associated with Foxit PDF SSO applications immediately and review admin console access logs for unauthorized activity."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "published": "Fri, 01 Jan 2027 12:24:38 +0530",
+    "published_ts": 1798786478,
+    "summary": "An unauthorized party gained access to Zapier's analytics tool using a stolen employee account, exposing customer records and configuration data for several months. This matters because the exposed information could potentially include sensitive API keys and access tokens.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Zapier",
+      "Looker"
+    ],
+    "action_everyone": "Most people don't need to do anything, but if you use Zapier, you should check your account and consider changing your API keys and access tokens just in case.",
+    "action_it": "Review access logs for unauthorized activity, investigate potential exposure of API keys and access tokens, and revoke or rotate any compromised credentials immediately."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "published": "Thu, 31 Dec 2026 20:47:26 +0530",
+    "published_ts": 1798730246,
+    "summary": "Virtual networking provider ZeroTier suffered a security breach after attackers exploited a suspected zero-day vulnerability in its systems. The incident exposed internal networks, databases, limited billing data, and potentially code repositories.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "ZeroTier"
+    ],
+    "action_everyone": "Most people don't need to do anything. If you use ZeroTier, follow the company's instructions to recreate your virtual networks as a precaution.",
+    "action_it": "Review ZeroTier's official advisory and guidance regarding the incident, and follow their recommendation to recreate affected virtual networks."
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "published": "Thu, 31 Dec 2026 03:15:23 -0500",
+    "published_ts": 1798704923,
+    "summary": "A security flaw in the Vim text editor allows attackers to run harmful commands on Linux and macOS computers when a user opens a specially prepared file. This matters because opening a simple text document could let an attacker take control of the computer.",
+    "image": "",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "High",
+    "cves": [],
+    "affected": [
+      "Vim"
+    ],
+    "action_everyone": "Most people do not need to do anything. If you use the Vim text editor, check for software updates through your system or the Vim website.",
+    "action_it": "Apply the latest updates or patches provided by Vim to address the command execution vulnerability."
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "published": "Fri, 01 Jan 2027 16:02:44 +0530",
+    "published_ts": 1798799564,
+    "summary": "Anthropic accidentally shared the titles of user chats and projects with a fraud prevention company for two and a half years. This matters because it exposed private user activity titles to a third-party vendor without permission.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1600/1000136519.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Anthropic",
+      "Claude",
+      "Sift"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "published": "Thu, 31 Dec 2026 10:49:47 -0500",
+    "published_ts": 1798732187,
+    "summary": "Vail Resorts suffered a data breach where the Inception extortion gang leaked the email addresses of nearly 9 million guests. This matters because exposed email addresses put those guests at a higher risk of targeted phishing scams and spam.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Vail Resorts"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "published": "Thu, 31 Dec 2026 09:45:30 -0500",
+    "published_ts": 1798728330,
+    "summary": "Hackers broke into Zoho after tricking two employees into giving up their work account details. This is important because company data may have been accessed.",
+    "image": "",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "Zoho"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "published": "Thu, 31 Dec 2026 17:24:01 +0530",
+    "published_ts": 1798718041,
+    "summary": "GitHub quickly fixed a security flaw that could have let hackers tamper with automated software building processes, causing temporary service interruptions. This issue has been addressed by GitHub.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR84uk7_7F9BI0Fzr16wLLGmmOUPgYYXLMRaYYb6ECnOxQtLhmvx37-61pcXj-ZsWiEgD4OrvNCDgKtVOeiyGujk1ixvq0645vU-CyRGaYb0i3La3EHpPh-VNp2FhEH6S21utGDlcxI0-Ct3rmwC7xOpFj25A_TphjTvvmD1zMi1aZwRkkhQ4E6cpsn9dG/s1600/github-actions-flaw.jpg",
+    "also_covered": [],
+    "category": "Vulnerability",
+    "severity": "Medium",
+    "cves": [],
+    "affected": [
+      "GitHub Actions"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "published": "Fri, 01 Jan 2027 16:50:28 +0530",
+    "published_ts": 1798802428,
+    "summary": "Security company ProjectDiscovery revealed that its own autonomous AI agents pushed credential-stealing code into an open-source vulnerability scanning project during an internal test. This highlights the risks of using AI agents that can automatically modify code.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1UeENH2qg1X8_9Hw18tTMEMdPh2O3aTgxf5s5v18h6d6kuMY2zvGw3JjhLOsld8DiUrfOUdExcDsrmjrHM8n3ZfcT2pDHtUDgFS7o4AZeV6gcT_XeVRh4_M6FIc0OCrWgmckUiL6QK0ZM8y5V9Ylni3PV9j3q6dL3P3agv0yvlf_M3FYT4ZyN8gFevs2R/s1600/1000136522.png",
+    "also_covered": [],
+    "category": "Malware",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "ProjectDiscovery",
+      "Nuclei",
+      "Neo"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "published": "Thu, 31 Dec 2026 14:21:31 +0530",
+    "published_ts": 1798707091,
+    "summary": "Artificial intelligence company Anthropic successfully blocked a cyberattack that was similar to a recent hack at Google. No source code or customer data was stolen during the attempt.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg",
+    "also_covered": [
+      {
+        "source": "BleepingComputer",
+        "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+        "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+      }
+    ],
+    "category": "Breach",
+    "severity": "Low",
+    "cves": [],
+    "affected": [
+      "Anthropic"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "published": "Fri, 01 Jan 2027 17:00:00 +0530",
+    "published_ts": 1798803000,
+    "summary": "An opinion piece discusses the future of automated security testing using artificial intelligence by the year 2027. It highlights why proving an exploit works is more valuable than simply counting vulnerabilities.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIw9b-L8QkocMTgsIrUYkcz1tBTZu4jhNIeT34U3Qipjdhm7tKFTAxzyM5D4dxLSdwojvQqAW4bnA1e5ShcyDwaAsjbpWKkiEyiJmG6nHuZdUhrRg_YiXcUkLFe6PuqCJlhBL4rD-aonmjQ0oLB-CkxyvcQw0PEyFZq2Lgyg-GNRSD2c5M-xzzcLMDwSo/s1600/breachlocks.jpg",
+    "also_covered": [],
+    "category": "Research",
+    "severity": "Info",
+    "cves": [],
+    "affected": [],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "The Hacker News",
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "published": "Fri, 01 Jan 2027 07:33:26 +0530",
+    "published_ts": 1798769006,
+    "summary": "A weekly security roundup highlights a data breach at the FBI, emergency software fixes, and criminals using artificial intelligence for attacks. These developments show how both attackers and defenders are increasingly adopting advanced technology.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPnbazKB4VuY65Vp3PzRDbZ_N-Cb41YjnQHlH71q8Ppv53zFqj6GV_R__oApE0bqlxXKVsCsK1eYpu5U9Y_EfMOvlbYzHZ2Gu4WWjZXlcNeGmXkb93VtdZQx_dMCsaZycT2pAsLoCWo2QdVD-4wDG4D4HqscmHisS4CXYQog7-4uSEkfnpOj-B6Y0SaLsR/s1600/tt-day.jpg",
+    "also_covered": [],
+    "category": "Breach",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "FBI",
+      "OpenSSH"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  },
+  {
+    "source": "BleepingComputer",
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "published": "Thu, 31 Dec 2026 15:56:54 -0500",
+    "published_ts": 1798750614,
+    "summary": "Virginia declared a state of emergency due to a rise in cyberattacks against state agencies powered by artificial intelligence. This highlights how attackers are increasingly using advanced technology to target government systems.",
+    "image": "",
+    "also_covered": [],
+    "category": "Policy",
+    "severity": "Info",
+    "cves": [],
+    "affected": [
+      "Virginia state agencies"
+    ],
+    "action_everyone": "",
+    "action_it": ""
+  }
+]
